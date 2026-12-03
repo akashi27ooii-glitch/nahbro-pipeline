@@ -210,11 +210,18 @@ def main():
     for p in ("tiktok", "instagram", "facebook", "x"):
         out["sources"][p] = "unavailable: no free official discovery API; covered by the writer's web search (secondhand)"
 
-    # rank: measured signals only
+    # rank: measured signals only. An outlier counts more when it also has real reach:
+    # log(outlier ratio) x log(views), so 300x on 700 views doesn't beat 25x on 69,000.
+    import math
+
     def rank(it):
         if it["platform"] == "youtube":
-            return (it.get("outlier_ratio") or 0) * 10 + (it.get("views_per_hour") or 0) / 1000
-        return it["raw"]["score_per_hour"] / 100 + (it.get("comments") or 0) / 500
+            views = it.get("views") or 0
+            if views < 2000:
+                return 0.0
+            ratio = min(it.get("outlier_ratio") or 1, 200)
+            return math.log10(ratio + 1) * math.log10(views) + math.log10((it.get("views_per_hour") or 0) + 1) * 0.5
+        return math.log10(it["raw"]["score_per_hour"] + 1) + math.log10((it.get("comments") or 0) + 1) * 0.5
     out["items"].sort(key=rank, reverse=True)
     for i, it in enumerate(out["items"]):
         it["rank"] = i + 1
