@@ -1,0 +1,19 @@
+{
+  "date": "2099-12-30",
+  "started": "2026-12-03T18:17:05.806613-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "I went 23 hours without my phone for nothing",
+      "voice": "cast: af_heart, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2099-12-30/2099-12-30_v1_morning.mp4",
+      "seconds": 39.9,
+      "preview": "logs/previews/2099-12-30_v1_morning.jpg",
+      "status": "rendered"
+    }
+  ],
+  "errors": [],
+  "finished": "2026-12-03T18:26:12.034480-05:00"
+}
