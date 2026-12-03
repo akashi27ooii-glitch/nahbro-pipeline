@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "started": "2026-12-02T20:34:59.247267-05:00",
+  "started": "2026-12-02T20:49:32.612273-05:00",
   "videos": [
     {
       "file": "v1_morning.json",
@@ -10,7 +10,23 @@
       "video": "build/2026-12-03/2026-12-03_v1_morning.mp4",
       "seconds": 55.5,
       "preview": "logs/previews/2026-12-03_v1_morning.jpg",
-      "status": "rendered"
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-03/2026-12-03_v1_morning.mp4",
+      "scheduled_for": "2026-12-03T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b10caf91be418ef02783b27",
+          "status": "scheduled",
+          "dueAt": "2026-12-03T17:00:00.000Z",
+          "channel": "StoryTime Vault"
+        },
+        {
+          "ok": false,
+          "error": "Channel not found",
+          "channel": "NAHBROFILES"
+        }
+      ],
+      "status": "partly failed"
     },
     {
       "file": "v2_afternoon.json",
@@ -20,7 +36,23 @@
       "video": "build/2026-12-03/2026-12-03_v2_afternoon.mp4",
       "seconds": 51.7,
       "preview": "logs/previews/2026-12-03_v2_afternoon.jpg",
-      "status": "rendered"
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-03/2026-12-03_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-03T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b10cb396393f7b525cd6ff0",
+          "status": "scheduled",
+          "dueAt": "2026-12-03T22:00:00.000Z",
+          "channel": "StoryTime Vault"
+        },
+        {
+          "ok": false,
+          "error": "Channel not found",
+          "channel": "NAHBROFILES"
+        }
+      ],
+      "status": "partly failed"
     },
     {
       "file": "v3_evening.json",
@@ -30,9 +62,29 @@
       "video": "build/2026-12-03/2026-12-03_v3_evening.mp4",
       "seconds": 33.6,
       "preview": "logs/previews/2026-12-03_v3_evening.jpg",
-      "status": "rendered"
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-03/2026-12-03_v3_evening.mp4",
+      "scheduled_for": "2026-12-03T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b10cb625b599d9cea99f805",
+          "status": "scheduled",
+          "dueAt": "2026-12-04T01:30:00.000Z",
+          "channel": "StoryTime Vault"
+        },
+        {
+          "ok": false,
+          "error": "Channel not found",
+          "channel": "NAHBROFILES"
+        }
+      ],
+      "status": "partly failed"
     }
   ],
-  "errors": [],
-  "finished": "2026-12-02T20:37:44.893613-05:00"
+  "errors": [
+    "v1_morning.json -> NAHBROFILES: Channel not found",
+    "v2_afternoon.json -> NAHBROFILES: Channel not found",
+    "v3_evening.json -> NAHBROFILES: Channel not found"
+  ],
+  "finished": "2026-12-02T20:52:35.182511-05:00"
 }
