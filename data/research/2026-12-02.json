@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-02",
+ "collected_at": "2026-12-03T02:27:50.097140Z",
+ "sources": {
+  "youtube": "failed: HTTPError: HTTP 400: API key expired. Please renew the API key.",
+  "reddit": "failed: r/relationship_advice: HTTP 403; r/BestofRedditorUpdates: HTTP 403; r/TrueOffMyChest: HTTP 403 (Reddit blocks anonymous cloud requests; add REDDIT_CLIENT_ID/SECRET, see docs/ENGINE.md)",
+  "tiktok": "unavailable: no free official discovery API; covered by the writer's web search (secondhand)",
+  "instagram": "unavailable: no free official discovery API; covered by the writer's web search (secondhand)",
+  "facebook": "unavailable: no free official discovery API; covered by the writer's web search (secondhand)",
+  "x": "unavailable: no free official discovery API; covered by the writer's web search (secondhand)"
+ },
+ "items": []
+}
