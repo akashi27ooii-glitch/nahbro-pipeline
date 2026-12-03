@@ -380,7 +380,8 @@ window.renderAt = function (t) {
 
   // focus character: whoever changes face, then whoever speaks, then the first
   const sw = s.swap; let focus = 0;
-  if (sw && sw.index < s.cast.length) focus = sw.index; else if (s.bubble && typeof s.bubble.who === 'number' && s.bubble.who < s.cast.length) focus = s.bubble.who;
+  if (sw && sw.index < s.cast.length) focus = sw.index; else if (typeof s.speaker === 'number' && s.speaker < s.cast.length) focus = s.speaker;
+  else if (s.bubble && typeof s.bubble.who === 'number' && s.bubble.who < s.cast.length) focus = s.bubble.who;
   const swapT = sw ? (sw.at ?? .5) * dur : 1e9;
 
   const heads = [];
@@ -392,7 +393,7 @@ window.renderAt = function (t) {
     let ry = 0; if (n > 1) { const others = s.cast.filter((_, k) => k !== ci); const ox = (others[0].x - .5) * 8.5; ry = ox > x ? .55 : -.55; }
     let expr = c.expr;
     if (sw && sw.index === ci && lt >= swapT) expr = parseAsset(sw.to).expr;
-    const speaking = s.bubble && s.bubble.who === ci && lt > .15;
+    const speaking = ((s.bubble && s.bubble.who === ci) || s.speaker === ci) && lt > .15;
     let pose = expr === 'neutral' && speaking ? 'talk' : expr;
     // pose blend in at scene start and at swap
     const since = lt >= swapT && sw && sw.index === ci ? lt - swapT : lt;

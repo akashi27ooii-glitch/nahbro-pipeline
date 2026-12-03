@@ -40,13 +40,34 @@ Scores are **predictions** (0-10 per dimension, rubric in `pipeline/score.py`). 
   "hashtags": "#storytime #plottwist ...",
   "sources": ["full URLs, 2+ for TRUE STORY and FACTS"],
   "highlight": ["WORDS", "TO", "COLOUR", "ORANGE"],
-  "voice": "optional; leave empty while the voice experiment runs",
-  "sentences": [{"text": "One spoken sentence.", "scene": {}}]
+  "voice": "leave empty (voices come from the cast, see Voice acting)",
+  "roles": {"marcus": "bully"},
+  "sentences": [{"text": "One spoken sentence.", "speaker": "narrator", "emotion": "excited", "scene": {}}]
 }
 ```
 
 Label colours: TRUE STORY `[46,160,90]`, FACTS `[242,140,40]`, FICTION `[155,138,196]`,
 INTERNET STORY `[70,130,220]`, DRAMATIZED `[200,90,140]`.
+
+## Voice acting (every sentence)
+
+Each sentence is performed by one voice. `speaker` says who: `narrator` (the main storyteller, also Dez) or a cast member on screen: `kayla`, `marcus`, `tash`. `emotion` says how, one of:
+`normal`, `excited`, `angry`, `scared`, `sad`, `sarcastic`, `shocked`, `whispering`, `laughing`, `dramatic`, `smug`, `panicking`, `confused`, `disgusted`.
+
+| Role | Voice | Used for |
+|---|---|---|
+| `main` | young guy, medium-high, fast, high energy | narrator and Dez |
+| `best_friend` | medium-low, relaxed, teasing | Marcus by default |
+| `female` | medium-high, expressive, confident | Kayla |
+| `female_2` | brighter, higher | Tash |
+| `bully` | low-medium, slower, cocky, intimidating | whoever the antagonist is: set `"roles": {"marcus": "bully"}` |
+
+- Write it like a conversation, not a reading: the narrator sets up, the characters say their own lines (`speaker` = that character, who should be on stage in that scene; they get the talking animation). Aim for 30-50% character lines in stories with characters.
+- Change the emotion often. Never three sentences in a row with the same emotion; put a quiet beat (`whispering`, `dramatic`, `sarcastic`) before the loudest line (`shocked`, `angry`, `panicking`).
+- Character lines are short (2-10 words), spoken the way people talk: "Nah. Absolutely not.", "Wait, WHAT?", "Bro, I can hear you."
+- Put laughter in the words when someone laughs ("HAHA, you hired a NOOB?") with `laughing`.
+- Optional `pause_after` (seconds) on a sentence holds a beat before a punchline (0.4-0.7). Otherwise timing is automatic.
+- The voices are original (free Kokoro voices with our own pitch/energy settings). Never write lines meant to imitate a real person or creator.
 
 ## Scene (one per sentence)
 

@@ -27,10 +27,131 @@
   ],
   "speed": 1.2,
   "sentence_pause": 0.16,
-  "active_experiment": {
+  "active_experiment": null,
+  "renderer": "3d",
+  "voice_acting": true,
+  "voice_profiles": {
+    "main": {
+      "voice": "am_puck",
+      "pitch": 1.0,
+      "speed": 1.12,
+      "energy": 90
+    },
+    "best_friend": {
+      "voice": "am_michael",
+      "pitch": -1.0,
+      "speed": 1.05,
+      "energy": 85
+    },
+    "female": {
+      "voice": "af_heart",
+      "pitch": 0.5,
+      "speed": 1.08,
+      "energy": 85
+    },
+    "female_2": {
+      "voice": "af_bella",
+      "pitch": 1.5,
+      "speed": 1.1,
+      "energy": 85
+    },
+    "bully": {
+      "voice": "am_fenrir",
+      "pitch": -2.0,
+      "speed": 0.95,
+      "energy": 90
+    }
+  },
+  "emotion_presets": {
+    "normal": {
+      "speed": 1.0,
+      "pitch": 0,
+      "energy": 65
+    },
+    "excited": {
+      "speed": 1.15,
+      "pitch": 1.5,
+      "energy": 95
+    },
+    "angry": {
+      "speed": 1.08,
+      "pitch": 0,
+      "energy": 100,
+      "fx": "grit"
+    },
+    "scared": {
+      "speed": 1.12,
+      "pitch": 1.0,
+      "energy": 85,
+      "fx": "shaky"
+    },
+    "sad": {
+      "speed": 0.85,
+      "pitch": -1.0,
+      "energy": 35,
+      "fx": "soft"
+    },
+    "sarcastic": {
+      "speed": 0.95,
+      "pitch": -0.5,
+      "energy": 70
+    },
+    "shocked": {
+      "speed": 1.2,
+      "pitch": 2.5,
+      "energy": 100
+    },
+    "whispering": {
+      "speed": 0.9,
+      "pitch": 0,
+      "energy": 20,
+      "fx": "whisper"
+    },
+    "laughing": {
+      "speed": 1.15,
+      "pitch": 2.0,
+      "energy": 95
+    },
+    "dramatic": {
+      "speed": 0.88,
+      "pitch": -1.5,
+      "energy": 75
+    },
+    "smug": {
+      "speed": 0.95,
+      "pitch": -0.5,
+      "energy": 75
+    },
+    "panicking": {
+      "speed": 1.25,
+      "pitch": 1.5,
+      "energy": 95,
+      "fx": "shaky"
+    },
+    "confused": {
+      "speed": 0.95,
+      "pitch": 1.0,
+      "energy": 60
+    },
+    "disgusted": {
+      "speed": 0.95,
+      "pitch": -1.0,
+      "energy": 70
+    }
+  },
+  "cast_roles": {
+    "narrator": "main",
+    "dez": "main",
+    "marcus": "best_friend",
+    "kayla": "female",
+    "tash": "female_2"
+  },
+  "voice_notes": "Free Kokoro voices. Steven's direction (Dec 3): separate voice per character, emotion per line, energetic expressive storytelling with original voices. Pitch is applied by resampling, energy as loudness, whisper/shaky/grit as effects.",
+  "paused_experiment": {
     "name": "voice-3way",
     "variable": "voice",
-    "note": "Rotate voices; keep hook style, length, labels and animation rules unchanged until it concludes."
-  },
-  "renderer": "3d"
+    "note": "Rotate voices; keep hook style, length, labels and animation rules unchanged until it concludes.",
+    "paused": "2026-12-03",
+    "why": "Replaced by per-character voice acting at Steven's request; start the next experiment (hook_style) on Monday."
+  }
 }
