@@ -178,6 +178,134 @@ def background(seed):
     return Image.fromarray(np.clip(img, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
 
 
+
+# ------------------------------------------------------------------ locations
+@lru_cache(None)
+def location(kind, seed):
+    """Simple flat-colour sets so scenes happen somewhere. kind=None -> brand gradient."""
+    if not kind:
+        return background(seed)
+    im = background(seed).copy()
+    d = ImageDraw.Draw(im)
+    floor_y = 1335
+    if kind == "room":
+        d.rectangle((0, 0, W, floor_y), fill=(58, 70, 110))
+        d.rectangle((0, floor_y, W, H), fill=(92, 64, 51))
+        d.rectangle((90, 300, 430, 640), fill=(140, 190, 230), outline=NAVY, width=10)   # window
+        d.line((260, 300, 260, 640), fill=NAVY, width=8); d.line((90, 470, 430, 470), fill=NAVY, width=8)
+        d.rounded_rectangle((560, 1060, 1010, 1300), radius=40, fill=(200, 90, 70), outline=NAVY, width=8)  # couch
+        d.rectangle((700, 360, 960, 560), fill=(30, 30, 40), outline=NAVY, width=10)  # tv
+    elif kind == "restaurant":
+        d.rectangle((0, 0, W, floor_y), fill=(110, 40, 50))
+        for x in range(0, W, 120):
+            d.rectangle((x, 0, x + 60, floor_y), fill=(125, 48, 58))
+        d.rectangle((0, floor_y, W, H), fill=(70, 45, 35))
+        for cx in (200, 540, 880):
+            d.ellipse((cx - 40, 220, cx + 40, 300), fill=(255, 214, 120))  # lamps
+            d.line((cx, 0, cx, 220), fill=(40, 20, 20), width=6)
+        d.rounded_rectangle((160, 1180, 920, 1240), radius=20, fill=OFFWHITE, outline=NAVY, width=8)  # table
+    elif kind == "street_night":
+        d.rectangle((0, 0, W, floor_y), fill=(20, 26, 52))
+        for i, (x, h_) in enumerate([(0, 700), (220, 900), (430, 640), (620, 980), (840, 760)]):
+            d.rectangle((x, floor_y - h_, x + 200, floor_y), fill=(38, 46, 82), outline=NAVY, width=6)
+            for wy in range(floor_y - h_ + 50, floor_y - 60, 110):
+                for wx in (x + 40, x + 120):
+                    d.rectangle((wx, wy, wx + 40, wy + 50), fill=(255, 214, 120) if (wx + wy + i) % 3 else (60, 70, 110))
+        d.rectangle((0, floor_y, W, H), fill=(230, 236, 245))  # snow
+        rng = np.random.default_rng(seed)
+        for _ in range(90):
+            x, y = rng.integers(0, W), rng.integers(0, floor_y)
+            d.ellipse((x, y, x + 9, y + 9), fill=(255, 255, 255))
+    elif kind == "office":
+        d.rectangle((0, 0, W, floor_y), fill=(205, 214, 225))
+        d.rectangle((0, floor_y, W, H), fill=(120, 130, 145))
+        d.rectangle((120, 260, 960, 300), fill=(160, 170, 185))
+        d.rounded_rectangle((640, 1100, 1040, 1180), radius=12, fill=(150, 110, 80), outline=NAVY, width=8)
+    elif kind == "school":
+        d.rectangle((0, 0, W, floor_y), fill=(240, 220, 170))
+        d.rectangle((0, floor_y, W, H), fill=(150, 110, 80))
+        d.rectangle((140, 260, 940, 700), fill=(40, 80, 60), outline=(120, 80, 50), width=18)  # chalkboard
+    elif kind == "space":
+        d.rectangle((0, 0, W, H), fill=(8, 10, 30))
+        rng = np.random.default_rng(seed)
+        for _ in range(160):
+            x, y = rng.integers(0, W), rng.integers(0, H)
+            r = rng.integers(1, 4)
+            d.ellipse((x, y, x + r, y + r), fill=(255, 255, 255))
+        d.ellipse((620, 180, 1000, 560), fill=(210, 210, 220), outline=(150, 150, 165), width=8)
+    elif kind == "desert":
+        d.rectangle((0, 0, W, floor_y), fill=(250, 190, 110))
+        d.rectangle((0, floor_y, W, H), fill=(220, 160, 90))
+        d.ellipse((760, 220, 960, 420), fill=(255, 240, 180))
+    # darken edges a touch so characters and captions read
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(shade).rectangle((0, 1380, W, H), fill=(0, 0, 0, 90))
+    im.alpha_composite(shade)
+    return im
+
+
+@lru_cache(None)
+def no_emoji(text):
+    return "".join(ch for ch in text if ord(ch) < 0x2190 or ch in "…’‘“”—–").strip()
+
+
+@lru_cache(None)
+def bubble_img(text, tail="left"):
+    """Comic speech bubble; tail points down-left or down-right."""
+    text = no_emoji(text)
+    f = font(INTER_B, 46)
+    lines = wrap_words(text, f, 560)
+    w = int(max(f.getlength(l) for l in lines)) + 70
+    h = 62 * len(lines) + 50
+    im = Image.new("RGBA", (w + 20, h + 70), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    tx = 70 if tail == "left" else w - 70
+    d.polygon([(tx - 30, h - 6), (tx + 30, h - 6), (tx - 50 if tail == "left" else tx + 50, h + 60)], fill=WHITE, outline=NAVY)
+    d.rounded_rectangle((4, 4, w, h), radius=36, fill=WHITE, outline=NAVY, width=7)
+    d.polygon([(tx - 26, h - 10), (tx + 26, h - 10), (tx - 44 if tail == "left" else tx + 44, h + 50)], fill=WHITE)
+    for i, l in enumerate(lines):
+        d.text((36, 30 + 62 * i), l, font=f, fill=NAVY)
+    return im
+
+
+@lru_cache(None)
+def phone_img(sender, text):
+    """A message notification card (illustration; stories using it are labelled)."""
+    f1, f2 = font(INTER_B, 38), font(INTER_B, 48)
+    text, sender = no_emoji(text), no_emoji(sender)
+    lines = wrap_words(text, f2, 640)
+    w, h = 760, 120 + 62 * len(lines) + 40
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((0, 0, w - 1, h - 1), radius=40, fill=(245, 245, 250, 245), outline=NAVY, width=6)
+    d.ellipse((30, 30, 100, 100), fill=(155, 138, 196))
+    d.text((65, 65), sender[:1].upper(), font=f1, fill=WHITE, anchor="mm")
+    d.text((120, 46), sender, font=f1, fill=NAVY)
+    d.text((w - 40, 46), "now", font=font(INTER_B, 30), fill=(120, 120, 140), anchor="ra")
+    for i, l in enumerate(lines):
+        d.text((40, 120 + 62 * i), l, font=f2, fill=(20, 20, 30))
+    return im
+
+
+# ------------------------------------------------------------------ bleeps
+STRONG = {"fuck", "fucking", "fucked", "motherfucker", "shit", "bullshit", "bitch", "bitches", "asshole", "dick", "pussy", "cunt", "bastard"}
+
+
+def bleep(audio, sr, words):
+    """Beep over strong swears (audio) and mask them in captions. Mild words (damn, hell, ass) stay."""
+    audio = audio.copy()
+    out = []
+    for w, t0, t1, si in words:
+        core = re.sub(r"[^a-z]", "", w.lower())
+        if core in STRONG:
+            i0, i1 = int(t0 * sr), int(min(len(audio), t1 * sr))
+            tt = np.arange(i1 - i0) / sr
+            audio[i0:i1] = 0.35 * np.sin(2 * np.pi * 1000 * tt)
+            w = w[0] + "*" * (len(core) - 1) + re.sub(r"[a-zA-Z]", "", w)[-1:] if re.search(r"[^a-zA-Z]$", w) else w[0] + "*" * (len(w) - 1)
+        out.append((w, t0, t1, si))
+    return audio, out
+
+
 # ------------------------------------------------------------------ helpers
 def ease_out_back(t):
     t = min(max(t, 0), 1)
@@ -309,6 +437,7 @@ def render(spec, voice_audio, sr, spans, words, out_path):
     """spec: one video's JSON (see SPEC.md). spans: per-sentence (t0, t1). words: (w, t0, t1, sentence)."""
     scenes = [s["scene"] for s in spec["sentences"]]
     assert len(scenes) == len(spans)
+    voice_audio, words = bleep(voice_audio, sr, words)
     caps = caption_chunks(words, spec.get("highlight", []))
     audio_dur = len(voice_audio) / sr
     tail = 0.7  # short tail so the end flows back into the start (loop)
@@ -327,6 +456,14 @@ def render(spec, voice_audio, sr, spans, words, out_path):
             events.append(("ding", sstart[i] + 0.1))
         if sc.get("stamp"):
             events.append(("thud", sstart[i] + 0.9))
+        if sc.get("camera") in ("punch", "shake"):
+            events.append(("thud", sstart[i] + 0.02))
+        if sc.get("camera") == "whip":
+            events.append(("whoosh", sstart[i]))
+        if sc.get("phone"):
+            events.append(("ding", sstart[i] + 0.15))
+        if sc.get("bubble"):
+            events.append(("pop", sstart[i] + 0.15))
 
     vid_tmp = TMP / (Path(out_path).stem + "_video.mp4")
     proc = subprocess.Popen(
@@ -337,25 +474,68 @@ def render(spec, voice_audio, sr, spans, words, out_path):
     label = pill(spec["label"], label_color, 40)
     brand = text_img("NAH BRO FILES", 54, ORANGE, stroke=6)
 
+    send = sstart[1:] + [total]
     for fi in range(n_frames):
         t = fi / FPS
         si = max(i for i in range(len(scenes)) if sstart[i] <= t)
         sc = scenes[si]
         lt = t - sstart[si]
+        sdur = max(0.3, send[si] - sstart[si])
         enter = ease_out_back(lt / 0.28)
-        canvas = background(si).copy()
+        canvas = location(sc.get("bg"), si).copy()
+        motion = sc.get("motion")
 
+        # ---- stage: characters (with motion + mid-scene expression swaps)
         stage_floor = 1335
-        for ci, (name, xf, sc_k) in enumerate(sc.get("chars", [])):
+        chars = [list(c) for c in sc.get("chars", [])]
+        sw = sc.get("swap")
+        if sw and lt >= sw.get("at", 0.5) * sdur and sw.get("index", 0) < len(chars):
+            chars[sw.get("index", 0)][0] = sw["to"]
+            swap_t = lt - sw.get("at", 0.5) * sdur
+        else:
+            swap_t = None
+        for ci, (name, xf, sc_k) in enumerate(chars):
             im = svg_png(name, min(int(820 * sc_k), 800))
-            bob = math.sin(t * 3.2 + ci * 1.7) * 10
-            paste_bottom(canvas, im, W * xf, stage_floor + bob + (1 - enter) * 120, 0.75 + 0.25 * enter)
+            x, y = W * xf, stage_floor + math.sin(t * 3.2 + ci * 1.7) * 10
+            if motion == "slide_in":
+                side = -1 if xf < 0.5 else 1
+                x += side * (1 - min(1, ease_out_back(lt / 0.4))) * 700
+            elif motion == "jump":
+                y -= max(0, math.sin(min(lt, 0.5) / 0.5 * math.pi)) * 140
+            elif motion == "shiver":
+                x += math.sin(t * 60 + ci) * 7
+            else:
+                y += (1 - enter) * 120
+            scale = 0.75 + 0.25 * enter if motion not in ("slide_in",) else 1.0
+            if swap_t is not None and sw.get("index", 0) == ci and swap_t < 0.25:
+                scale *= 1 + 0.12 * (1 - swap_t / 0.25)  # pop on expression change
+            paste_bottom(canvas, im, x, y, scale)
 
+        # ---- props
         for ei, (ch, xf, yf, size) in enumerate(sc.get("emoji", [])):
             e = ease_out_back((lt - ei * 0.08) / 0.3)
             if e <= 0:
                 continue
             paste_center(canvas, emoji_img(ch, size), W * xf, 480 + yf * 820 + math.sin(t * 2.6 + ei) * 12, max(0.05, e))
+
+        # ---- speech bubble over a character
+        bub = sc.get("bubble")
+        if bub and lt > 0.15:
+            who = bub.get("who", 0)
+            xf = chars[who][1] if isinstance(who, int) and who < len(chars) else 0.5
+            tail = "left" if xf < 0.55 else "right"
+            im = bubble_img(bub["text"], tail)
+            e = ease_out_back((lt - 0.15) / 0.25)
+            bx = min(max(im.width / 2 + 20, W * xf + (120 if tail == "left" else -120)), W - im.width / 2 - 20)
+            paste_center(canvas, im, bx, 600 - im.height / 2 + 40, max(0.05, e))
+
+        # ---- phone message card
+        ph = sc.get("phone")
+        if ph:
+            e = min(1, max(0, (lt - 0.1) / 0.25))
+            yy = 760 + (1 - ease_out_back(e)) * 600 if e > 0 else None
+            if yy is not None:
+                paste_center(canvas, phone_img(ph.get("from", "Unknown"), ph["text"]), W / 2, yy)
 
         if sc.get("big"):
             e = ease_out_back(lt / 0.25)
@@ -366,6 +546,32 @@ def render(spec, voice_audio, sr, spans, words, out_path):
             e = min(1, (lt - 0.9) / 0.18)
             paste_center(canvas, stamp_img(sc["stamp"]), W / 2, 880, 2.2 - 1.2 * e, alpha=e)
 
+        # ---- camera on the scene layer
+        cam = sc.get("camera")
+        z, dx, dy = 1.0, 0.0, 0.0
+        if cam == "punch":
+            z = 1.0 + 0.16 * min(1, ease_out_back(lt / 0.22))
+        elif cam == "push":
+            z = 1.0 + 0.09 * min(1, lt / sdur)
+        elif cam == "shake" and lt < 0.5:
+            amp = 22 * (1 - lt / 0.5)
+            dx, dy = math.sin(lt * 90) * amp, math.cos(lt * 77) * amp
+        if fi / FPS < 0.5:  # opening hook punch-in, every video
+            z *= 1.12 - 0.12 * (t / 0.5)
+        if z != 1.0 or dx or dy:
+            cw, ch_ = int(W / z), int(H / z)
+            cx0 = int((W - cw) / 2 - dx)
+            cy0 = int((H - ch_) / 2.6 - dy)
+            cx0, cy0 = min(max(cx0, 0), W - cw), min(max(cy0, 0), H - ch_)
+            canvas = canvas.crop((cx0, cy0, cx0 + cw, cy0 + ch_)).resize((W, H), Image.BILINEAR)
+        if cam == "whip" and lt < 0.2 and si:
+            off = int((1 - lt / 0.2) * W * 0.35)
+            canvas = Image.fromarray(np.roll(np.asarray(canvas), off, axis=1))
+        elif si and lt < 0.08:  # quick flash cut between scenes
+            fl = Image.new("RGBA", (W, H), (255, 255, 255, int(70 * (1 - lt / 0.08))))
+            canvas.alpha_composite(fl)
+
+        # ---- HUD (not affected by camera)
         canvas.alpha_composite(brand, (40, 70))
         canvas.alpha_composite(label, (W - label.width - 40, 80))
         if "flags" in sc:
@@ -384,12 +590,6 @@ def render(spec, voice_audio, sr, spans, words, out_path):
             active = max(i for i, st in enumerate(starts) if st <= t) if any(st <= t for st in starts) else 0
             k = ease_out_back((t - c0) / 0.16)
             paste_center(canvas, caption_img(ws, flags, active), W / 2, 1460, 0.6 + 0.4 * k)
-
-        # hook: punch-in zoom on the opening second (pattern interrupt)
-        if t < 0.5:
-            z = 1.12 - 0.12 * (t / 0.5)
-            cw, ch_ = int(W / z), int(H / z)
-            canvas = canvas.crop(((W - cw) // 2, (H - ch_) // 2, (W - cw) // 2 + cw, (H - ch_) // 2 + ch_)).resize((W, H), Image.BILINEAR)
 
         proc.stdin.write(canvas.convert("RGB").tobytes())
     proc.stdin.close()

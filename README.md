@@ -18,6 +18,9 @@ content/queue/DATE/*.json  --push-->  GitHub Actions (.github/workflows/daily.ym
 Actions tab → **Daily videos** → Run workflow (pick a date, untick *publish* to render only).
 Rendered videos are kept 7 days as a download on each run.
 
+## Viral Intelligence Engine
+Research, Viral Score, database, weekly learning loop and experiments: see **docs/ENGINE.md**.
+
 ## Files
 - `SPEC.md` — script format and writing rules.
 - `config.json` — Buffer channel IDs, post times, voice rotation.

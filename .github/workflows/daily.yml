@@ -15,6 +15,10 @@ on:
         description: "Schedule in Buffer (uncheck to only render)"
         type: boolean
         default: true
+      draft:
+        description: "Test mode: create Buffer drafts only (nothing goes live)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -50,6 +54,7 @@ jobs:
         run: |
           ARGS="${{ github.event.inputs.date }}"
           if [ "${{ github.event.inputs.publish }}" = "false" ]; then ARGS="$ARGS --no-publish"; fi
+          if [ "${{ github.event.inputs.draft }}" = "true" ]; then ARGS="$ARGS --draft"; fi
           if [ -z "$BUFFER_API_KEY" ] && [ "${{ github.event.inputs.publish }}" != "false" ]; then
             echo "::error::BUFFER_API_KEY secret is missing (Settings > Secrets and variables > Actions)"; exit 1
           fi
@@ -69,7 +74,7 @@ jobs:
         run: |
           git config user.name "nahbro-bot"
           git config user.email "nahbro-bot@users.noreply.github.com"
-          git add logs content || true
+          git add logs content data || true
           git commit -m "Daily run log $(date -u +%F)" || echo "nothing to commit"
           git pull --rebase -q || true
           git push || true

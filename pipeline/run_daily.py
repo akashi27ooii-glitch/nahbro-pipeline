@@ -17,6 +17,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).parent))
 from render import render  # noqa: E402
 from tts import voice_sentences, SR  # noqa: E402
+import db  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
 CFG = json.loads((REPO / "config.json").read_text())
@@ -35,7 +36,17 @@ def check_spec(spec):
     for k in ("title", "caption", "sentences"):
         if not spec.get(k):
             problems.append(f"missing {k}")
+    assets = {p.stem for p in (REPO / "assets" / "cast").glob("*.svg")}
+    for i, s in enumerate(spec.get("sentences", [])):
+        sc = s.get("scene", {})
+        names = [c[0] for c in sc.get("chars", [])] + ([sc["swap"]["to"]] if sc.get("swap") else [])
+        bad = [n for n in names if n not in assets]
+        if bad:
+            problems.append(f"sentence {i + 1}: unknown character asset {bad}")
     text = " ".join(s["text"] for s in spec.get("sentences", []))
+    first = " ".join(spec["sentences"][0]["text"].split()[:20]).lower() if spec.get("sentences") else ""
+    if re.search(r"\b(fuck\w*|shit\w*|bitch\w*)", first + " " + spec.get("title", "").lower()):
+        problems.append("no strong profanity in the title or the first line (ad suitability)")
     if re.search(r"@\w|https?://|\b\d{3}[-.\s]\d{3}[-.\s]\d{4}\b", text):
         problems.append("narration contains a handle, link or phone number")
     return problems
@@ -53,6 +64,7 @@ def due_time(date, hhmm, index):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     publish = "--no-publish" not in sys.argv
+    draft = "--draft" in sys.argv  # test mode: Buffer drafts, nothing goes live, day stays in queue
     date = dt.date.fromisoformat(args[0]) if args else dt.datetime.now(TZ).date()
     day = REPO / "content" / "queue" / date.isoformat()
     log = {"date": date.isoformat(), "started": dt.datetime.now(TZ).isoformat(), "videos": [], "errors": []}
@@ -60,14 +72,17 @@ def main():
         print(f"{date} already built and scheduled; nothing to do")
         return 0
     if not day.exists():
-        log["errors"].append(f"no scripts in {day.relative_to(REPO)}")
-        write_log(log)
-        print(log["errors"][-1])
-        return 1
+        # Not an error by itself (e.g. a push that added a future day). The morning task reports missed days.
+        print(f"nothing queued for {date} in {day.relative_to(REPO)}")
+        return 0
 
     out_dir = REPO / "build" / date.isoformat()
     out_dir.mkdir(parents=True, exist_ok=True)
-    specs = sorted(day.glob("*.json"))
+    specs = sorted(p for p in day.glob("*.json") if p.name != "concepts.json")
+    con = db.connect()
+    if (day / "concepts.json").exists() and publish:
+        c = json.loads((day / "concepts.json").read_text())
+        db.add_concepts(con, date.isoformat(), c["concepts"])
     release = None
     if publish:
         from publish import get_or_create_release
@@ -86,6 +101,10 @@ def main():
                 continue
             voice = spec.get("voice") or CFG["voices"][(date.toordinal() + idx) % len(CFG["voices"])]
             entry["voice"] = voice
+            exp = CFG.get("active_experiment")
+            if exp and not spec.get("experiment"):
+                arm = voice if exp["variable"] == "voice" else spec.get(exp["variable"], "unspecified")
+                spec["experiment"] = {"name": exp["name"], "arm": arm}
             sentences = [s["text"] for s in spec["sentences"]]
             audio, spans, words = voice_sentences(sentences, voice=voice, speed=spec.get("speed", CFG["speed"]), pause=CFG.get("sentence_pause", 0.18))
             entry["word_timing"] = "kokoro" if voice_sentences.native_timing else "estimated"
@@ -109,12 +128,15 @@ def main():
                 text += "\n\nSources: " + " | ".join(spec["sources"])
             entry["posts"] = []
             for ch in CFG["channels"]:
-                res = schedule_post(ch, url, cover, text, due_utc, youtube_title=spec["title"])
+                res = schedule_post(ch, url, cover, text, due_utc, youtube_title=spec["title"], draft=draft)
                 res["channel"] = ch["name"]
+                res["service"] = ch["service"]
                 entry["posts"].append(res)
                 if not res["ok"]:
                     log["errors"].append(f"{path.name} -> {ch['name']}: {res['error']}")
             entry["status"] = "scheduled" if all(p["ok"] for p in entry["posts"]) else "partly failed"
+            if not draft:
+                db.record_video(con, date.isoformat(), path.name, spec, entry)
         except Exception as e:  # keep going with the other videos
             entry["status"] = "failed"
             entry["error"] = f"{type(e).__name__}: {e}"
@@ -123,7 +145,7 @@ def main():
 
     log["finished"] = dt.datetime.now(TZ).isoformat()
     write_log(log)
-    if publish and not log["errors"]:
+    if publish and not draft and not log["errors"]:
         done = REPO / "content" / "done" / date.isoformat()
         done.parent.mkdir(parents=True, exist_ok=True)
         if done.exists():

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1340" width="1600" height="1340"><rect width="1600" height="1340" fill="#1B2440"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 3170" width="1600" height="3170"><rect width="1600" height="3170" fill="#1B2440"/>
 <text x="40" y="78" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="52" fill="#F28C28">NAH BRO FILES</text>
 <text x="500" y="78" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" fill="#F5EFE6">cast sheet v1</text>
 <g transform="translate(0 120)">
@@ -160,12 +160,171 @@
 </g><g transform="translate(800 730)">
   <rect x="16" y="0" width="368" height="500" rx="24" fill="#FFFFFF"/>
   
+  <circle cx="200" cy="92" r="46" fill="#3B2418" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M106 500 L118 372 Q200 336 282 372 L294 500 Z" fill="#2A9D8F" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="178" y="300" width="44" height="56" fill="#C68A63" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="215" rx="88" ry="96" fill="#C68A63" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="112" cy="222" rx="12" ry="18" fill="#C68A63" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="288" cy="222" rx="12" ry="18" fill="#C68A63" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M110 200 Q112 110 200 108 Q288 110 290 200 Q260 150 200 150 Q140 150 110 200 Z" fill="#3B2418" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="166" cy="215" r="14" fill="#fff" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="234" cy="215" r="14" fill="#fff" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="166" cy="216" r="5" fill="#1B2440"/><circle cx="234" cy="216" r="5" fill="#1B2440"/>
+  <path d="M148 180 Q166 168 182 180" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M218 180 Q234 168 252 180" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="272" rx="14" ry="18" fill="#1B2440"/>
+  <circle cx="112" cy="246" r="7" fill="#F28C28" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="288" cy="246" r="7" fill="#F28C28" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="200.0" y="550" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="34" fill="#F5EFE6">Kayla</text>
+  <text x="200.0" y="588" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#B8BED3">shocked</text>
+</g><g transform="translate(1200 730)">
+  <rect x="16" y="0" width="368" height="500" rx="24" fill="#FFFFFF"/>
+  
+  <circle cx="200" cy="92" r="46" fill="#3B2418" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M106 500 L118 372 Q200 336 282 372 L294 500 Z" fill="#2A9D8F" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="178" y="300" width="44" height="56" fill="#C68A63" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="215" rx="88" ry="96" fill="#C68A63" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="112" cy="222" rx="12" ry="18" fill="#C68A63" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="288" cy="222" rx="12" ry="18" fill="#C68A63" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M110 200 Q112 110 200 108 Q288 110 290 200 Q260 150 200 150 Q140 150 110 200 Z" fill="#3B2418" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="166" cy="215" r="9" fill="#1B2440"/><circle cx="234" cy="215" r="9" fill="#1B2440"/>
+  <circle cx="169" cy="212" r="3" fill="#fff"/><circle cx="237" cy="212" r="3" fill="#fff"/>
+  <path d="M148 186 L182 198" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M252 186 L218 198" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M182 276 Q200 262 218 276" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="112" cy="246" r="7" fill="#F28C28" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="288" cy="246" r="7" fill="#F28C28" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="200.0" y="550" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="34" fill="#F5EFE6">Kayla</text>
+  <text x="200.0" y="588" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#B8BED3">angry</text>
+</g><g transform="translate(0 1340)">
+  <rect x="16" y="0" width="368" height="500" rx="24" fill="#FFFFFF"/>
+  
+  <circle cx="200" cy="92" r="46" fill="#3B2418" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M106 500 L118 372 Q200 336 282 372 L294 500 Z" fill="#2A9D8F" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="178" y="300" width="44" height="56" fill="#C68A63" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="215" rx="88" ry="96" fill="#C68A63" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="112" cy="222" rx="12" ry="18" fill="#C68A63" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="288" cy="222" rx="12" ry="18" fill="#C68A63" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M110 200 Q112 110 200 108 Q288 110 290 200 Q260 150 200 150 Q140 150 110 200 Z" fill="#3B2418" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M154 216 Q166 208 178 216" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M222 216 Q234 208 246 216" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150 190 Q166 182 180 192" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M220 186 Q234 176 250 186" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M180 270 Q204 280 222 260" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="112" cy="246" r="7" fill="#F28C28" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="288" cy="246" r="7" fill="#F28C28" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="200.0" y="550" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="34" fill="#F5EFE6">Kayla</text>
+  <text x="200.0" y="588" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#B8BED3">smug</text>
+</g><g transform="translate(400 1340)">
+  <rect x="16" y="0" width="368" height="500" rx="24" fill="#FFFFFF"/>
+  
+  
+  <path d="M106 500 L118 372 Q200 336 282 372 L294 500 Z" fill="#3D5A80" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="178" y="300" width="44" height="56" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="215" rx="88" ry="96" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="112" cy="222" rx="12" ry="18" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="288" cy="222" rx="12" ry="18" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M114 190 Q112 116 200 112 Q288 116 286 190 L270 160 L130 160 Z" fill="#1A1A1A" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="166" cy="215" r="14" fill="#fff" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="234" cy="215" r="14" fill="#fff" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="166" cy="216" r="5" fill="#1B2440"/><circle cx="234" cy="216" r="5" fill="#1B2440"/>
+  <path d="M148 180 Q166 168 182 180" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M218 180 Q234 168 252 180" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="272" rx="14" ry="18" fill="#1B2440"/>
+  <rect x="236" y="400" width="44" height="76" rx="8" fill="#1B2440" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="244" y="410" width="28" height="50" rx="3" fill="#7FD1FF"/>
+  <ellipse cx="258" cy="470" rx="26" ry="14" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="200.0" y="550" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="34" fill="#F5EFE6">Marcus</text>
+  <text x="200.0" y="588" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#B8BED3">shocked</text>
+</g><g transform="translate(800 1340)">
+  <rect x="16" y="0" width="368" height="500" rx="24" fill="#FFFFFF"/>
+  
+  
+  <path d="M106 500 L118 372 Q200 336 282 372 L294 500 Z" fill="#3D5A80" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="178" y="300" width="44" height="56" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="215" rx="88" ry="96" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="112" cy="222" rx="12" ry="18" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="288" cy="222" rx="12" ry="18" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M114 190 Q112 116 200 112 Q288 116 286 190 L270 160 L130 160 Z" fill="#1A1A1A" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="166" cy="215" r="9" fill="#1B2440"/><circle cx="234" cy="215" r="9" fill="#1B2440"/>
+  <circle cx="169" cy="212" r="3" fill="#fff"/><circle cx="237" cy="212" r="3" fill="#fff"/>
+  <path d="M148 186 L182 198" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M252 186 L218 198" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M182 276 Q200 262 218 276" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="236" y="400" width="44" height="76" rx="8" fill="#1B2440" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="244" y="410" width="28" height="50" rx="3" fill="#7FD1FF"/>
+  <ellipse cx="258" cy="470" rx="26" ry="14" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="200.0" y="550" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="34" fill="#F5EFE6">Marcus</text>
+  <text x="200.0" y="588" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#B8BED3">angry</text>
+</g><g transform="translate(1200 1340)">
+  <rect x="16" y="0" width="368" height="500" rx="24" fill="#FFFFFF"/>
+  
+  
+  <path d="M106 500 L118 372 Q200 336 282 372 L294 500 Z" fill="#3D5A80" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="178" y="300" width="44" height="56" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="215" rx="88" ry="96" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="112" cy="222" rx="12" ry="18" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="288" cy="222" rx="12" ry="18" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M114 190 Q112 116 200 112 Q288 116 286 190 L270 160 L130 160 Z" fill="#1A1A1A" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M154 216 Q166 208 178 216" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M222 216 Q234 208 246 216" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150 190 Q166 182 180 192" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M220 186 Q234 176 250 186" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M180 270 Q204 280 222 260" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="236" y="400" width="44" height="76" rx="8" fill="#1B2440" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="244" y="410" width="28" height="50" rx="3" fill="#7FD1FF"/>
+  <ellipse cx="258" cy="470" rx="26" ry="14" fill="#8D5A3B" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="200.0" y="550" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="34" fill="#F5EFE6">Marcus</text>
+  <text x="200.0" y="588" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#B8BED3">smug</text>
+</g><g transform="translate(0 1950)">
+  <rect x="16" y="0" width="368" height="500" rx="24" fill="#FFFFFF"/>
+  
+  <path d="M108 190 Q100 330 140 360 L260 360 Q300 330 292 190 Z" fill="#F4A6C0" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M106 500 L118 372 Q200 336 282 372 L294 500 Z" fill="#9B8AC4" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="178" y="300" width="44" height="56" fill="#F1C6A8" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="215" rx="88" ry="96" fill="#F1C6A8" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="112" cy="222" rx="12" ry="18" fill="#F1C6A8" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="288" cy="222" rx="12" ry="18" fill="#F1C6A8" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M110 205 Q110 110 200 108 Q290 110 290 205 Q250 140 170 150 Q130 160 110 205 Z" fill="#F4A6C0" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="166" cy="215" r="14" fill="#fff" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="234" cy="215" r="14" fill="#fff" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="166" cy="216" r="5" fill="#1B2440"/><circle cx="234" cy="216" r="5" fill="#1B2440"/>
+  <path d="M148 180 Q166 168 182 180" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M218 180 Q234 168 252 180" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="272" rx="14" ry="18" fill="#1B2440"/>
+  <circle cx="166" cy="215" r="22" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="234" cy="215" r="22" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M188 213 L212 213" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="200.0" y="550" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="34" fill="#F5EFE6">Tash</text>
+  <text x="200.0" y="588" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#B8BED3">shocked</text>
+</g><g transform="translate(400 1950)">
+  <rect x="16" y="0" width="368" height="500" rx="24" fill="#FFFFFF"/>
+  
+  <path d="M108 190 Q100 330 140 360 L260 360 Q300 330 292 190 Z" fill="#F4A6C0" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M106 500 L118 372 Q200 336 282 372 L294 500 Z" fill="#9B8AC4" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="178" y="300" width="44" height="56" fill="#F1C6A8" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="215" rx="88" ry="96" fill="#F1C6A8" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="112" cy="222" rx="12" ry="18" fill="#F1C6A8" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="288" cy="222" rx="12" ry="18" fill="#F1C6A8" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M110 205 Q110 110 200 108 Q290 110 290 205 Q250 140 170 150 Q130 160 110 205 Z" fill="#F4A6C0" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="166" cy="215" r="9" fill="#1B2440"/><circle cx="234" cy="215" r="9" fill="#1B2440"/>
+  <circle cx="169" cy="212" r="3" fill="#fff"/><circle cx="237" cy="212" r="3" fill="#fff"/>
+  <path d="M148 186 L182 198" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M252 186 L218 198" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M182 276 Q200 262 218 276" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="166" cy="215" r="22" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="234" cy="215" r="22" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M188 213 L212 213" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="200.0" y="550" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="34" fill="#F5EFE6">Tash</text>
+  <text x="200.0" y="588" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#B8BED3">angry</text>
+</g><g transform="translate(800 1950)">
+  <rect x="16" y="0" width="368" height="500" rx="24" fill="#FFFFFF"/>
+  
+  <path d="M108 190 Q100 330 140 360 L260 360 Q300 330 292 190 Z" fill="#F4A6C0" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M106 500 L118 372 Q200 336 282 372 L294 500 Z" fill="#9B8AC4" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="178" y="300" width="44" height="56" fill="#F1C6A8" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="215" rx="88" ry="96" fill="#F1C6A8" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="112" cy="222" rx="12" ry="18" fill="#F1C6A8" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="288" cy="222" rx="12" ry="18" fill="#F1C6A8" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M110 205 Q110 110 200 108 Q290 110 290 205 Q250 140 170 150 Q130 160 110 205 Z" fill="#F4A6C0" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M154 216 Q166 208 178 216" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M222 216 Q234 208 246 216" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150 190 Q166 182 180 192" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M220 186 Q234 176 250 186" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M180 270 Q204 280 222 260" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="166" cy="215" r="22" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="234" cy="215" r="22" fill="none" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M188 213 L212 213" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="200.0" y="550" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="34" fill="#F5EFE6">Tash</text>
+  <text x="200.0" y="588" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#B8BED3">smug</text>
+</g><g transform="translate(1200 1950)">
+  <rect x="16" y="0" width="368" height="500" rx="24" fill="#FFFFFF"/>
+  
   <path d="M140 80 L140 460" stroke="#1B2440" stroke-width="12" stroke-linecap="round"/>
   <path d="M146 90 Q220 60 280 100 Q330 130 290 170 Q240 210 146 200 Z" fill="#E63946" stroke="#1B2440" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
   <ellipse cx="140" cy="464" rx="40" ry="12" fill="#1B2440"/>
   <text x="200.0" y="550" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="34" fill="#F5EFE6">Red flag</text>
   <text x="200.0" y="588" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#B8BED3">counter icon</text>
-</g><g transform="translate(1200 730)">
+</g><g transform="translate(0 2560)">
   <rect x="16" y="0" width="368" height="500" rx="24" fill="#FFFFFF"/>
   
   <g transform="rotate(-12 200 250)">

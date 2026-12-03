@@ -1,26 +1,47 @@
 # Script format (what the daily writer produces)
 
-Each day gets a folder `content/queue/YYYY-MM-DD/` with three files:
-`v1_morning.json`, `v2_afternoon.json`, `v3_evening.json`.
+Each day gets a folder `content/queue/YYYY-MM-DD/` with:
+
+- `concepts.json`: 6-8 scored candidate ideas (see Viral Score below). `pipeline/score.py` ranks them and marks the 3 selected.
+- `v1_morning.json`, `v2_afternoon.json`, `v3_evening.json`: the 3 selected scripts.
+
 Pushing that folder to `main` starts the build automatically.
+
+## concepts.json
+
+```json
+{"date": "2026-12-04", "concepts": [
+  {"slug": "wrong-groupchat", "label": "FICTION", "category": "relationship drama",
+   "logline": "One sentence of the story.", "hook": "The first spoken line.",
+   "inspired_by": ["research url or pattern name: what we borrowed (structure only, never the script)"],
+   "scores": {"hook": 8, "emotion": 7, "curiosity": 9, "relatability": 8, "originality": 6,
+              "retention": 7, "shareability": 8, "comments": 9, "visual": 7, "audience": 7},
+   "why": "Short reasoning for the scores."}
+]}
+```
+
+Scores are **predictions** (0-10 per dimension, rubric in `pipeline/score.py`). Run
+`python pipeline/score.py content/queue/<date>/concepts.json`. It adds `viral_score` (0-100), `weaknesses` and `selected`.
 
 ## One video
 
 ```json
 {
+  "concept": "wrong-groupchat",
+  "viral_score": 78.4,
   "label": "TRUE STORY | INTERNET STORY | DRAMATIZED | FICTION | FACTS",
   "label_color": [46, 160, 90],
-  "slot": "morning",
-  "post_time": "12:00",
-  "title": "YouTube title, under 70 characters, no clickbait lies",
-  "caption": "One or two lines for the post. Say (Fictional story) when it is.",
+  "category": "relationship drama | crazy relationship story | funny confession | unbelievable true story | internet drama | funny situation | crazy facts | unexpected twist | controversial everyday situation | who's right",
+  "structure": "e.g. cold open -> rewind -> escalation -> twist | countdown, worst last | confession that gets worse | argument that escalates | choose-a-side debate",
+  "hook_style": "statement | question | mid-action | confession | number",
+  "slot": "morning", "post_time": "12:00",
+  "title": "YouTube title, under 70 characters, no lies",
+  "caption": "One or two lines. Say (Fictional story) when it is.",
   "hashtags": "#storytime #plottwist ...",
-  "sources": ["two or more for TRUE STORY and FACTS"],
-  "highlight": ["WORDS", "TO", "COLOUR", "ORANGE", "IN", "CAPTIONS"],
-  "voice": "optional: am_michael | am_puck | am_fenrir (else rotates)",
-  "sentences": [
-    {"text": "One spoken sentence.", "scene": { ... }}
-  ]
+  "sources": ["full URLs, 2+ for TRUE STORY and FACTS"],
+  "highlight": ["WORDS", "TO", "COLOUR", "ORANGE"],
+  "voice": "optional; leave empty while the voice experiment runs",
+  "sentences": [{"text": "One spoken sentence.", "scene": {}}]
 }
 ```
 
@@ -31,19 +52,31 @@ INTERNET STORY `[70,130,220]`, DRAMATIZED `[200,90,140]`.
 
 | key | what it does |
 |---|---|
-| `chars` | list of `[asset, x (0-1), scale]`. Assets: `dez_neutral`, `dez_shocked`, `dez_smug`, `kayla_main`, `marcus_boyfriend`, `tash_bestie`. Scale 1.0 = two people side by side, 1.15 = one person, 1.5-1.6 = Dez full body. |
-| `emoji` | list of `[emoji, x (0-1), y (0-1), size px]` props. 2-3 max. Sizes 160-460. |
-| `dez` | corner reaction bubble: `neutral`, `shocked`, `smug`, or null. Null when Dez is already on stage. |
-| `big` | 1-4 word headline above the stage. Use on maybe a third of scenes. |
-| `flags` | red-flag counter (relationship stories only). Increase it on the sentence that names the flag. |
-| `stamp` | last scene only: verdict text, 2-5 words. |
+| `bg` | location: `room`, `restaurant`, `street_night`, `office`, `school`, `space`, `desert`, or omit for the brand gradient |
+| `chars` | list of `[asset, x (0-1), scale]`. Assets: `dez_neutral`, `dez_shocked`, `dez_smug`; `kayla_main`, `kayla_shocked`, `kayla_angry`, `kayla_smug`; `marcus_boyfriend`, `marcus_shocked`, `marcus_angry`, `marcus_smug`; `tash_bestie`, `tash_shocked`, `tash_angry`, `tash_smug`. Scale 1.0 = two people, 1.15 = one, 1.5-1.6 = Dez full body. |
+| `swap` | visual punchline: `{"index": 0, "to": "kayla_shocked", "at": 0.5}` changes that character's face partway through the sentence |
+| `motion` | `slide_in` (enter from the sides), `jump` (shock hop), `shiver` (cold/nervous) |
+| `camera` | `punch` (fast zoom + hit), `push` (slow zoom), `shake` (impact), `whip` (fast slide transition) |
+| `bubble` | `{"who": 0, "text": "short line of dialogue"}` speech bubble over character 0/1 |
+| `phone` | `{"from": "Tash", "text": "message text"}` message card (stories using it are FICTION/INTERNET STORY) |
+| `emoji` | `[[emoji, x, y, size px]]` props, 2-3 max, sizes 160-460 |
+| `dez` | corner reaction: `neutral`, `shocked`, `smug`, or null when Dez is on stage |
+| `big` | 1-4 word headline above the stage, about a third of scenes |
+| `flags` | red-flag counter (relationship stories) |
+| `stamp` | last scene only: 2-5 word verdict |
+
+Something should change visually every sentence: new location, camera move, expression swap, bubble, prop or cut to Dez.
+No emoji inside `bubble`/`phone` text.
 
 ## Writing rules
 
-1. First sentence is the hook: a curiosity gap plus the payoff promise, no intro. ("Bro paid for two pizzas with something now worth millions.")
-2. 25-50 seconds spoken (about 70-140 words). Sentences short. Write numbers the way they are said ("ten thousand", "eighteen-thirties").
-3. The last line should flow back into the first line, so the loop feels seamless.
-4. Narrator is Dez: talks like a friend, slang where natural (bro, nah, this dude, lowkey). No profanity, no slurs, no mocking looks, race, disability or sexuality.
-5. TRUE STORY and FACTS: every claim checked against 2 independent sources, listed in `sources`. Unsure = cut it.
-6. Relationship drama is FICTION or INTERNET STORY (retold, details changed). Never a real, identifiable private person. No minors in relationship stories. No fake screenshots.
-7. Vary formats day to day; don't reuse the same hook wording twice in a week.
+1. **First 1-2 seconds**: start with the most interesting part (mid-action, outrageous claim, confession). No intro, no "so today".
+2. **Seconds 2-8**: set up the situation and the open question.
+3. **Middle**: a new turn, detail or joke every sentence. No filler, no repeating.
+4. **End**: payoff, reveal or twist; for debate stories, a genuine "who's wrong?" Endings that flow back into the opening line help loops. No "like and subscribe".
+5. 30-60 seconds (about 80-150 words); quality over a fixed length. Write numbers as spoken.
+6. Dez talks like a friend: "Bro, what?", "Nah, that's crazy", "This girl really said...". Natural, not forced.
+7. **Profanity**: allowed where natural. Strong swears (f-word, s-word, b-word...) are auto-bleeped and masked in captions; never in the title or first line (ad suitability). Mild words (damn, hell) are fine. No slurs, ever; no mocking looks, race, disability or sexuality.
+8. TRUE STORY and FACTS: every claim verified with 2+ independent reliable sources, full URLs in `sources`. Unsure = cut it.
+9. Relationship drama is FICTION or INTERNET STORY (retold premise, details changed). No real identifiable private person. No minors in relationship stories.
+10. Never copy another creator's script, wording, characters or voice. Borrow structures and techniques only, and record what was borrowed in `inspired_by`.

@@ -5,7 +5,6 @@ land exactly on sentence boundaries. Kokoro also reports when each word starts
 and ends, which drives the word-by-word captions.
 """
 import numpy as np
-import soundfile as sf
 
 SR = 24000
 _pipes = {}
@@ -59,5 +58,6 @@ def voice_sentences(sentences, voice="am_michael", speed=1.2, pause=0.18, out_wa
         t += pause
     full = np.concatenate(audio)
     if out_wav:
+        import soundfile as sf
         sf.write(out_wav, full, SR)
     return full, spans, words

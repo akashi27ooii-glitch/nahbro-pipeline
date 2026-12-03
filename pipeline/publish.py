@@ -66,7 +66,7 @@ def _buffer(query, variables):
     return data
 
 
-def schedule_post(channel, video_url, cover_url, text, due_utc_iso, youtube_title=None):
+def schedule_post(channel, video_url, cover_url, text, due_utc_iso, youtube_title=None, draft=False):
     """channel: dict from config.json (id, service, scheduling)."""
     meta = {}
     if channel["service"] == "youtube":
@@ -84,6 +84,8 @@ def schedule_post(channel, video_url, cover_url, text, due_utc_iso, youtube_titl
         "dueAt": due_utc_iso,
         "metadata": meta,
     }
+    if draft:
+        base["saveToDraft"] = True
     # Buffer's docs show two shapes for video assets; try the current one first.
     shapes = [
         [{"video": {"url": video_url}}],

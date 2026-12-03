@@ -26,5 +26,10 @@
     "am_fenrir"
   ],
   "speed": 1.2,
-  "sentence_pause": 0.18
+  "sentence_pause": 0.18,
+  "active_experiment": {
+    "name": "voice-3way",
+    "variable": "voice",
+    "note": "Rotate voices; keep hook style, length, labels and animation rules unchanged until it concludes."
+  }
 }

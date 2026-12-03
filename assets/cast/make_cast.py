@@ -14,7 +14,7 @@ GREY = "#9A9AA8"
 GREY_DK = "#5E5E6E"
 S = f'stroke="{NAVY}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"'
 
-OUT = Path(__file__).parent / "out"
+OUT = Path(__file__).parent
 
 
 # ---------------------------------------------------------------- Dez
@@ -75,7 +75,7 @@ def dez(expr="neutral"):
 
 
 # ---------------------------------------------------------------- humans
-def human(skin, hair, top, hair_style, extra=""):
+def human(skin, hair, top, hair_style, extra="", expr="neutral"):
     # hair behind head
     back = {
         "bun": f'<circle cx="200" cy="92" r="46" fill="{hair}" {S}/>',
@@ -95,29 +95,47 @@ def human(skin, hair, top, hair_style, extra=""):
   <ellipse cx="112" cy="222" rx="12" ry="18" fill="{skin}" {S}/>
   <ellipse cx="288" cy="222" rx="12" ry="18" fill="{skin}" {S}/>
   {front}
-  <circle cx="166" cy="215" r="9" fill="{NAVY}"/><circle cx="234" cy="215" r="9" fill="{NAVY}"/>
-  <circle cx="169" cy="212" r="3" fill="#fff"/><circle cx="237" cy="212" r="3" fill="#fff"/>
-  <path d="M150 192 Q166 184 180 192" fill="none" {S}/><path d="M220 192 Q234 184 250 192" fill="none" {S}/>
-  <path d="M184 268 Q200 278 216 268" fill="none" {S}/>
+  {face(expr)}
   {extra}'''
 
 
-def kayla():  # main character
+def face(expr):
+    eyes = f'''<circle cx="166" cy="215" r="9" fill="{NAVY}"/><circle cx="234" cy="215" r="9" fill="{NAVY}"/>
+  <circle cx="169" cy="212" r="3" fill="#fff"/><circle cx="237" cy="212" r="3" fill="#fff"/>'''
+    if expr == "shocked":
+        return f'''<circle cx="166" cy="215" r="14" fill="#fff" {S}/><circle cx="234" cy="215" r="14" fill="#fff" {S}/>
+  <circle cx="166" cy="216" r="5" fill="{NAVY}"/><circle cx="234" cy="216" r="5" fill="{NAVY}"/>
+  <path d="M148 180 Q166 168 182 180" fill="none" {S}/><path d="M218 180 Q234 168 252 180" fill="none" {S}/>
+  <ellipse cx="200" cy="272" rx="14" ry="18" fill="{NAVY}"/>'''
+    if expr == "angry":
+        return eyes + f'''
+  <path d="M148 186 L182 198" fill="none" {S}/><path d="M252 186 L218 198" fill="none" {S}/>
+  <path d="M182 276 Q200 262 218 276" fill="none" {S}/>'''
+    if expr == "smug":
+        return f'''<path d="M154 216 Q166 208 178 216" fill="none" {S}/><path d="M222 216 Q234 208 246 216" fill="none" {S}/>
+  <path d="M150 190 Q166 182 180 192" fill="none" {S}/><path d="M220 186 Q234 176 250 186" fill="none" {S}/>
+  <path d="M180 270 Q204 280 222 260" fill="none" {S}/>'''
+    return eyes + f'''
+  <path d="M150 192 Q166 184 180 192" fill="none" {S}/><path d="M220 192 Q234 184 250 192" fill="none" {S}/>
+  <path d="M184 268 Q200 278 216 268" fill="none" {S}/>'''
+
+
+def kayla(expr="neutral"):  # main character
     earrings = f'<circle cx="112" cy="246" r="7" fill="{ORANGE}" {S}/><circle cx="288" cy="246" r="7" fill="{ORANGE}" {S}/>'
-    return human("#C68A63", "#3B2418", "#2A9D8F", "bun", earrings)
+    return human("#C68A63", "#3B2418", "#2A9D8F", "bun", earrings, expr)
 
 
-def marcus():  # the boyfriend, always on his phone
+def marcus(expr="neutral"):  # the boyfriend, always on his phone
     phone = f'''<rect x="236" y="400" width="44" height="76" rx="8" fill="{NAVY}" {S}/>
   <rect x="244" y="410" width="28" height="50" rx="3" fill="#7FD1FF"/>
   <ellipse cx="258" cy="470" rx="26" ry="14" fill="#8D5A3B" {S}/>'''
-    return human("#8D5A3B", "#1A1A1A", "#3D5A80", "short", phone)
+    return human("#8D5A3B", "#1A1A1A", "#3D5A80", "short", phone, expr)
 
 
-def tash():  # the bestie
+def tash(expr="neutral"):  # the bestie
     glasses = f'''<circle cx="166" cy="215" r="22" fill="none" {S}/><circle cx="234" cy="215" r="22" fill="none" {S}/>
   <path d="M188 213 L212 213" {S}/>'''
-    return human("#F1C6A8", "#F4A6C0", "#9B8AC4", "long", glasses)
+    return human("#F1C6A8", "#F4A6C0", "#9B8AC4", "long", glasses, expr)
 
 
 # ---------------------------------------------------------------- props
@@ -145,6 +163,7 @@ CAST = {
     "kayla_main": kayla(),
     "marcus_boyfriend": marcus(),
     "tash_bestie": tash(),
+    **{f"{n}_{e}": fn(e) for n, fn in (("kayla", kayla), ("marcus", marcus), ("tash", tash)) for e in ("shocked", "angry", "smug")},
     "prop_red_flag": red_flag(),
     "prop_verdict_stamp": verdict_stamp(),
 }
@@ -172,11 +191,12 @@ def main():
 
     # cast sheet: 4 x 2 grid of 400x500 cells + caption band
     cols, cw, ch, cap = 4, 400, 500, 110
-    W, H = cols * cw, 2 * (ch + cap) + 120
+    rows = -(-len(CAST) // cols)
+    W, H = cols * cw, rows * (ch + cap) + 120
     cells = []
     for i, (name, inner) in enumerate(CAST.items()):
         x, y = (i % cols) * cw, 120 + (i // cols) * (ch + cap)
-        title, sub = LABELS[name]
+        title, sub = LABELS.get(name, (name.split('_')[0].title(), name.split('_')[1]))
         cells.append(f'''<g transform="translate({x} {y})">
   <rect x="16" y="0" width="{cw-32}" height="{ch}" rx="24" fill="#FFFFFF"/>
   {inner}
