@@ -1,9 +1,9 @@
 {
  "date": "2026-12-02",
- "collected_at": "2026-12-03T02:05:14.653070Z",
+ "collected_at": "2026-12-03T02:20:40.924225Z",
  "sources": {
-  "youtube": "skipped: no YT_API_KEY secret (free key, see docs/ENGINE.md)",
-  "reddit": "failed: r/relationship_advice: HTTP 403; r/BestofRedditorUpdates: HTTP 403; r/TrueOffMyChest: HTTP 403; r/AmItheAsshole: HTTP 403; r/AITAH: HTTP 403",
+  "youtube": "failed: HTTPError: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?key=AIzaSyCbYC57E5YTb3q0lcEeod88C0-nQ09yUlU&part=id&type=video&q=cheating+story+shorts&videoDuration=short&publishedAf",
+  "reddit": "failed: r/relationship_advice: HTTP 403; r/BestofRedditorUpdates: HTTP 403; r/TrueOffMyChest: HTTP 403 (Reddit blocks anonymous cloud requests; add REDDIT_CLIENT_ID/SECRET, see docs/ENGINE.md)",
   "tiktok": "unavailable: no free official discovery API; covered by the writer's web search (secondhand)",
   "instagram": "unavailable: no free official discovery API; covered by the writer's web search (secondhand)",
   "facebook": "unavailable: no free official discovery API; covered by the writer's web search (secondhand)",
