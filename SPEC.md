@@ -52,11 +52,12 @@ INTERNET STORY `[70,130,220]`, DRAMATIZED `[200,90,140]`.
 
 | key | what it does |
 |---|---|
-| `bg` | location: `room`, `restaurant`, `street_night`, `office`, `school`, `space`, `desert`, or omit for the brand gradient |
+| `bg` | 3D set: `studio` (brand hangout set, the default), `room`, `restaurant`, `street`, `street_night`, `office`, `school`, `space`, `desert` |
 | `chars` | list of `[asset, x (0-1), scale]`. Assets: `dez_neutral`, `dez_shocked`, `dez_smug`; `kayla_main`, `kayla_shocked`, `kayla_angry`, `kayla_smug`; `marcus_boyfriend`, `marcus_shocked`, `marcus_angry`, `marcus_smug`; `tash_bestie`, `tash_shocked`, `tash_angry`, `tash_smug`. Scale 1.0 = two people, 1.15 = one, 1.5-1.6 = Dez full body. |
 | `swap` | visual punchline: `{"index": 0, "to": "kayla_shocked", "at": 0.5}` changes that character's face partway through the sentence |
 | `motion` | `slide_in` (enter from the sides), `jump` (shock hop), `shiver` (cold/nervous) |
 | `camera` | `punch` (fast zoom + hit), `push` (slow zoom), `shake` (impact), `whip` (fast slide transition) |
+| `shot` | optional framing override: `wide`, `medium`, `close`, `two` (over one character's shoulder onto the focus), `low` (hero/drama angle), `high`. Leave it out and the director picks a different angle each sentence. |
 | `bubble` | `{"who": 0, "text": "short line of dialogue"}` speech bubble over character 0/1 |
 | `phone` | `{"from": "Tash", "text": "message text"}` message card (stories using it are FICTION/INTERNET STORY) |
 | `emoji` | `[[emoji, x, y, size px]]` props, 2-3 max, sizes 160-460 |
@@ -67,6 +68,17 @@ INTERNET STORY `[70,130,220]`, DRAMATIZED `[200,90,140]`.
 
 Something should change visually every sentence: new location, camera move, expression swap, bubble, prop or cut to Dez.
 No emoji inside `bubble`/`phone` text.
+
+### 3D look (current renderer, `config.json` "renderer": "3d")
+
+Videos render as a blocky 3D world (think the animated storytime reels Steven picked as reference): full sets with depth and light, characters who act, and a camera that changes angle every sentence. To use it well:
+
+- **Pick a real place for each beat** with `bg`, and change it when the story moves (2-4 locations per video: room -> street_night -> restaurant). Never leave a whole video on the default set.
+- **Characters act from their expression**: `_shocked` throws hands up, `_angry` leans in with hands on hips, `_smug` crosses arms, a character with a `bubble` talks and gestures. Use `swap` for the reaction beat in most stories (it adds a hop, a camera jolt and a record-scratch).
+- **Movement**: `slide_in` makes a character walk into frame (entrances), `jump` for shock, `shiver` for cold or nerves.
+- **Camera**: `punch` slams into a close-up (twists, "Bro, what?"), `push` slowly creeps in (tension), `shake` hits on impact. The last sentence automatically gets a riser and a bass hit.
+- Keep emoji props to 0-2 per scene: the set itself should tell you where we are.
+- Dez in `chars` (`dez_*`) appears as a 3D raccoon on stage; the corner `dez` reaction stays for scenes without him.
 
 ## Writing rules
 
@@ -81,3 +93,11 @@ No emoji inside `bubble`/`phone` text.
 9. TRUE STORY and FACTS: every claim verified with 2+ independent reliable sources, full URLs in `sources`. Unsure = cut it.
 10. Relationship drama is FICTION or INTERNET STORY (retold premise, details changed). No real identifiable private person. No minors in relationship stories.
 11. Never copy another creator's script, wording, characters or voice. Borrow structures and techniques only, and record what was borrowed in `inspired_by`.
+12. **Storytelling that works for the big storytime channels** (structure only, never their scripts):
+    - Hook in the first line with stakes or a contradiction: "I paid two Robux for a bodyguard and he got launched into space." Second-person hooks ("Imagine you wake up on a plane and...") are a proven alternative; use them in some stories.
+    - Let the characters talk. At least 3 scenes per story carry a short `bubble` line (2-8 words) from a character, written the way people actually talk, with interruptions and slang. The narrator sets up the scene and the characters land the jokes.
+    - Raise the stakes on screen: a running counter (`flags`, or a `big` headline that escalates: "$500" -> "$1,000" -> "EVERYTHING") so viewers track the escalation.
+    - Comedy timing: end the line before a punchline with "..." (the voice holds a beat there), then a short punchline sentence of 1-4 words with a `swap` or `punch`.
+    - Vary the energy: a quiet or deadpan beat before the loudest moment. Never three loud sentences in a row.
+    - Double payoff: the twist, then one more turn in the last 3 seconds. The last line should make the first line hit differently on a rewatch (loops).
+    - Every video ends on something worth commenting: a choice, a verdict or a "what would you do?" Never "like and subscribe".

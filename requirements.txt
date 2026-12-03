@@ -4,3 +4,4 @@ soundfile
 numpy
 pillow
 requests
+playwright>=1.49

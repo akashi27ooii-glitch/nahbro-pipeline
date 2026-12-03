@@ -397,7 +397,23 @@ def sfx_track(n_samples, sr, events):
         elif kind == "riser":
             d = int(0.5 * sr)
             tt = np.arange(d) / sr
-            s = np.sin(2 * np.pi * (300 + 900 * tt / tt[-1]) * tt) * (tt / tt[-1]) * 0.12
+            s = np.sin(2 * np.pi * np.cumsum(300 + 900 * tt / tt[-1]) / sr) * (tt / tt[-1]) ** 2 * 0.16
+            s += rng.standard_normal(d) * (tt / tt[-1]) ** 3 * 0.08
+        elif kind == "boom":
+            d = int(0.9 * sr)
+            tt = np.arange(d) / sr
+            s = np.sin(2 * np.pi * (38 + 70 * np.exp(-tt * 9)) * tt) * np.exp(-tt * 3.2) * 0.75
+            s += rng.standard_normal(d) * np.exp(-tt * 25) * 0.12
+        elif kind == "scratch":
+            d = int(0.28 * sr)
+            tt = np.arange(d) / sr
+            f = 400 + 1400 * np.abs(np.sin(tt / tt[-1] * np.pi * 2))
+            s = (np.sin(2 * np.pi * np.cumsum(f) / sr) * 0.5 + rng.standard_normal(d) * 0.5) * np.sin(np.pi * tt / tt[-1]) * 0.22
+        elif kind == "boing":
+            d = int(0.4 * sr)
+            tt = np.arange(d) / sr
+            f = 180 + 260 * np.sin(tt * 40) * np.exp(-tt * 6) + 200 * tt
+            s = np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-tt * 7) * 0.3
         else:
             continue
         j = min(n_samples, i + len(s))
@@ -432,6 +448,148 @@ def music_bed(n, sr):
     return out
 
 
+
+MOODS = {
+    "relationship drama": "tense", "crazy relationship story": "tense", "internet drama": "tense", "who's right": "tense",
+    "controversial everyday situation": "tense", "unexpected twist": "tense",
+    "funny confession": "funny", "funny situation": "funny",
+    "crazy facts": "mystery", "unbelievable true story": "mystery",
+}
+
+
+def mood_for(spec):
+    return spec.get("mood") or MOODS.get(spec.get("category", ""), "funny" if spec.get("label") == "FICTION" else "mystery")
+
+
+def _note(f, d, sr, decay=6.0, wave="sine"):
+    tt = np.arange(int(d * sr)) / sr
+    if wave == "pluck":
+        s = np.sign(np.sin(2 * np.pi * f * tt)) * 0.3 + np.sin(2 * np.pi * f * tt)
+    elif wave == "saw":
+        s = 2 * ((f * tt) % 1) - 1
+    else:
+        s = np.sin(2 * np.pi * f * tt) + 0.25 * np.sin(4 * np.pi * f * tt)
+    return (s * np.exp(-tt * decay) * np.minimum(1, tt / 0.005)).astype(np.float32)
+
+
+def music_bed_v2(n, sr, mood):
+    """Original generated loops (no licence needed). tense = minor pulse + ticking hats,
+    funny = bouncy plucks, mystery = slow minor arpeggio over a pad."""
+    out = np.zeros(n, np.float32)
+    rng = np.random.default_rng(3)
+    T = n / sr
+    def add(sig, t0, gain):
+        i = int(t0 * sr)
+        if i >= n:
+            return
+        j = min(n, i + len(sig))
+        out[i:j] += sig[: j - i] * gain
+    if mood == "tense":
+        bpm = 100; b = 60 / bpm
+        roots = [110.0, 110.0, 87.31, 98.0]  # A A F G (minor feel)
+        for k, t0 in enumerate(np.arange(0, T, b / 2)):
+            r = roots[int(t0 / (b * 4)) % 4]
+            add(_note(r, b / 2, sr, 9, "saw"), t0, 0.05)
+            hat = rng.standard_normal(int(0.03 * sr)).astype(np.float32) * np.exp(-np.arange(int(0.03 * sr)) / sr * 160)
+            add(hat, t0 + b / 4, 0.035)
+        for t0 in np.arange(0, T, b):
+            add(_note(55, 0.25, sr, 16), t0, 0.32)
+        for t0 in np.arange(0, T, b * 4):
+            r = roots[int(t0 / (b * 4)) % 4]
+            for f in (r * 2, r * 2 * 1.189, r * 3):
+                add(_note(f, b * 4, sr, 0.5), t0, 0.022)
+    elif mood == "funny":
+        bpm = 118; b = 60 / bpm
+        prog = [(261.63, 329.63, 392.0), (220.0, 261.63, 329.63), (174.61, 220.0, 261.63), (196.0, 246.94, 293.66)]
+        pattern = [0, 2, 1, 2, 0, 2, 1, 2]
+        for k, t0 in enumerate(np.arange(0, T, b / 2)):
+            ch = prog[int(t0 / (b * 4)) % 4]
+            add(_note(ch[pattern[k % 8]] * 2, 0.18, sr, 18, "pluck"), t0, 0.045)
+        for k, t0 in enumerate(np.arange(0, T, b)):
+            ch = prog[int(t0 / (b * 4)) % 4]
+            add(_note(ch[0] / 2, b * 0.9, sr, 5), t0, 0.13 if k % 2 == 0 else 0.09)
+            if k % 2 == 1:
+                sn = rng.standard_normal(int(0.08 * sr)).astype(np.float32) * np.exp(-np.arange(int(0.08 * sr)) / sr * 45)
+                add(sn, t0, 0.05)
+            add(_note(50, 0.2, sr, 18), t0, 0.28 if k % 2 == 0 else 0)
+    else:  # mystery
+        bpm = 84; b = 60 / bpm
+        chords = [(220.0, 261.63, 329.63), (174.61, 220.0, 261.63), (196.0, 246.94, 293.66), (164.81, 207.65, 246.94)]
+        for k, t0 in enumerate(np.arange(0, T, b / 2)):
+            ch = chords[int(t0 / (b * 4)) % 4]
+            add(_note(ch[k % 3] * 2, 0.5, sr, 5), t0, 0.04)
+        for t0 in np.arange(0, T, b * 4):
+            ch = chords[int(t0 / (b * 4)) % 4]
+            for f in ch:
+                add(_note(f / 2, b * 4.2, sr, 0.35), t0, 0.03)
+        for t0 in np.arange(0, T, b * 2):
+            add(_note(45, 0.5, sr, 8), t0, 0.3)
+    return out
+
+
+def scene_events(scenes, sstart, total):
+    events = [("thud", 0.0)]
+    last = len(scenes) - 1
+    for i, sc in enumerate(scenes):
+        if i:
+            events.append(("pop", sstart[i]))
+        if sc.get("big"):
+            events.append(("whoosh", max(0, sstart[i] - 0.05)))
+        if i and sc.get("flags", 0) > scenes[i - 1].get("flags", 0):
+            events.append(("ding", sstart[i] + 0.1))
+        if sc.get("stamp"):
+            events.append(("thud", sstart[i] + 0.9))
+        if sc.get("camera") in ("punch", "shake"):
+            events.append(("boom", sstart[i] + 0.02))
+        if sc.get("camera") == "whip":
+            events.append(("whoosh", sstart[i]))
+        if sc.get("phone"):
+            events.append(("ding", sstart[i] + 0.15))
+        if sc.get("bubble"):
+            events.append(("pop", sstart[i] + 0.15))
+        if sc.get("swap"):
+            nxt = sstart[i + 1] if i < last else total
+            events.append(("scratch", sstart[i] + (nxt - sstart[i]) * sc["swap"].get("at", 0.5)))
+        if sc.get("motion") == "jump":
+            events.append(("boing", sstart[i]))
+    if last > 0:
+        events.append(("riser", max(0, sstart[last] - 0.5)))
+        events.append(("boom", sstart[last]))
+    return events
+
+
+def finish(vid_tmp, voice_audio, sr, total, events, out_path, mood="funny"):
+    """Mix voice + effects + music (ducked under the voice), mux with the video, write a cover."""
+    n = int(total * sr)
+    mix = np.zeros(n, np.float32)
+    v = np.zeros(n, np.float32)
+    v[: min(n, len(voice_audio))] = voice_audio[:n]
+    mix += v
+    mix += sfx_track(n, sr, events)
+    bed = music_bed_v2(n, sr, mood)
+    # duck: music dips while the narrator talks, swells in the gaps
+    win = int(0.05 * sr)
+    env = np.sqrt(np.convolve(v ** 2, np.ones(win) / win, mode="same"))
+    duck = 1 - 0.55 * np.clip(env / 0.05, 0, 1)
+    sm = int(0.12 * sr)
+    duck = np.convolve(duck, np.ones(sm) / sm, mode="same")
+    fade = np.ones(n, np.float32)
+    fl = int(0.6 * sr)
+    fade[-fl:] = np.linspace(1, 0, fl)
+    mix += bed * duck * fade
+    mix = np.clip(mix / max(1.0, np.abs(mix).max() / 0.95), -1, 1)
+    wav_path = TMP / (Path(out_path).stem + "_mix.wav")
+    with wave.open(str(wav_path), "w") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes((mix * 32767).astype(np.int16).tobytes())
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vid_tmp), "-i", str(wav_path), "-c:v", "copy", "-c:a", "aac",
+                    "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(out_path)], check=True)
+    cover = Path(out_path).with_suffix(".jpg")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.8", "-i", str(out_path), "-frames:v", "1", "-q:v", "3", str(cover)], check=True)
+
+
 # ------------------------------------------------------------------ main
 def render(spec, voice_audio, sr, spans, words, out_path):
     """spec: one video's JSON (see SPEC.md). spans: per-sentence (t0, t1). words: (w, t0, t1, sentence)."""
@@ -446,24 +604,7 @@ def render(spec, voice_audio, sr, spans, words, out_path):
     sstart = [0.0] + [spans[i][0] - 0.05 for i in range(1, len(spans))]
     label_color = tuple(spec.get("label_color", ORANGE))
 
-    events = [("thud", 0.0)]
-    for i, sc in enumerate(scenes):
-        if i:
-            events.append(("pop", sstart[i]))
-        if sc.get("big"):
-            events.append(("whoosh", max(0, sstart[i] - 0.05)))
-        if i and sc.get("flags", 0) > scenes[i - 1].get("flags", 0):
-            events.append(("ding", sstart[i] + 0.1))
-        if sc.get("stamp"):
-            events.append(("thud", sstart[i] + 0.9))
-        if sc.get("camera") in ("punch", "shake"):
-            events.append(("thud", sstart[i] + 0.02))
-        if sc.get("camera") == "whip":
-            events.append(("whoosh", sstart[i]))
-        if sc.get("phone"):
-            events.append(("ding", sstart[i] + 0.15))
-        if sc.get("bubble"):
-            events.append(("pop", sstart[i] + 0.15))
+    events = scene_events(scenes, sstart, total)
 
     vid_tmp = TMP / (Path(out_path).stem + "_video.mp4")
     proc = subprocess.Popen(
@@ -597,24 +738,5 @@ def render(spec, voice_audio, sr, spans, words, out_path):
     proc.stdin.close()
     proc.wait()
 
-    n = int(total * sr)
-    mix = np.zeros(n, np.float32)
-    mix[: len(voice_audio)] += voice_audio
-    mix += sfx_track(n, sr, events)
-    fade = np.ones(n, np.float32)
-    fl = int(0.6 * sr)
-    fade[-fl:] = np.linspace(1, 0, fl)
-    mix += music_bed(n, sr) * fade
-    mix = np.clip(mix / max(1.0, np.abs(mix).max() / 0.95), -1, 1)
-    wav_path = TMP / (Path(out_path).stem + "_mix.wav")
-    with wave.open(str(wav_path), "w") as w:
-        w.setnchannels(1)
-        w.setsampwidth(2)
-        w.setframerate(sr)
-        w.writeframes((mix * 32767).astype(np.int16).tobytes())
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vid_tmp), "-i", str(wav_path), "-c:v", "copy", "-c:a", "aac",
-                    "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(out_path)], check=True)
-    # cover image for platforms that want one: a frame from the first second after the hook
-    cover = Path(out_path).with_suffix(".jpg")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.8", "-i", str(out_path), "-frames:v", "1", "-q:v", "3", str(cover)], check=True)
+    finish(vid_tmp, voice_audio, sr, total, events, out_path, mood_for(spec))
     return out_path, total

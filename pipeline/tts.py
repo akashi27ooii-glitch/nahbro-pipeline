@@ -17,7 +17,25 @@ def _pipe(lang="a"):
     return _pipes[lang]
 
 
-def voice_sentences(sentences, voice="am_michael", speed=1.2, pause=0.18, out_wav=None):
+def dramatic_pause(sentences, si, base):
+    """Storyteller timing: a beat after the hook, a held breath before the last line,
+    a little air after questions and ellipses, and quick cuts everywhere else."""
+    last = len(sentences) - 1
+    text = sentences[si].strip()
+    if si == last:
+        return base
+    if si == 0:
+        return base + 0.22
+    if si == last - 1:
+        return base + 0.38
+    if text.endswith("?") or text.endswith("...") or text.endswith("\u2026"):
+        return base + 0.2
+    if len(text.split()) <= 3:  # punchy fragments land fast
+        return max(0.08, base - 0.06)
+    return base
+
+
+def voice_sentences(sentences, voice="am_michael", speed=1.2, pause=0.18, out_wav=None, dramatic=True):
     """Return (audio float32, sentence_spans [(t0,t1)], words [(word, t0, t1, sentence_idx)])."""
     pipe = _pipe(voice[0])
     audio, spans, words = [], [], []
@@ -54,8 +72,9 @@ def voice_sentences(sentences, voice="am_michael", speed=1.2, pause=0.18, out_wa
             audio.append(a)
             t += len(a) / SR
         spans.append((s_start, t))
-        audio.append(np.zeros(int(SR * pause), np.float32))
-        t += pause
+        gap = dramatic_pause(sentences, si, pause) if dramatic else pause
+        audio.append(np.zeros(int(SR * gap), np.float32))
+        t += gap
     full = np.concatenate(audio)
     if out_wav:
         import soundfile as sf
