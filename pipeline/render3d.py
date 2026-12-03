@@ -55,7 +55,8 @@ def render(spec, voice_audio, sr, spans, words, out_path):
 
     timeline = {"seed": sum(map(ord, spec.get("title", ""))) % 7, "scenes": [
         {"t0": sstart[i], "t1": send[i], "bg": sc.get("bg"), "chars": sc.get("chars", []), "swap": sc.get("swap"),
-         "motion": sc.get("motion"), "camera": sc.get("camera"), "shot": sc.get("shot"), "bubble": sc.get("bubble")}
+         "motion": sc.get("motion"), "camera": sc.get("camera"), "shot": sc.get("shot"), "bubble": sc.get("bubble"),
+         "speaker": _speaker_index(spec["sentences"][i], sc)}
         for i, sc in enumerate(scenes)]}
 
     vid_tmp = R2.TMP / (Path(out_path).stem + "_video.mp4")
@@ -96,6 +97,17 @@ def render(spec, voice_audio, sr, spans, words, out_path):
         enc.wait()
     R2.finish(vid_tmp, voice_audio, sr, total, events, out_path, R2.mood_for(spec))
     return out_path, total
+
+
+def _speaker_index(sentence, sc):
+    """Which character on stage is talking this line (they get the talking face and gestures)."""
+    who = (sentence.get("speaker") or "").split("_")[0]
+    if not who or who == "narrator":
+        return None
+    for k, c in enumerate(sc.get("chars", [])):
+        if str(c[0]).split("_")[0] == who:
+            return k
+    return None
 
 
 def _overlays(canvas, scenes, sstart, send, t, fi, heads, caps, label, brand):

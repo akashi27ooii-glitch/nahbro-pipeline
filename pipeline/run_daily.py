@@ -16,7 +16,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).parent))
 from render import render  # noqa: E402
-from tts import voice_sentences, SR  # noqa: E402
+from tts import voice_sentences, cast_lines, SR  # noqa: E402
 import db  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
@@ -106,7 +106,10 @@ def main():
                 arm = voice if exp["variable"] == "voice" else spec.get(exp["variable"], "unspecified")
                 spec["experiment"] = {"name": exp["name"], "arm": arm}
             sentences = [s["text"] for s in spec["sentences"]]
-            audio, spans, words = voice_sentences(sentences, voice=voice, speed=spec.get("speed", CFG["speed"]), pause=CFG.get("sentence_pause", 0.18))
+            lines = cast_lines(spec, CFG) if CFG.get("voice_acting", False) else None
+            if lines:
+                entry["voice"] = "cast: " + ", ".join(sorted({ln["voice"] for ln in lines}))
+            audio, spans, words = voice_sentences(sentences, voice=voice, speed=spec.get("speed", CFG["speed"]), pause=CFG.get("sentence_pause", 0.18), lines=lines)
             entry["word_timing"] = "kokoro" if voice_sentences.native_timing else "estimated"
             mp4 = out_dir / f"{date.isoformat()}_{path.stem}.mp4"
             dur = None
