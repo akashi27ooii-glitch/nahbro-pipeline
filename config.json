@@ -9,11 +9,10 @@
       "scheduling": "automatic"
     },
     {
-      "name": "NAHBROFILES",
+      "name": "nahbrofiles",
       "service": "instagram",
-      "id": "6b1094e18541f09ecb23f9a8",
-      "scheduling": "notification",
-      "note": "Personal profile: Buffer can only send a reminder. Switch the account to Creator, reconnect it in Buffer, then change scheduling to automatic."
+      "id": "6b10b3a38541f09ecb26aa2c",
+      "scheduling": "automatic"
     }
   ],
   "default_post_times": [
