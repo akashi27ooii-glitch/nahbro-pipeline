@@ -56,6 +56,9 @@ def main():
     date = dt.date.fromisoformat(args[0]) if args else dt.datetime.now(TZ).date()
     day = REPO / "content" / "queue" / date.isoformat()
     log = {"date": date.isoformat(), "started": dt.datetime.now(TZ).isoformat(), "videos": [], "errors": []}
+    if not day.exists() and (REPO / "content" / "done" / date.isoformat()).exists():
+        print(f"{date} already built and scheduled; nothing to do")
+        return 0
     if not day.exists():
         log["errors"].append(f"no scripts in {day.relative_to(REPO)}")
         write_log(log)
