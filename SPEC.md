@@ -93,3 +93,11 @@ Videos render as a blocky 3D world (think the animated storytime reels Steven pi
 9. TRUE STORY and FACTS: every claim verified with 2+ independent reliable sources, full URLs in `sources`. Unsure = cut it.
 10. Relationship drama is FICTION or INTERNET STORY (retold premise, details changed). No real identifiable private person. No minors in relationship stories.
 11. Never copy another creator's script, wording, characters or voice. Borrow structures and techniques only, and record what was borrowed in `inspired_by`.
+12. **Storytelling that works for the big storytime channels** (structure only, never their scripts):
+    - Hook in the first line with stakes or a contradiction: "I paid two Robux for a bodyguard and he got launched into space." Second-person hooks ("Imagine you wake up on a plane and...") are a proven alternative; use them in some stories.
+    - Let the characters talk. At least 3 scenes per story carry a short `bubble` line (2-8 words) from a character, written the way people actually talk, with interruptions and slang. The narrator sets up the scene and the characters land the jokes.
+    - Raise the stakes on screen: a running counter (`flags`, or a `big` headline that escalates: "$500" -> "$1,000" -> "EVERYTHING") so viewers track the escalation.
+    - Comedy timing: end the line before a punchline with "..." (the voice holds a beat there), then a short punchline sentence of 1-4 words with a `swap` or `punch`.
+    - Vary the energy: a quiet or deadpan beat before the loudest moment. Never three loud sentences in a row.
+    - Double payoff: the twist, then one more turn in the last 3 seconds. The last line should make the first line hit differently on a rewatch (loops).
+    - Every video ends on something worth commenting: a choice, a verdict or a "what would you do?" Never "like and subscribe".
