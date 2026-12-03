@@ -70,6 +70,15 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
+      - name: Share test renders (render-only runs)
+        if: always() && github.event.inputs.publish == 'false'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ls build/*/*.mp4 >/dev/null 2>&1 || exit 0
+          gh release view test-renders >/dev/null 2>&1 || gh release create test-renders --prerelease --title "Test renders (not posted)" --notes "Render-only runs. Nothing here is posted."
+          gh release upload test-renders build/*/*.mp4 --clobber
+
       - name: Save log
         if: always()
         run: |
