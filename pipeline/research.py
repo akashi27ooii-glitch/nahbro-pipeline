@@ -25,7 +25,21 @@ import sys
 import time
 from pathlib import Path
 
+import re
 import requests
+
+
+def safe_err(e):
+    """Error text without secrets: drop query strings, keep the API's own reason."""
+    msg = str(e)
+    resp = getattr(e, "response", None)
+    if resp is not None:
+        try:
+            msg = f"HTTP {resp.status_code}: " + resp.json()["error"]["message"]
+        except Exception:
+            msg = f"HTTP {resp.status_code}"
+    msg = re.sub(r"\?[^\s'\"]*", "", msg)            # strip URL query strings
+    return re.sub(r"AIza[0-9A-Za-z_\-]{20,}", "[key]", msg)[:300]
 
 sys.path.insert(0, str(Path(__file__).parent))
 import db  # noqa: E402
@@ -179,7 +193,7 @@ def main():
             out["items"] += yt
             out["sources"]["youtube"] = f"ok: {len(yt)} recent Shorts with stats"
         except Exception as e:
-            out["sources"]["youtube"] = f"failed: {type(e).__name__}: {str(e)[:200]}"
+            out["sources"]["youtube"] = f"failed: {type(e).__name__}: {safe_err(e)}"
     else:
         out["sources"]["youtube"] = "skipped: no YT_API_KEY secret (free key, see docs/ENGINE.md)"
 
