@@ -77,6 +77,7 @@ No emoji inside `bubble`/`phone` text.
 5. 30-60 seconds (about 80-150 words); quality over a fixed length. Write numbers as spoken.
 6. Dez talks like a friend: "Bro, what?", "Nah, that's crazy", "This girl really said...". Natural, not forced.
 7. **Profanity**: allowed where natural. Strong swears (f-word, s-word, b-word...) are auto-bleeped and masked in captions; never in the title or first line (ad suitability). Mild words (damn, hell) are fine. No slurs, ever; no mocking looks, race, disability or sexuality.
-8. TRUE STORY and FACTS: every claim verified with 2+ independent reliable sources, full URLs in `sources`. Unsure = cut it.
-9. Relationship drama is FICTION or INTERNET STORY (retold premise, details changed). No real identifiable private person. No minors in relationship stories.
-10. Never copy another creator's script, wording, characters or voice. Borrow structures and techniques only, and record what was borrowed in `inspired_by`.
+8. TRUE STORY: cast characters may stand in for real people as illustration, but a `bubble` or `phone` card on a real person may only show a verified quote (or close paraphrase marked by the narration), never invented lines. Real people are never shown doing something the sources don't support.
+9. TRUE STORY and FACTS: every claim verified with 2+ independent reliable sources, full URLs in `sources`. Unsure = cut it.
+10. Relationship drama is FICTION or INTERNET STORY (retold premise, details changed). No real identifiable private person. No minors in relationship stories.
+11. Never copy another creator's script, wording, characters or voice. Borrow structures and techniques only, and record what was borrowed in `inspired_by`.

@@ -527,7 +527,8 @@ def render(spec, voice_audio, sr, spans, words, out_path):
             im = bubble_img(bub["text"], tail)
             e = ease_out_back((lt - 0.15) / 0.25)
             bx = min(max(im.width / 2 + 20, W * xf + (120 if tail == "left" else -120)), W - im.width / 2 - 20)
-            paste_center(canvas, im, bx, 600 - im.height / 2 + 40, max(0.05, e))
+            by = (690 if sc.get("big") else 640) - im.height / 2
+            paste_center(canvas, im, bx, by, max(0.05, e))
 
         # ---- phone message card
         ph = sc.get("phone")
@@ -540,7 +541,8 @@ def render(spec, voice_audio, sr, spans, words, out_path):
         if sc.get("big"):
             e = ease_out_back(lt / 0.25)
             if e > 0:
-                paste_center(canvas, text_img(sc["big"], 150, ORANGE, stroke=12), W / 2, 440, max(0.05, e), alpha=min(1, lt / 0.1))
+                big_y = 330 if sc.get("bubble") else 440
+                paste_center(canvas, text_img(sc["big"], 150 if not sc.get("bubble") else 120, ORANGE, stroke=12), W / 2, big_y, max(0.05, e), alpha=min(1, lt / 0.1))
 
         if sc.get("stamp") and lt > 0.9:
             e = min(1, (lt - 0.9) / 0.18)

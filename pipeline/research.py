@@ -115,15 +115,30 @@ def youtube(key, since_hours=72):
     return items
 
 
+def reddit_token():
+    """Official Reddit API (free 'script' app). Needed because Reddit blocks anonymous requests from cloud servers."""
+    cid, sec = os.environ.get("REDDIT_CLIENT_ID"), os.environ.get("REDDIT_CLIENT_SECRET")
+    if not (cid and sec):
+        return None
+    r = requests.post("https://www.reddit.com/api/v1/access_token", auth=(cid, sec), data={"grant_type": "client_credentials"},
+                      headers={"User-Agent": UA}, timeout=20)
+    r.raise_for_status()
+    return r.json()["access_token"]
+
+
 def reddit():
     items, errors = [], []
     now = time.time()
+    token = reddit_token()
+    hosts = [("https://oauth.reddit.com", {"Authorization": f"bearer {token}"})] if token else []
+    hosts += [("https://www.reddit.com", {}), ("https://old.reddit.com", {})]
     for cat, subs in REDDIT_SUBS.items():
         for sub in subs:
             data = None
-            for host in ("https://www.reddit.com", "https://old.reddit.com"):
+            for host, extra in hosts:
                 try:
-                    r = requests.get(f"{host}/r/{sub}/top.json", params={"t": "day", "limit": 10}, headers={"User-Agent": UA}, timeout=20)
+                    r = requests.get(f"{host}/r/{sub}/top.json" if "oauth" not in host else f"{host}/r/{sub}/top", params={"t": "day", "limit": 10},
+                                     headers={"User-Agent": UA, **extra}, timeout=20)
                     if r.status_code == 200:
                         data = r.json()
                         break
@@ -173,7 +188,8 @@ def main():
         out["items"] += rd
         out["sources"]["reddit"] = f"ok: {len(rd)} posts" + (f"; unreachable: {', '.join(errs)}" if errs else "")
         if not rd:
-            out["sources"]["reddit"] = "failed: " + "; ".join(errs[:5])
+            hint = "" if os.environ.get("REDDIT_CLIENT_ID") else " (Reddit blocks anonymous cloud requests; add REDDIT_CLIENT_ID/SECRET, see docs/ENGINE.md)"
+            out["sources"]["reddit"] = "failed: " + "; ".join(errs[:3]) + hint
     except Exception as e:
         out["sources"]["reddit"] = f"failed: {type(e).__name__}"
 

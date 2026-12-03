@@ -31,7 +31,7 @@ How Nah Bro picks, makes and learns from its videos. Everything runs in the clou
 | source | how | status |
 |---|---|---|
 | YouTube Shorts | Official YouTube Data API: recent Shorts in our niches, views/likes/comments, channel size, and the channel's **own typical views**, so small creators beating their normal show up | needs free key `YT_API_KEY` (below) |
-| Reddit | Public JSON of story subreddits: top posts of the day, score, comments, text | no key; Reddit sometimes blocks cloud servers, and that's logged |
+| Reddit | Official Reddit API: top posts of the day in story subreddits, score, comments, text | Reddit blocks anonymous requests from GitHub's servers (tested: HTTP 403), so this needs a free app key `REDDIT_CLIENT_ID` / `REDDIT_CLIENT_SECRET` |
 | TikTok, Instagram, Facebook, X | No free official discovery API. Scraping would break their terms, so we don't | covered by the writer's web search (articles, trend round-ups), marked secondhand |
 
 **Nothing watches videos.** Each item has `evidence_level`: `metadata only` (title, description, numbers), `text read` (post text), or `transcript read`. Hook, emotion and structure notes are our **hypotheses** from that evidence, never "proof" that an editing trick caused views.
@@ -80,6 +80,8 @@ Quick look: `python pipeline/db.py summary`. It's a normal SQLite file; open it 
 |---|---|---|
 | `BUFFER_API_KEY` | scheduling posts | set ✓ |
 | `YT_API_KEY` | YouTube research (optional but recommended) | console.cloud.google.com → new project → enable "YouTube Data API v3" → Credentials → Create API key. Save it as a repo secret named `YT_API_KEY`. Free: 10,000 units/day; research uses ~1,500. |
+
+| `REDDIT_CLIENT_ID` + `REDDIT_CLIENT_SECRET` | Reddit research | reddit.com/prefs/apps → "create another app" → type **script**, any name, redirect uri `http://localhost` → the code under the app name is the ID, "secret" is the secret. Free for personal use. |
 
 Secrets live only in GitHub → Settings → Secrets and variables → Actions. Never in code or chat.
 
