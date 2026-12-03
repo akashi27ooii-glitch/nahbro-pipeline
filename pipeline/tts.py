@@ -18,10 +18,11 @@ def _pipe(lang="a"):
     return _pipes[lang]
 
 
-def voice_sentences(sentences, voice="am_michael", speed=1.1, pause=0.32, out_wav=None):
+def voice_sentences(sentences, voice="am_michael", speed=1.2, pause=0.18, out_wav=None):
     """Return (audio float32, sentence_spans [(t0,t1)], words [(word, t0, t1, sentence_idx)])."""
     pipe = _pipe(voice[0])
     audio, spans, words = [], [], []
+    voice_sentences.native_timing = True
     t = 0.15  # tiny lead-in
     audio.append(np.zeros(int(SR * t), np.float32))
     for si, text in enumerate(sentences):
@@ -44,6 +45,7 @@ def voice_sentences(sentences, voice="am_michael", speed=1.1, pause=0.32, out_wa
                 words.append((txt, t + float(st), t + float(en), si))
                 got_ts = True
             if not got_ts:
+                voice_sentences.native_timing = False
                 # no timestamps from this Kokoro build: spread words by length
                 ws = res.graphemes.split() if hasattr(res, "graphemes") else text.split()
                 dur = len(a) / SR

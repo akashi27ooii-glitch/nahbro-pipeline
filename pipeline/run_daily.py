@@ -84,11 +84,13 @@ def main():
             voice = spec.get("voice") or CFG["voices"][(date.toordinal() + idx) % len(CFG["voices"])]
             entry["voice"] = voice
             sentences = [s["text"] for s in spec["sentences"]]
-            audio, spans, words = voice_sentences(sentences, voice=voice, speed=spec.get("speed", CFG["speed"]))
+            audio, spans, words = voice_sentences(sentences, voice=voice, speed=spec.get("speed", CFG["speed"]), pause=CFG.get("sentence_pause", 0.18))
+            entry["word_timing"] = "kokoro" if voice_sentences.native_timing else "estimated"
             mp4 = out_dir / f"{date.isoformat()}_{path.stem}.mp4"
             _, dur = render(spec, audio, SR, spans, words, mp4)
             entry["video"] = str(mp4.relative_to(REPO))
             entry["seconds"] = round(dur, 1)
+            entry["preview"] = save_preview(mp4, dur, date, path.stem)
             if not publish:
                 entry["status"] = "rendered"
                 continue
@@ -126,6 +128,27 @@ def main():
         shutil.move(str(day), str(done))
     print(json.dumps(log, indent=2))
     return 1 if log["errors"] else 0
+
+
+def save_preview(mp4, dur, date, stem):
+    """Small contact sheet of 5 frames, committed to logs/previews for quick review."""
+    import subprocess
+    from PIL import Image
+    prev = REPO / "logs" / "previews"
+    prev.mkdir(parents=True, exist_ok=True)
+    frames = []
+    for k, t in enumerate([0.2, dur * 0.2, dur * 0.45, dur * 0.7, max(0, dur - 1.0)]):
+        f = REPO / "build" / f"_prev{k}.png"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(mp4), "-frames:v", "1", "-vf", "scale=216:-1", str(f)], check=True)
+        frames.append(Image.open(f).convert("RGB"))
+    sheet = Image.new("RGB", (sum(f.width + 6 for f in frames), frames[0].height), (0, 0, 0))
+    x = 0
+    for f in frames:
+        sheet.paste(f, (x, 0))
+        x += f.width + 6
+    out = prev / f"{date.isoformat()}_{stem}.jpg"
+    sheet.save(out, quality=80)
+    return str(out.relative_to(REPO))
 
 
 def write_log(log):

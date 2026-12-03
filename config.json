@@ -2,11 +2,30 @@
   "timezone": "America/Toronto",
   "buffer_organization_id": "6b1093f9ebcd495400630e2e",
   "channels": [
-    {"name": "StoryTime Vault", "service": "youtube", "id": "6b10946b8541f09ecb23f66e", "scheduling": "automatic"},
-    {"name": "NAHBROFILES", "service": "instagram", "id": "6b1094e18541f09ecb23f9a8", "scheduling": "notification",
-     "note": "Personal profile: Buffer can only send a reminder. Switch the account to Creator, reconnect it in Buffer, then change scheduling to automatic."}
+    {
+      "name": "StoryTime Vault",
+      "service": "youtube",
+      "id": "6b10946b8541f09ecb23f66e",
+      "scheduling": "automatic"
+    },
+    {
+      "name": "NAHBROFILES",
+      "service": "instagram",
+      "id": "6b1094e18541f09ecb23f9a8",
+      "scheduling": "notification",
+      "note": "Personal profile: Buffer can only send a reminder. Switch the account to Creator, reconnect it in Buffer, then change scheduling to automatic."
+    }
   ],
-  "default_post_times": ["12:00", "17:00", "20:30"],
-  "voices": ["am_michael", "am_puck", "am_fenrir"],
-  "speed": 1.1
+  "default_post_times": [
+    "12:00",
+    "17:00",
+    "20:30"
+  ],
+  "voices": [
+    "am_michael",
+    "am_puck",
+    "am_fenrir"
+  ],
+  "speed": 1.2,
+  "sentence_pause": 0.18
 }
