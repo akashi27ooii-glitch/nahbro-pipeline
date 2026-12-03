@@ -101,9 +101,9 @@ def render(spec, voice_audio, sr, spans, words, out_path):
 
 def _speaker_index(sentence, sc):
     """Which character on stage is talking this line (they get the talking face and gestures)."""
-    who = (sentence.get("speaker") or "").split("_")[0]
-    if not who or who == "narrator":
-        return None
+    who = (sentence.get("speaker") or "narrator").split("_")[0]
+    if who == "narrator":
+        who = "dez"  # Dez is the storyteller: when he is on stage, he talks the narration
     for k, c in enumerate(sc.get("chars", [])):
         if str(c[0]).split("_")[0] == who:
             return k
