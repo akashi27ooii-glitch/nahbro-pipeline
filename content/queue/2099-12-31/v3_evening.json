@@ -1,0 +1,273 @@
+{
+ "label": "FACTS",
+ "label_color": [
+  242,
+  140,
+  40
+ ],
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "Cleopatra lived closer to the Moon landing than to the pyramids",
+ "caption": "History is way weirder than school told you.",
+ "hashtags": "#funfacts #history #didyouknow #mindblown #facts",
+ "sources": [
+  "en.wikipedia.org/wiki/Ketchup (tomato pills, 1830s)",
+  "en.wikipedia.org/wiki/University_of_Oxford (teaching by 1096)",
+  "en.wikipedia.org/wiki/Tenochtitlan (founded 1325)",
+  "en.wikipedia.org/wiki/Cleopatra (died 30 BC)"
+ ],
+ "highlight": [
+  "KETCHUP",
+  "MEDICINE",
+  "OXFORD",
+  "AZTEC",
+  "CLEOPATRA",
+  "MOON",
+  "PYRAMID",
+  "PYRAMIDS",
+  "WORST",
+  "TOMATO",
+  "PILLS",
+  "TENOCHTITLAN",
+  "ANCIENT"
+ ],
+ "sentences": [
+  {
+   "text": "Three facts that'll break your sense of time.",
+   "scene": {
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null,
+    "big": "3 FACTS",
+    "bg": "studio"
+   }
+  },
+  {
+   "text": "Last one's the worst.",
+   "scene": {
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null,
+    "bg": "studio"
+   }
+  },
+  {
+   "text": "One.",
+   "scene": {
+    "emoji": [
+     [
+      "1\ufe0f\u20e3",
+      0.5,
+      0.42,
+      380
+     ]
+    ],
+    "dez": "neutral",
+    "bg": "studio"
+   }
+  },
+  {
+   "text": "In the eighteen-thirties, ketchup was sold as medicine.",
+   "scene": {
+    "emoji": [
+     [
+      "\ud83c\udf45",
+      0.35,
+      0.45,
+      280
+     ],
+     [
+      "\ud83d\udc8a",
+      0.65,
+      0.45,
+      240
+     ]
+    ],
+    "dez": "shocked",
+    "big": "1830s",
+    "bg": "room",
+    "camera": "push"
+   }
+  },
+  {
+   "text": "Tomato pills.",
+   "scene": {
+    "emoji": [
+     [
+      "\ud83c\udf45",
+      0.4,
+      0.45,
+      260
+     ],
+     [
+      "\ud83d\udc8a",
+      0.62,
+      0.45,
+      220
+     ]
+    ],
+    "dez": "shocked",
+    "big": "TOMATO PILLS",
+    "bg": "room"
+   }
+  },
+  {
+   "text": "For indigestion.",
+   "scene": {
+    "emoji": [
+     [
+      "\ud83e\udd22",
+      0.5,
+      0.42,
+      320
+     ]
+    ],
+    "dez": "smug",
+    "bg": "room"
+   }
+  },
+  {
+   "text": "Two.",
+   "scene": {
+    "emoji": [
+     [
+      "2\ufe0f\u20e3",
+      0.5,
+      0.42,
+      380
+     ]
+    ],
+    "dez": "neutral",
+    "bg": "school"
+   }
+  },
+  {
+   "text": "Oxford University was already teaching students before the Aztec capital, Tenochtitlan, was even founded.",
+   "scene": {
+    "emoji": [
+     [
+      "\ud83c\udf93",
+      0.3,
+      0.42,
+      260
+     ],
+     [
+      "\ud83c\udfdb\ufe0f",
+      0.7,
+      0.45,
+      260
+     ]
+    ],
+    "dez": "shocked",
+    "big": "OXFORD > AZTECS",
+    "bg": "school"
+   }
+  },
+  {
+   "text": "Okay, that one's weird... but watch this.",
+   "scene": {
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null,
+    "bg": "studio"
+   }
+  },
+  {
+   "text": "Three.",
+   "scene": {
+    "emoji": [
+     [
+      "3\ufe0f\u20e3",
+      0.5,
+      0.42,
+      380
+     ]
+    ],
+    "dez": "neutral",
+    "bg": "desert"
+   }
+  },
+  {
+   "text": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+   "scene": {
+    "emoji": [
+     [
+      "\ud83d\udc51",
+      0.5,
+      0.3,
+      220
+     ],
+     [
+      "\ud83d\ude80",
+      0.78,
+      0.5,
+      220
+     ],
+     [
+      "\ud83d\udd3a",
+      0.22,
+      0.5,
+      220
+     ]
+    ],
+    "dez": "shocked",
+    "big": "CLEOPATRA",
+    "bg": "space",
+    "camera": "punch"
+   }
+  },
+  {
+   "text": "Yeah.",
+   "scene": {
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.6
+     ]
+    ],
+    "dez": null,
+    "bg": "space",
+    "motion": "jump"
+   }
+  },
+  {
+   "text": "The pyramids were already ancient history... for Cleopatra.",
+   "scene": {
+    "emoji": [
+     [
+      "\ud83d\udd3a",
+      0.3,
+      0.45,
+      260
+     ],
+     [
+      "\ud83d\udc51",
+      0.7,
+      0.45,
+      220
+     ]
+    ],
+    "dez": "shocked",
+    "stamp": "TIME IS FAKE",
+    "bg": "desert"
+   }
+  }
+ ],
+ "voice": "am_fenrir"
+}

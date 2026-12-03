@@ -109,7 +109,18 @@ def main():
             audio, spans, words = voice_sentences(sentences, voice=voice, speed=spec.get("speed", CFG["speed"]), pause=CFG.get("sentence_pause", 0.18))
             entry["word_timing"] = "kokoro" if voice_sentences.native_timing else "estimated"
             mp4 = out_dir / f"{date.isoformat()}_{path.stem}.mp4"
-            _, dur = render(spec, audio, SR, spans, words, mp4)
+            dur = None
+            if (spec.get("renderer") or CFG.get("renderer", "2d")) == "3d":
+                try:
+                    from render3d import render as render_3d
+                    _, dur = render_3d(spec, audio, SR, spans, words, mp4)
+                    entry["renderer"] = "3d"
+                except Exception as e:  # never lose a day to the new renderer: fall back to 2D
+                    traceback.print_exc()
+                    entry["renderer_error"] = f"3d failed, used 2d: {type(e).__name__}: {e}"[:400]
+            if dur is None:
+                _, dur = render(spec, audio, SR, spans, words, mp4)
+                entry.setdefault("renderer", "2d")
             entry["video"] = str(mp4.relative_to(REPO))
             entry["seconds"] = round(dur, 1)
             entry["preview"] = save_preview(mp4, dur, date, path.stem)

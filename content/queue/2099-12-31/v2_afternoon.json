@@ -1,0 +1,634 @@
+{
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "She brought evidence to the breakup dinner. He brought a ring.",
+ "caption": "Red flag counter broke. Who was wrong here? (Fictional story)",
+ "hashtags": "#redflags #relationshipdrama #storytime #plottwist #couples",
+ "sources": [],
+ "highlight": [
+  "RED",
+  "FLAG",
+  "SURPRISE",
+  "ENGAGED",
+  "FOLDER",
+  "TORONTO",
+  "JANUARY",
+  "TWENTY",
+  "FRIEND",
+  "IDEA",
+  "NAH",
+  "KNEE",
+  "SCREENSHOTS",
+  "TIMELINE",
+  "CASE"
+ ],
+ "sentences": [
+  {
+   "text": "So this girl is watching TV when her man's phone flips face down.",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_boyfriend",
+      0.72,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83d\udcfa",
+      0.5,
+      0.2,
+      160
+     ]
+    ],
+    "dez": "neutral",
+    "flags": 0,
+    "bg": "room"
+   }
+  },
+  {
+   "text": "Every.",
+   "scene": {
+    "chars": [
+     [
+      "marcus_boyfriend",
+      0.5,
+      1.25
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83d\udcf1",
+      0.78,
+      0.3,
+      160
+     ]
+    ],
+    "dez": "shocked",
+    "flags": 0,
+    "big": "EVERY",
+    "bg": "room",
+    "camera": "punch"
+   }
+  },
+  {
+   "text": "Single.",
+   "scene": {
+    "chars": [
+     [
+      "marcus_boyfriend",
+      0.5,
+      1.25
+     ]
+    ],
+    "dez": "shocked",
+    "flags": 0,
+    "big": "SINGLE",
+    "bg": "room"
+   }
+  },
+  {
+   "text": "Time.",
+   "scene": {
+    "chars": [
+     [
+      "marcus_boyfriend",
+      0.5,
+      1.25
+     ]
+    ],
+    "dez": "shocked",
+    "flags": 0,
+    "big": "TIME.",
+    "bg": "room"
+   }
+  },
+  {
+   "text": "Red flag number one.",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.5,
+      1.25
+     ]
+    ],
+    "dez": "smug",
+    "flags": 1,
+    "bg": "room",
+    "swap": {
+     "index": 0,
+     "to": "kayla_angry",
+     "at": 0.4
+    }
+   }
+  },
+  {
+   "text": "Then he starts taking calls outside.",
+   "scene": {
+    "chars": [
+     [
+      "marcus_boyfriend",
+      0.5,
+      1.1
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83d\udeaa",
+      0.82,
+      0.35,
+      180
+     ]
+    ],
+    "dez": "neutral",
+    "flags": 1,
+    "bg": "street_night"
+   }
+  },
+  {
+   "text": "In January.",
+   "scene": {
+    "chars": [
+     [
+      "marcus_boyfriend",
+      0.5,
+      1.1
+     ]
+    ],
+    "emoji": [
+     [
+      "\u2744\ufe0f",
+      0.2,
+      0.2,
+      160
+     ],
+     [
+      "\u2744\ufe0f",
+      0.8,
+      0.3,
+      130
+     ]
+    ],
+    "dez": "shocked",
+    "flags": 1,
+    "big": "JANUARY",
+    "bg": "street_night"
+   }
+  },
+  {
+   "text": "In Toronto.",
+   "scene": {
+    "chars": [
+     [
+      "marcus_boyfriend",
+      0.5,
+      1.1
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83e\udd76",
+      0.8,
+      0.25,
+      170
+     ],
+     [
+      "\u2744\ufe0f",
+      0.2,
+      0.2,
+      160
+     ]
+    ],
+    "dez": "shocked",
+    "flags": 2,
+    "big": "TORONTO",
+    "bg": "street_night"
+   }
+  },
+  {
+   "text": "Bro was out there at minus twenty just to talk to somebody.",
+   "scene": {
+    "chars": [
+     [
+      "marcus_boyfriend",
+      0.5,
+      1.1
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83e\udd76",
+      0.8,
+      0.25,
+      170
+     ],
+     [
+      "\ud83c\udf21\ufe0f",
+      0.2,
+      0.3,
+      160
+     ]
+    ],
+    "dez": "shocked",
+    "flags": 2,
+    "big": "-20\u00b0",
+    "bg": "street_night"
+   }
+  },
+  {
+   "text": "Then she sees a text pop up from her own best friend.",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.35,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.75,
+      0.8
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83d\udcac",
+      0.62,
+      0.22,
+      170
+     ]
+    ],
+    "dez": "neutral",
+    "flags": 2,
+    "bg": "room",
+    "bubble": {
+     "who": 1,
+     "text": "She has no idea."
+    }
+   }
+  },
+  {
+   "text": "She has no idea.",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.35,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.75,
+      0.8
+     ]
+    ],
+    "dez": "shocked",
+    "flags": 3,
+    "big": "\"SHE HAS NO IDEA\"",
+    "bg": "room"
+   }
+  },
+  {
+   "text": "Nah.",
+   "scene": {
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.6
+     ]
+    ],
+    "dez": null,
+    "flags": 3,
+    "bg": "room"
+   }
+  },
+  {
+   "text": "Nah nah nah.",
+   "scene": {
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.6
+     ]
+    ],
+    "dez": null,
+    "flags": 3,
+    "bg": "room"
+   }
+  },
+  {
+   "text": "So she does what any of us would do.",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "smug",
+    "flags": 3,
+    "bg": "room"
+   }
+  },
+  {
+   "text": "She builds a whole case.",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.4,
+      1.1
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83d\udcc2",
+      0.8,
+      0.4,
+      200
+     ]
+    ],
+    "dez": "smug",
+    "flags": 3,
+    "bg": "room"
+   }
+  },
+  {
+   "text": "Screenshots.",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.4,
+      1.1
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83d\udcf8",
+      0.8,
+      0.4,
+      200
+     ]
+    ],
+    "dez": "smug",
+    "flags": 3,
+    "big": "SCREENSHOTS",
+    "bg": "room"
+   }
+  },
+  {
+   "text": "Timeline.",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.4,
+      1.1
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83d\uddd3\ufe0f",
+      0.8,
+      0.4,
+      200
+     ]
+    ],
+    "dez": "smug",
+    "flags": 3,
+    "big": "TIMELINE",
+    "bg": "room"
+   }
+  },
+  {
+   "text": "A folder.",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.4,
+      1.1
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83d\udcc1",
+      0.8,
+      0.4,
+      220
+     ]
+    ],
+    "dez": "smug",
+    "flags": 3,
+    "big": "A FOLDER",
+    "bg": "room"
+   }
+  },
+  {
+   "text": "Friday night, she walks into dinner ready to end it.",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83c\udf7d\ufe0f",
+      0.5,
+      0.2,
+      170
+     ]
+    ],
+    "dez": "neutral",
+    "flags": 3,
+    "bg": "restaurant"
+   }
+  },
+  {
+   "text": "And the whole restaurant yells SURPRISE.",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_boyfriend",
+      0.72,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83c\udf89",
+      0.5,
+      0.18,
+      220
+     ]
+    ],
+    "dez": "shocked",
+    "flags": 3,
+    "big": "SURPRISE!",
+    "bg": "restaurant",
+    "swap": {
+     "index": 0,
+     "to": "kayla_shocked",
+     "at": 0.5
+    },
+    "camera": "shake"
+   }
+  },
+  {
+   "text": "He's on one knee.",
+   "scene": {
+    "chars": [
+     [
+      "marcus_boyfriend",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83d\udc8d",
+      0.5,
+      0.2,
+      220
+     ]
+    ],
+    "dez": "shocked",
+    "flags": 3,
+    "bg": "restaurant"
+   }
+  },
+  {
+   "text": "Her best friend is filming.",
+   "scene": {
+    "chars": [
+     [
+      "tash_bestie",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83d\udcf1",
+      0.78,
+      0.3,
+      170
+     ]
+    ],
+    "dez": "shocked",
+    "flags": 3,
+    "bg": "restaurant"
+   }
+  },
+  {
+   "text": "She came to break up... and left engaged.",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83d\udc8d",
+      0.78,
+      0.25,
+      180
+     ]
+    ],
+    "dez": "shocked",
+    "flags": 3,
+    "big": "ENGAGED",
+    "bg": "restaurant"
+   }
+  },
+  {
+   "text": "Only problem?",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "smug",
+    "flags": 3,
+    "big": "ONLY PROBLEM?",
+    "bg": "restaurant"
+   }
+  },
+  {
+   "text": "He saw the folder.",
+   "scene": {
+    "chars": [
+     [
+      "marcus_boyfriend",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "\ud83d\udcc1",
+      0.78,
+      0.3,
+      200
+     ]
+    ],
+    "dez": "shocked",
+    "flags": 3,
+    "bg": "restaurant"
+   }
+  },
+  {
+   "text": "Now the real question... who's the red flag here?",
+   "scene": {
+    "chars": [
+     [
+      "kayla_main",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_boyfriend",
+      0.72,
+      1.0
+     ]
+    ],
+    "dez": null,
+    "flags": 3,
+    "big": "WHO'S THE RED FLAG?",
+    "stamp": "YOU DECIDE",
+    "bg": "restaurant"
+   }
+  }
+ ],
+ "voice": "am_puck"
+}
