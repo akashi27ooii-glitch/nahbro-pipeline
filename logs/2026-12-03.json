@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-03",
+  "started": "2026-12-02T20:30:21.560059-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "He paid for 2 pizzas with what's now worth a fortune",
+      "voice": "am_michael",
+      "video": "build/2026-12-03/2026-12-03_v1_morning.mp4",
+      "seconds": 62.3,
+      "status": "rendered"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "She brought evidence to the breakup dinner. He brought a ring.",
+      "voice": "am_puck",
+      "video": "build/2026-12-03/2026-12-03_v2_afternoon.mp4",
+      "seconds": 58.7,
+      "status": "rendered"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "Cleopatra lived closer to the Moon landing than to the pyramids",
+      "voice": "am_fenrir",
+      "video": "build/2026-12-03/2026-12-03_v3_evening.mp4",
+      "seconds": 38.0,
+      "status": "rendered"
+    }
+  ],
+  "errors": [],
+  "finished": "2026-12-02T20:33:01.916443-05:00"
+}
