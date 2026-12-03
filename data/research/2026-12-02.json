@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-02",
+ "collected_at": "2026-12-03T02:05:14.653070Z",
+ "sources": {
+  "youtube": "skipped: no YT_API_KEY secret (free key, see docs/ENGINE.md)",
+  "reddit": "failed: r/relationship_advice: HTTP 403; r/BestofRedditorUpdates: HTTP 403; r/TrueOffMyChest: HTTP 403; r/AmItheAsshole: HTTP 403; r/AITAH: HTTP 403",
+  "tiktok": "unavailable: no free official discovery API; covered by the writer's web search (secondhand)",
+  "instagram": "unavailable: no free official discovery API; covered by the writer's web search (secondhand)",
+  "facebook": "unavailable: no free official discovery API; covered by the writer's web search (secondhand)",
+  "x": "unavailable: no free official discovery API; covered by the writer's web search (secondhand)"
+ },
+ "items": []
+}
