@@ -95,4 +95,5 @@ Secrets live only in GitHub → Settings → Secrets and variables → Actions. 
 | Buffer can't fetch video | Buffer post error | repo must be **public** |
 | Research "skipped/failed" | `data/research/<date>.json` → `sources` | add `YT_API_KEY`; Reddit blocks are temporary |
 | Voice/captions out of sync | log `word_timing` | `estimated` means Kokoro gave no timestamps; check the Kokoro version in requirements |
+| Run log/database missing after a successful build | `Save log` step output | both jobs now push through `pipeline/save_push.sh`, which resolves `data/nahbro.db` conflicts (daily build keeps its rows, research JSON is re-imported). Before Dec 4 a conflict silently dropped the log |
 | Test without posting | Actions → Daily videos → Run workflow → untick *publish* (render only) or tick *draft* (Buffer drafts) | |
