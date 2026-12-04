@@ -1,0 +1,424 @@
+{
+ "concept": "wrapped-exposed",
+ "viral_score": 82.1,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "structure": "evidence escalation -> confrontation -> innocent twist -> reverse exposure",
+ "hook_style": "statement",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "Her Spotify Wrapped exposed her. Then mine came out.",
+ "caption": "Wrapped season is dangerous. Who's more suspicious here? (Fictional story)",
+ "hashtags": "#spotifywrapped #relationshipdrama #storytime #plottwist #couples",
+ "sources": [],
+ "highlight": [
+  "WRAPPED",
+  "SNITCHED",
+  "THREE",
+  "FOR",
+  "M",
+  "GYM",
+  "PODCAST",
+  "SUSPICIOUS"
+ ],
+ "voice": "",
+ "roles": {},
+ "sentences": [
+  {
+   "text": "My girlfriend's Spotify Wrapped just snitched on her.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kayla_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "phone": {
+     "from": "Spotify Wrapped",
+     "text": "Your year is ready"
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Kayla has told me a hundred times she hates sad love songs.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kayla_main",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "neutral",
+    "flags": 0
+   }
+  },
+  {
+   "text": "Ew. Sad songs are for losers.",
+   "speaker": "kayla",
+   "emotion": "disgusted",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kayla_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Sad songs are for losers."
+    },
+    "dez": "smug",
+    "flags": 0
+   }
+  },
+  {
+   "text": "Her number one song? The saddest breakup song on the planet.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kayla_main",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "phone": {
+     "from": "Wrapped",
+     "text": "Top song: played 412 times"
+    },
+    "camera": "push",
+    "flags": 1
+   }
+  },
+  {
+   "text": "Four hundred and twelve plays... mostly at three a.m.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "big": "3 A.M.",
+    "flags": 2,
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "From a playlist called... for M.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "motion": "jump",
+    "camera": "shake",
+    "big": "FOR M",
+    "flags": 3,
+    "dez": null
+   }
+  },
+  {
+   "text": "My name doesn't start with M.",
+   "speaker": "narrator",
+   "emotion": "sad",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "motion": "shiver",
+    "flags": 3,
+    "dez": null
+   }
+  },
+  {
+   "text": "Bro, don't look at me.",
+   "speaker": "marcus",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Don't look at me!"
+    },
+    "flags": 3,
+    "dez": null
+   }
+  },
+  {
+   "text": "So at dinner I just slide my phone across the table.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_main",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "phone": {
+     "from": "Playlist",
+     "text": "for M"
+    },
+    "camera": "push",
+    "flags": 3,
+    "dez": null
+   }
+  },
+  {
+   "text": "Who is M?",
+   "speaker": "narrator",
+   "emotion": "angry",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_main",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kayla_shocked",
+     "at": 0.4
+    },
+    "camera": "punch",
+    "flags": 3,
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "M is for Monday. It's my gym playlist.",
+   "speaker": "kayla",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "It's my GYM playlist."
+    },
+    "dez": "shocked",
+    "flags": 0
+   }
+  },
+  {
+   "text": "I lift heavier when I'm sad. Obviously.",
+   "speaker": "kayla",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "flags": 0,
+    "dez": null
+   }
+  },
+  {
+   "text": "Okay. Fair. My bad.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "flags": 0,
+    "dez": null
+   }
+  },
+  {
+   "text": "Then she grabs my phone... and opens MY Wrapped.",
+   "speaker": "narrator",
+   "emotion": "scared",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "shiver",
+    "camera": "push",
+    "flags": 0,
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Top podcast. Eighty seven hours of how to tell if she's cheating.",
+   "speaker": "narrator",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "phone": {
+     "from": "Wrapped",
+     "text": "Top podcast: 87 hours"
+    },
+    "camera": "shake",
+    "big": "87 HOURS",
+    "flags": 1,
+    "dez": null
+   }
+  },
+  {
+   "text": "Oh, so we're doing this?",
+   "speaker": "kayla",
+   "emotion": "angry",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Oh, we're doing this?"
+    },
+    "dez": "shocked",
+    "flags": 1
+   }
+  },
+  {
+   "text": "So who's more suspicious... me or her?",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "WHO'S WORSE?",
+    "flags": 1,
+    "dez": null
+   }
+  }
+ ]
+}

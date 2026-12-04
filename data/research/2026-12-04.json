@@ -31,7 +31,18 @@
     "tags": [],
     "duration": "PT54S"
    },
-   "rank": 1
+   "rank": 1,
+   "hook_structure": "Moral-statement title ('Cheating is choice') over a cartoon relationship story; verdict before story.",
+   "emotional_triggers": [
+    "betrayal",
+    "righteous anger"
+   ],
+   "retention_techniques": [
+    "verdict-first framing makes viewers wait for the justification",
+    "under 60s"
+   ],
+   "why_it_works": "Hypothesis: a blunt moral stance invites agree/disagree comments; cartoon cheating drama is a broad-audience evergreen.",
+   "adaptation_idea": "Open relationship stories with a one-line verdict the viewer can argue with, then tell the story that tests it."
   },
   {
    "platform": "youtube",
@@ -54,7 +65,18 @@
     "tags": [],
     "duration": "PT39S"
    },
-   "rank": 2
+   "rank": 2,
+   "hook_structure": "Specific number + time gap question: 90,000 trees planted, what happened 200 years later?",
+   "emotional_triggers": [
+    "curiosity",
+    "awe at long time scales"
+   ],
+   "retention_techniques": [
+    "answer withheld to the end",
+    "concrete big number"
+   ],
+   "why_it_works": "Hypothesis: a precise number plus a long-delayed payoff creates an open loop that only closes at the end.",
+   "adaptation_idea": "For FACTS: state the setup with an exact number, delay the consequence to the final line."
   },
   {
    "platform": "youtube",
@@ -77,7 +99,18 @@
     "tags": [],
     "duration": "PT42S"
    },
-   "rank": 3
+   "rank": 3,
+   "hook_structure": "Mysterious title ('secret voice that warned a soldier') with supernatural-adjacent promise.",
+   "emotional_triggers": [
+    "mystery",
+    "suspense"
+   ],
+   "retention_techniques": [
+    "unexplained event up front",
+    "explanation held back"
+   ],
+   "why_it_works": "Hypothesis: unexplained-event framing keeps viewers for the rational or eerie answer.",
+   "adaptation_idea": "Hold the 'why' of a true story until the last third."
   },
   {
    "platform": "youtube",
@@ -123,7 +156,17 @@
     "tags": [],
     "duration": "PT14S"
    },
-   "rank": 5
+   "rank": 5,
+   "hook_structure": "'In this town' absurd rule, very short (14s).",
+   "emotional_triggers": [
+    "absurd humor"
+   ],
+   "retention_techniques": [
+    "one-rule world, instant premise",
+    "short runtime aids loops"
+   ],
+   "why_it_works": "Hypothesis: the 'In this town' rule format is a recognizable template; viewers know the payoff will be a rule-break.",
+   "adaptation_idea": "Use an 'In this town' rule as the world for a relationship story; or apply the frame to REAL weird towns for FACTS."
   },
   {
    "platform": "youtube",
@@ -146,7 +189,18 @@
     "tags": [],
     "duration": "PT43S"
    },
-   "rank": 6
+   "rank": 6,
+   "hook_structure": "Absurd true-history claim: 'The war Australia lost to birds' (Emu War).",
+   "emotional_triggers": [
+    "disbelief",
+    "humor"
+   ],
+   "retention_techniques": [
+    "animals beating humans",
+    "escalation of military effort"
+   ],
+   "why_it_works": "Hypothesis: animals outsmarting officials is a reliably funny true-story frame.",
+   "adaptation_idea": "True animal-vs-system stories (e.g. verified recent news) with a deadpan official quote as the punchline."
   },
   {
    "platform": "youtube",
@@ -208,7 +262,18 @@
     "tags": [],
     "duration": "PT52S"
    },
-   "rank": 8
+   "rank": 8,
+   "hook_structure": "POV moral lesson ('respect all jobs') in animation.",
+   "emotional_triggers": [
+    "wholesome justice",
+    "sympathy"
+   ],
+   "retention_techniques": [
+    "POV second person",
+    "clear lesson payoff"
+   ],
+   "why_it_works": "Hypothesis: POV + moral lesson is highly shareable to broad audiences (714k views, 8.6x median).",
+   "adaptation_idea": "Second-person POV hooks ('Imagine you...') in some stories."
   },
   {
    "platform": "youtube",
@@ -409,7 +474,17 @@
     "tags": [],
     "duration": "PT1M2S"
    },
-   "rank": 14
+   "rank": 14,
+   "hook_structure": "'In this town, [phrase] FREEZES time' - rule triggered by a common phrase.",
+   "emotional_triggers": [
+    "absurd humor",
+    "what-if curiosity"
+   ],
+   "retention_techniques": [
+    "rule shown, then abused, then backfires"
+   ],
+   "why_it_works": "Hypothesis: a rule triggered by everyday words lets the story escalate quickly with each use.",
+   "adaptation_idea": "World rule triggered by an everyday action, escalating each use, backfiring at the end."
   },
   {
    "platform": "youtube",
@@ -494,7 +569,17 @@
     "tags": [],
     "duration": "PT1M16S"
    },
-   "rank": 17
+   "rank": 17,
+   "hook_structure": "What-if scale question: 'What if your class had 1,000 students?'",
+   "emotional_triggers": [
+    "relatability",
+    "absurdity"
+   ],
+   "retention_techniques": [
+    "escalating consequences list"
+   ],
+   "why_it_works": "Hypothesis: relatable setting + absurd scale gives a new joke per beat.",
+   "adaptation_idea": "Escalate one everyday thing to absurd scale, with a counter on screen."
   },
   {
    "platform": "youtube",
@@ -686,7 +771,17 @@
     "tags": [],
     "duration": "PT59S"
    },
-   "rank": 24
+   "rank": 24,
+   "hook_structure": "'They called him crazy for...' underdog true story.",
+   "emotional_triggers": [
+    "vindication",
+    "curiosity"
+   ],
+   "retention_techniques": [
+    "doubters -> proven right arc"
+   ],
+   "why_it_works": "Hypothesis: vindication arcs reward viewers at the end.",
+   "adaptation_idea": "True stories framed as 'everyone doubted it, then...' when facts support it."
   },
   {
    "platform": "youtube",
@@ -4353,6 +4448,88 @@
     "duration": "PT45S"
    },
    "rank": 146
+  },
+  {
+   "platform": "tiktok/instagram (secondhand)",
+   "url": "https://virlo.ai/agents/roblox-storytelling-cg2spb",
+   "creator": "multiple (virlo.ai research agent)",
+   "title": "Roblox storytelling niche: 'In This Town/World' narratives",
+   "views": null,
+   "category": "funny situation",
+   "evidence_level": "metadata only",
+   "source_note": "secondhand: virlo.ai reports 2.6K videos analysed, 82 'In This Town/World' videos; example hooks at 6.8M and 12.7M views (their numbers, unverified by us)",
+   "hook_structure": "'In this town, [rule]...' first line states the world rule.",
+   "emotional_triggers": [
+    "curiosity",
+    "absurd humor"
+   ],
+   "retention_techniques": [
+    "rule -> exploit -> backfire"
+   ],
+   "why_it_works": "Hypothesis: instantly legible premise in one line; matches our 3D blocky look.",
+   "adaptation_idea": "Original rule-world story with our cast; and a FACTS version about real towns."
+  },
+  {
+   "platform": "tiktok (secondhand)",
+   "url": "https://newengen.com/insights/tiktok-trends/",
+   "creator": "multiple",
+   "title": "Zombie Outbreak Survival Stories (second-person, daily beats) - Dec 2026 trend list",
+   "views": null,
+   "category": "funny situation",
+   "evidence_level": "metadata only",
+   "source_note": "secondhand trend round-up, no numbers",
+   "hook_structure": "Second-person scenario ('You wake up and...') with daily beats.",
+   "emotional_triggers": [
+    "suspense",
+    "what-would-you-do"
+   ],
+   "retention_techniques": [
+    "day counter",
+    "choices"
+   ],
+   "why_it_works": "Hypothesis: putting the viewer in the story drives 'I would...' comments.",
+   "adaptation_idea": "Second-person hook + on-screen counter."
+  },
+  {
+   "platform": "x/news (secondhand)",
+   "url": "https://www.azfamily.com/2026/08/14/theyll-go-anything-thats-green-goats-owner-speaks-up-after-viral-video-shows-animals-boarding-bus/",
+   "creator": "TriMet (via Gray News)",
+   "title": "Two pygmy goats board a Portland bus; TriMet clip passed 3 million views",
+   "views": null,
+   "category": "unbelievable true story",
+   "evidence_level": "text read",
+   "source_note": "views per article, not measured by us",
+   "hook_structure": "Animals doing a human routine (commuting).",
+   "emotional_triggers": [
+    "delight",
+    "absurdity"
+   ],
+   "retention_techniques": [
+    "official deadpan quotes as punchlines",
+    "happy-ending twist"
+   ],
+   "why_it_works": "Hypothesis: harmless absurd news with an official joking along is very shareable.",
+   "adaptation_idea": "TRUE STORY retold with verified quotes only."
+  },
+  {
+   "platform": "tiktok (secondhand)",
+   "url": "https://virlo.ai/trending/2026-12-02",
+   "creator": "multiple",
+   "title": "Spotify Wrapped 2026 is the top trending topic (Dec 2)",
+   "views": null,
+   "category": "relationship drama",
+   "evidence_level": "metadata only",
+   "source_note": "secondhand: virlo.ai topic velocity 333K views/hour (their number)",
+   "hook_structure": "Seasonal shared moment everybody is posting about.",
+   "emotional_triggers": [
+    "relatability",
+    "exposure/cringe"
+   ],
+   "retention_techniques": [
+    "reveal of what the stats 'expose'"
+   ],
+   "why_it_works": "Hypothesis: a timely shared ritual makes a fiction premise instantly relatable.",
+   "adaptation_idea": "Fiction: a Wrapped stat exposes something in a relationship, with a double twist."
   }
  ]
 }

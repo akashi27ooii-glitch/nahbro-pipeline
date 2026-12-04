@@ -1,0 +1,216 @@
+{
+ "date": "2026-12-04",
+ "concepts": [
+  {
+   "slug": "goats-take-the-bus",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "Two escaped pygmy goats hop on a Portland city bus at rush hour; TriMet jokes about their fare, and they end up hitching a ride home.",
+   "hook": "Two goats tried to take the city bus to work.",
+   "inspired_by": [
+    "https://www.azfamily.com/2026/08/14/theyll-go-anything-thats-green-goats-owner-speaks-up-after-viral-video-shows-animals-boarding-bus/: the news itself",
+    "research 2026-12-04 rank 6 (Emu War): animals-vs-system true story with deadpan official punchline (structure only)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 7,
+    "relatability": 7,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 6,
+    "visual": 7,
+    "audience": 7
+   },
+   "why": "Absurd, harmless, verified (KPTV + Gray News), official quotes make natural punchlines; comments may be weaker than drama.",
+   "viral_score": 71.4,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "couch-on-scooters",
+   "label": "TRUE STORY",
+   "category": "funny situation",
+   "logline": "Two men strap a couch across two Lime scooters and cruise down a busy Charlotte street until police pull them over.",
+   "hook": "Police pulled over a couch.",
+   "inspired_by": [
+    "https://www.wbtv.com/2026/10/01/police-stop-men-driving-couch-down-busy-charlotte-road/: the news itself"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 6,
+    "curiosity": 6,
+    "relatability": 6,
+    "originality": 6,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 7,
+    "audience": 7
+   },
+   "why": "Great first line, but the story is short and has no outcome (no citation reported), so retention and payoff are thin.",
+   "viral_score": 66.5,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "real-in-this-town",
+   "label": "FACTS",
+   "category": "crazy facts",
+   "logline": "'In this town' rules that are actually real: a town in one building, a town of one person who is also the mayor, a town that got its mail by mule.",
+   "hook": "In this town, everybody lives in the same building. And that one's real.",
+   "inspired_by": [
+    "research 2026-12-04 ranks 5, 14, 22 + virlo Roblox storytelling: 'In this town' rule format (structure only, applied to real places)",
+    "research rank 2: precise-number setup, payoff last"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 5,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 7,
+    "audience": 7
+   },
+   "why": "Rides a format with measured outliers this week but flips it to real facts; 'would you live there?' drives comments. Relatability low.",
+   "viral_score": 72.5,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?"
+   ],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "wrapped-exposed",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "His girlfriend's Spotify Wrapped says her top song is one she swore she hates, played most at 3 a.m. from a playlist called 'for M'; M turns out to be him, then the last twist flips it again.",
+   "hook": "Her Spotify Wrapped just snitched on her.",
+   "inspired_by": [
+    "virlo.ai trending 2026-12-02: Spotify Wrapped is the top topic (timeliness)",
+    "research 2026-12-04 rank 1: verdict-able relationship drama"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 8,
+    "curiosity": 9,
+    "relatability": 9,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 7,
+    "audience": 8
+   },
+   "why": "Timely shared ritual + suspicion + double twist; phone cards show the Wrapped stats. Risk: Wrapped-drama is being posted by many this week.",
+   "viral_score": 82.1,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "red-flag-town",
+   "label": "FICTION",
+   "category": "crazy relationship story",
+   "logline": "In this town, every lie you tell puts a red flag over your head. My first date shows up with zero... which is the scariest thing that ever happened to me.",
+   "hook": "In this town, every lie you tell puts a red flag over your head.",
+   "inspired_by": [
+    "research 2026-12-04 ranks 5, 14, 22: 'In this town' rule -> exploit -> backfire (structure only)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 9,
+    "audience": 8
+   },
+   "why": "Format with measured outliers + our flags counter makes the rule visible; good loop potential.",
+   "viral_score": 79.6,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "secret-santa-regift",
+   "label": "FICTION",
+   "category": "who's right",
+   "logline": "At the office Secret Santa, a coworker gets her own gift from last year back, still with her card inside. Who's wrong?",
+   "hook": "I got my own gift back at Secret Santa. With my card still in it.",
+   "inspired_by": [
+    "seasonal (December office parties); who's-right debate ending"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 6,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 8,
+    "visual": 6,
+    "audience": 7
+   },
+   "why": "Very relatable and seasonal, but the twist is guessable early.",
+   "viral_score": 67.0,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "fake-lefty-confession",
+   "label": "FICTION",
+   "category": "funny confession",
+   "logline": "I've pretended to be left-handed at work for two years to get the good desk, and today they're giving me an award for it.",
+   "hook": "I've been faking being left-handed at work for two years.",
+   "inspired_by": [
+    "confession-that-gets-worse structure"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 5,
+    "originality": 7,
+    "retention": 6,
+    "shareability": 6,
+    "comments": 6,
+    "visual": 6,
+    "audience": 6
+   },
+   "why": "Fun but niche premise; weaker stakes.",
+   "viral_score": 62.4,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.4,
+  "emotion": 1.1,
+  "curiosity": 1.2,
+  "relatability": 1.0,
+  "originality": 0.8,
+  "retention": 1.2,
+  "shareability": 1.0,
+  "comments": 1.0,
+  "visual": 0.7,
+  "audience": 0.6
+ }
+}

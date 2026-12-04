@@ -1,0 +1,430 @@
+{
+ "concept": "real-in-this-town",
+ "viral_score": 72.5,
+ "label": "FACTS",
+ "label_color": [
+  242,
+  140,
+  40
+ ],
+ "category": "crazy facts",
+ "structure": "countdown of real places, weirdest last, comment choice ending",
+ "hook_style": "statement",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "3 real towns that sound completely made up",
+ "caption": "All three are real places. Which one could you actually live in?",
+ "hashtags": "#facts #crazyfacts #inthistown #didyouknow #weirdtowns",
+ "sources": [
+  "https://www.npr.org/transcripts/378162264",
+  "https://gizmodo.com/nearly-everyone-in-this-alaska-town-lives-in-a-single-b-1682372247",
+  "https://www.cbsnews.com/news/whittier-alaska-begich-towers",
+  "https://www.smithsonianmag.com/travel/visit-town-where-every-resident-lives-same-building-180959081/",
+  "https://www.snopes.com/fact-check/whittier-alaska-residents-building/",
+  "https://www.smithsonianmag.com/travel/visit-only-village-inside-grand-canyonso-remote-its-mail-delivered-mule-180955582/",
+  "https://uspsblog.com/mule-mail/",
+  "https://en.wikipedia.org/wiki/Supai,_Arizona",
+  "https://en.wikipedia.org/wiki/Monowi,_Nebraska",
+  "https://www.guinnessworldrecords.com/news/2025/5/inside-the-town-with-lowest-population-where-one-woman-is-mayor-librarian-and-bartender"
+ ],
+ "highlight": [
+  "ONE",
+  "ROAD",
+  "NIGHT",
+  "TOWER",
+  "MULES",
+  "POPULATION",
+  "MAYOR",
+  "HERSELF"
+ ],
+ "voice": "",
+ "roles": {},
+ "sentences": [
+  {
+   "text": "This town has one road in... and it closes every night.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "big": "ONE ROAD IN",
+    "dez": null
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "Whittier, Alaska. The only way in by car is a one-lane tunnel that goes one direction at a time.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "WHITTIER, ALASKA",
+    "dez": null
+   }
+  },
+  {
+   "text": "Okay, so where does everybody live?",
+   "speaker": "marcus",
+   "emotion": "confused",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_boyfriend",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "So where do they live?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "In one fourteen-story tower. Almost the whole town.",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_boyfriend",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "marcus_shocked",
+     "at": 0.5
+    },
+    "camera": "punch",
+    "big": "14 FLOORS",
+    "dez": null
+   }
+  },
+  {
+   "text": "Post office, police, a clinic, even a church. Same building.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "emoji": [
+     [
+      "🏢",
+      0.8,
+      0.3,
+      220
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "And the school? Connected by a tunnel...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Bro never has to go outside!",
+   "speaker": "marcus",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "marcus_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "jump",
+    "camera": "shake",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Number two. A village at the bottom of the Grand Canyon called Supai.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "whip",
+    "big": "SUPAI, ARIZONA",
+    "dez": null
+   }
+  },
+  {
+   "text": "No road. Just an eight-mile trail.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "8 MILE TRAIL",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then how do they get their mail?",
+   "speaker": "tash",
+   "emotion": "confused",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "dez_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "How do they get mail?"
+    },
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Mules.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "dez_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "tash_shocked",
+     "at": 0.3
+    },
+    "camera": "punch",
+    "big": "MULES",
+    "dez": null
+   }
+  },
+  {
+   "text": "Known as the last post office in America getting mail by mule.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "tash_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "📦",
+      0.78,
+      0.3,
+      200
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "But number one... Monowi, Nebraska. Population: one.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "big": "POPULATION: 1",
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Elsie Eiler. Mayor, librarian, and she runs the town bar.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "motion": "jump",
+    "big": "MAYOR + LIBRARIAN + BAR",
+    "dez": null
+   }
+  },
+  {
+   "text": "Wait. So who gives her permission for the bar?",
+   "speaker": "kayla",
+   "emotion": "confused",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_main",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Who gives her permission?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Herself! As mayor, she issues her own bar's liquor license.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_main",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kayla_shocked",
+     "at": 0.25
+    },
+    "camera": "punch",
+    "big": "HERSELF",
+    "dez": null
+   }
+  },
+  {
+   "text": "So which one? One building, mule mail, or the town where you're the boss?",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kayla_smug",
+      0.25,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.5,
+      1.0
+     ],
+     [
+      "marcus_boyfriend",
+      0.75,
+      1.0
+     ]
+    ],
+    "stamp": "PICK ONE",
+    "dez": null
+   }
+  }
+ ]
+}

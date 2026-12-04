@@ -1,0 +1,436 @@
+{
+ "concept": "red-flag-town",
+ "viral_score": 79.6,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "crazy relationship story",
+ "structure": "world rule -> rule abused -> rule broken -> backfire on narrator",
+ "hook_style": "statement",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "In this town, every lie puts a red flag over your head",
+ "caption": "Would you go on date two? (Fictional story)",
+ "hashtags": "#inthistown #redflags #firstdate #storytime #plottwist",
+ "sources": [],
+ "highlight": [
+  "LIE",
+  "RED",
+  "FLAG",
+  "ZERO",
+  "TWENTY",
+  "FOUR",
+  "DATE"
+ ],
+ "voice": "",
+ "roles": {},
+ "sentences": [
+  {
+   "text": "In this town, every lie you tell puts a red flag over your head.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "big": "1 LIE = 1 FLAG",
+    "flags": 0,
+    "dez": null
+   }
+  },
+  {
+   "text": "Which makes first dates... a nightmare.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "flags": 0,
+    "dez": null
+   }
+  },
+  {
+   "text": "So I'm sitting across from Tash, already sweating.",
+   "speaker": "narrator",
+   "emotion": "scared",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "tash_bestie",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "flags": 0,
+    "dez": null
+   }
+  },
+  {
+   "text": "So, do you work out?",
+   "speaker": "tash",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "tash_bestie",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Do you work out?"
+    },
+    "flags": 0,
+    "dez": null
+   }
+  },
+  {
+   "text": "Every day.",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "tash_bestie",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "dez_shocked",
+     "at": 0.6
+    },
+    "camera": "punch",
+    "flags": 1,
+    "dez": null
+   }
+  },
+  {
+   "text": "I love jazz. Flag. I'm six foot. Flag. I cook. FLAG.",
+   "speaker": "narrator",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "motion": "jump",
+    "camera": "shake",
+    "big": "4 FLAGS",
+    "flags": 4,
+    "dez": null
+   }
+  },
+  {
+   "text": "But her? Zero flags. All night.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "tash_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "big": "ZERO",
+    "flags": 4,
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Nobody has zero. Even my grandma has two.",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "tash_bestie",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "flags": 4,
+    "dez": null
+   }
+  },
+  {
+   "text": "So I lean in and whisper... have you ever lied?",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "tash_bestie",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "flags": 4,
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Never. Not once.",
+   "speaker": "tash",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "tash_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Never. Not once."
+    },
+    "flags": 4,
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Ma'am, your twenty four hours are up.",
+   "speaker": "marcus",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "tash_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "bubble": {
+     "who": 1,
+     "text": "Your 24 hours are up."
+    },
+    "flags": 4,
+    "dez": null
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "She's not from here. Visitors get one free day.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "tash_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "VISITOR",
+    "flags": 4,
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "And every lie from yesterday... dropped on her at once.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "tash_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "jump",
+    "camera": "shake",
+    "big": "31 FLAGS",
+    "flags": 4,
+    "dez": "shocked",
+    "emoji": [
+     [
+      "🚩",
+      0.25,
+      0.25,
+      260
+     ],
+     [
+      "🚩",
+      0.78,
+      0.3,
+      300
+     ]
+    ]
+   }
+  },
+  {
+   "text": "So... same time next week?",
+   "speaker": "tash",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "tash_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Same time next week?"
+    },
+    "flags": 4,
+    "dez": null
+   }
+  },
+  {
+   "text": "I said no.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "tash_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "flags": 4,
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "...And a fifth flag popped over my head.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "tash_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "dez_shocked",
+     "at": 0.3
+    },
+    "camera": "punch",
+    "flags": 5,
+    "dez": null
+   }
+  },
+  {
+   "text": "So, date two or run?",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "tash_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "DATE TWO?",
+    "flags": 5,
+    "dez": null
+   }
+  }
+ ]
+}
