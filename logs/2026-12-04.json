@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-04",
+  "started": "2026-12-04T05:46:13.207623-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "3 real towns that sound completely made up",
+      "voice": "cast: af_bella, af_heart, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-04/2026-12-04_v1_morning.mp4",
+      "seconds": 58.6,
+      "preview": "logs/previews/2026-12-04_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-04/2026-12-04_v1_morning.mp4",
+      "scheduled_for": "2026-12-04T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b129baa12ffb28ae13d8d29",
+          "status": "scheduled",
+          "dueAt": "2026-12-04T17:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b129babab1784d88161ee3c",
+          "status": "scheduled",
+          "dueAt": "2026-12-04T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "Her Spotify Wrapped exposed her. Then mine came out.",
+      "voice": "cast: af_heart, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-04/2026-12-04_v2_afternoon.mp4",
+      "seconds": 49.4,
+      "preview": "logs/previews/2026-12-04_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-04/2026-12-04_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-04T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b129d1cab1784d881629700",
+          "status": "scheduled",
+          "dueAt": "2026-12-04T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b129d1da70c372f940e130c",
+          "status": "scheduled",
+          "dueAt": "2026-12-04T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "In this town, every lie puts a red flag over your head",
+      "voice": "cast: af_bella, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-04/2026-12-04_v3_evening.mp4",
+      "seconds": 45.1,
+      "preview": "logs/previews/2026-12-04_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-04/2026-12-04_v3_evening.mp4",
+      "scheduled_for": "2026-12-04T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b129e64d2344030d8d0f5b7",
+          "status": "scheduled",
+          "dueAt": "2026-12-05T01:30:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b129e65dfbb1593cdd16b09",
+          "status": "scheduled",
+          "dueAt": "2026-12-05T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    }
+  ],
+  "errors": [],
+  "finished": "2026-12-04T06:05:09.289671-05:00"
+}
