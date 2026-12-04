@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "collected_at": "2026-12-04T10:35:30.356609Z",
+ "collected_at": "2026-12-04T10:56:47.311903Z",
  "sources": {
   "youtube": "ok: 146 recent Shorts with stats",
   "reddit": "failed: r/relationship_advice: HTTP 403; r/BestofRedditorUpdates: HTTP 403; r/TrueOffMyChest: HTTP 403 (Reddit blocks anonymous cloud requests; add REDDIT_CLIENT_ID/SECRET, see docs/ENGINE.md)",
@@ -16,14 +16,14 @@
    "creator": "Story spark",
    "title": "Cheating is choice 👎 #youtubeshorts #cheating #storytelling #aishorts #cartoon",
    "published_at": "2026-12-01T11:28:06Z",
-   "views": 86262,
-   "likes": 1928,
+   "views": 97999,
+   "likes": 1945,
    "comments": 20,
    "creator_followers": 152,
-   "creator_median_views": 227.0,
-   "outlier_ratio": 380.01,
-   "views_per_hour": 1212.7,
-   "engagement_rate": 0.0226,
+   "creator_median_views": 278.0,
+   "outlier_ratio": 352.51,
+   "views_per_hour": 1370.8,
+   "engagement_rate": 0.0201,
    "category": "relationship drama",
    "evidence_level": "metadata only",
    "raw": {
@@ -31,18 +31,7 @@
     "tags": [],
     "duration": "PT54S"
    },
-   "rank": 1,
-   "hook_structure": "Moral-statement title ('Cheating is choice') over a cartoon relationship story; verdict before story.",
-   "emotional_triggers": [
-    "betrayal",
-    "righteous anger"
-   ],
-   "retention_techniques": [
-    "verdict-first framing makes viewers wait for the justification",
-    "under 60s"
-   ],
-   "why_it_works": "Hypothesis: a blunt moral stance invites agree/disagree comments; cartoon cheating drama is a broad-audience evergreen.",
-   "adaptation_idea": "Open relationship stories with a one-line verdict the viewer can argue with, then tell the story that tests it."
+   "rank": 1
   },
   {
    "platform": "youtube",
@@ -50,13 +39,13 @@
    "creator": "Toon History Shorts ",
    "title": "Denmark Ne Warship Banane Ke Liye 90,000 Ped Lagaye, 200 Saal Baad Kya Hua? 🌳🚢 #shorts #history",
    "published_at": "2026-12-02T09:33:05Z",
-   "views": 157772,
+   "views": 160267,
    "likes": null,
    "comments": 2,
-   "creator_followers": 144,
+   "creator_followers": 145,
    "creator_median_views": 1606,
-   "outlier_ratio": 98.24,
-   "views_per_hour": 3216.5,
+   "outlier_ratio": 99.79,
+   "views_per_hour": 3244.0,
    "engagement_rate": 0.0,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -65,18 +54,7 @@
     "tags": [],
     "duration": "PT39S"
    },
-   "rank": 2,
-   "hook_structure": "Specific number + time gap question: 90,000 trees planted, what happened 200 years later?",
-   "emotional_triggers": [
-    "curiosity",
-    "awe at long time scales"
-   ],
-   "retention_techniques": [
-    "answer withheld to the end",
-    "concrete big number"
-   ],
-   "why_it_works": "Hypothesis: a precise number plus a long-delayed payoff creates an open loop that only closes at the end.",
-   "adaptation_idea": "For FACTS: state the setup with an exact number, delay the consequence to the final line."
+   "rank": 2
   },
   {
    "platform": "youtube",
@@ -84,14 +62,14 @@
    "creator": "GOKULMAGICIAN ",
    "title": "The Secret Voice That Warned A Soldier #amazing #unusual #explore",
    "published_at": "2026-12-03T13:30:21Z",
-   "views": 47083,
-   "likes": 859,
+   "views": 51616,
+   "likes": 865,
    "comments": 0,
-   "creator_followers": 1080,
+   "creator_followers": 1090,
    "creator_median_views": 352,
-   "outlier_ratio": 133.76,
-   "views_per_hour": 2231.8,
-   "engagement_rate": 0.0182,
+   "outlier_ratio": 146.64,
+   "views_per_hour": 2406.3,
+   "engagement_rate": 0.0168,
    "category": "facts",
    "evidence_level": "metadata only",
    "raw": {
@@ -99,18 +77,7 @@
     "tags": [],
     "duration": "PT42S"
    },
-   "rank": 3,
-   "hook_structure": "Mysterious title ('secret voice that warned a soldier') with supernatural-adjacent promise.",
-   "emotional_triggers": [
-    "mystery",
-    "suspense"
-   ],
-   "retention_techniques": [
-    "unexplained event up front",
-    "explanation held back"
-   ],
-   "why_it_works": "Hypothesis: unexplained-event framing keeps viewers for the rational or eerie answer.",
-   "adaptation_idea": "Hold the 'why' of a true story until the last third."
+   "rank": 3
   },
   {
    "platform": "youtube",
@@ -118,14 +85,14 @@
    "creator": "Reddit Stories From ThreadTalk",
    "title": "My best friend thinks I ruined a relationship and now she won't talk to #reddit #shorts",
    "published_at": "2026-12-02T13:00:34Z",
-   "views": 18732,
-   "likes": 492,
+   "views": 18882,
+   "likes": 493,
    "comments": 37,
    "creator_followers": 123,
-   "creator_median_views": 186,
-   "outlier_ratio": 100.71,
-   "views_per_hour": 410.9,
-   "engagement_rate": 0.0282,
+   "creator_median_views": 184,
+   "outlier_ratio": 102.62,
+   "views_per_hour": 411.0,
+   "engagement_rate": 0.0281,
    "category": "relationship drama",
    "evidence_level": "metadata only",
    "raw": {
@@ -141,13 +108,13 @@
    "creator": "Lowkey Chaos",
    "title": "Nobody in this town is allowed to breathe 💀 #shorts",
    "published_at": "2026-12-01T13:27:35Z",
-   "views": 79767,
+   "views": 79770,
    "likes": 317,
    "comments": 12,
    "creator_followers": 136,
    "creator_median_views": 1766.5,
    "outlier_ratio": 45.16,
-   "views_per_hour": 1153.7,
+   "views_per_hour": 1147.8,
    "engagement_rate": 0.0041,
    "category": "funny situation",
    "evidence_level": "metadata only",
@@ -156,17 +123,7 @@
     "tags": [],
     "duration": "PT14S"
    },
-   "rank": 5,
-   "hook_structure": "'In this town' absurd rule, very short (14s).",
-   "emotional_triggers": [
-    "absurd humor"
-   ],
-   "retention_techniques": [
-    "one-rule world, instant premise",
-    "short runtime aids loops"
-   ],
-   "why_it_works": "Hypothesis: the 'In this town' rule format is a recognizable template; viewers know the payoff will be a rule-break.",
-   "adaptation_idea": "Use an 'In this town' rule as the world for a relationship story; or apply the frame to REAL weird towns for FACTS."
+   "rank": 5
   },
   {
    "platform": "youtube",
@@ -174,13 +131,13 @@
    "creator": "THUG REBEL GAMING",
    "title": "ఈ పక్షుల చేతిలో సైన్యం ఓడిపోయింది 😂 | The War Australia Lost to Birds",
    "published_at": "2026-12-03T01:30:19Z",
-   "views": 29282,
+   "views": 29424,
    "likes": 501,
    "comments": 1,
    "creator_followers": 1620,
    "creator_median_views": 764,
-   "outlier_ratio": 38.33,
-   "views_per_hour": 884.7,
+   "outlier_ratio": 38.51,
+   "views_per_hour": 879.6,
    "engagement_rate": 0.0171,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -189,18 +146,7 @@
     "tags": [],
     "duration": "PT43S"
    },
-   "rank": 6,
-   "hook_structure": "Absurd true-history claim: 'The war Australia lost to birds' (Emu War).",
-   "emotional_triggers": [
-    "disbelief",
-    "humor"
-   ],
-   "retention_techniques": [
-    "animals beating humans",
-    "escalation of military effort"
-   ],
-   "why_it_works": "Hypothesis: animals outsmarting officials is a reliably funny true-story frame.",
-   "adaptation_idea": "True animal-vs-system stories (e.g. verified recent news) with a deadpan official quote as the punchline."
+   "rank": 6
   },
   {
    "platform": "youtube",
@@ -208,14 +154,14 @@
    "creator": "UF Explainers",
    "title": "10 Weird Things You Didn't Know About Khabib Nurmagomedov 🦅",
    "published_at": "2026-12-02T14:45:21Z",
-   "views": 49252,
-   "likes": 1905,
+   "views": 49521,
+   "likes": 1909,
    "comments": 8,
-   "creator_followers": 161,
-   "creator_median_views": 1620.0,
-   "outlier_ratio": 30.4,
-   "views_per_hour": 1123.3,
-   "engagement_rate": 0.0388,
+   "creator_followers": 163,
+   "creator_median_views": 1619.0,
+   "outlier_ratio": 30.59,
+   "views_per_hour": 1120.4,
+   "engagement_rate": 0.0387,
    "category": "facts",
    "evidence_level": "metadata only",
    "raw": {
@@ -243,52 +189,57 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/JZIewDYvhYM",
-   "creator": "MotionStories",
-   "title": "POV: You need to learn to respect all jobs because everyone matters in life #animatedshort",
-   "published_at": "2026-12-02T00:30:24Z",
-   "views": 714390,
-   "likes": 16854,
-   "comments": 94,
-   "creator_followers": 25000,
-   "creator_median_views": 83590,
-   "outlier_ratio": 8.55,
-   "views_per_hour": 12296.8,
-   "engagement_rate": 0.0237,
-   "category": "funny situation",
-   "evidence_level": "metadata only",
-   "raw": {
-    "description": "The broom swept by itself. The water carried itself to his table. Or so he thought. 🧹\n\nEvery day, invisible hands cleaned up his world.\nThen one morning, one of them saved his life...\n\nWhich invisible worker are you thankful for? 👇\n\n#shorts #respect #everyjobmatters #essentialworkers #kindness #gratitude #bekind #humanity #lifelessons #invisible #emotional #animation #animatedshort #motionstories #storytime",
-    "tags": [],
-    "duration": "PT52S"
-   },
-   "rank": 8,
-   "hook_structure": "POV moral lesson ('respect all jobs') in animation.",
-   "emotional_triggers": [
-    "wholesome justice",
-    "sympathy"
-   ],
-   "retention_techniques": [
-    "POV second person",
-    "clear lesson payoff"
-   ],
-   "why_it_works": "Hypothesis: POV + moral lesson is highly shareable to broad audiences (714k views, 8.6x median).",
-   "adaptation_idea": "Second-person POV hooks ('Imagine you...') in some stories."
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/ksQOijmkWhM",
    "creator": "Blox Paradox",
    "title": "🔥 @tylerrstories UNBELIEVABLE Real Life Stories | Best Roblox Stories Compilation",
    "published_at": "2026-12-03T13:00:02Z",
-   "views": 3172,
+   "views": 3564,
    "likes": 17,
    "comments": 0,
-   "creator_followers": 10,
+   "creator_followers": 11,
    "creator_median_views": 46.0,
-   "outlier_ratio": 68.96,
-   "views_per_hour": 146.8,
-   "engagement_rate": 0.0054,
+   "outlier_ratio": 77.48,
+   "views_per_hour": 162.3,
+   "engagement_rate": 0.0048,
+   "category": "true story",
+   "evidence_level": "metadata only",
+   "raw": {
+    "description": "Discover unbelievable true stories brought to life through Roblox animations! From shocking real-life events and incredible survival stories to emotional moments, inspiring acts of kindness, and powerful life lessons.\n#RobloxTrueStories #TrueStory #RealLifeStories #AnimatedTrueStories #TrueEvents #LifeLessons #BullyKarma #InstantKarma #EmotionalStories #InspiringStories #SurvivalStories #HumanKindness #RealHeroes #ShockingStories #TrueStoryShorts #Tylerrstories",
+    "tags": [
+     "roblox true stories",
+     "real life stories",
+     "true story animation",
+     "animated true stories",
+     "real events",
+     "true story shorts",
+     "roblox real stories",
+     "life lessons",
+     "bully karma",
+     "school bullying",
+     "instant karma",
+     "emotional stories",
+     "inspiring stories",
+     "survival stories",
+     "miracle stories"
+    ],
+    "duration": "PT35S"
+   },
+   "rank": 8
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/mfiJDAo9mvM",
+   "creator": "Blox Paradox",
+   "title": "In This World Best Roblox Scary Story Animation Collection part #08",
+   "published_at": "2026-12-03T16:00:09Z",
+   "views": 3230,
+   "likes": 13,
+   "comments": 0,
+   "creator_followers": 11,
+   "creator_median_views": 46.0,
+   "outlier_ratio": 70.22,
+   "views_per_hour": 170.4,
+   "engagement_rate": 0.004,
    "category": "true story",
    "evidence_level": "metadata only",
    "raw": {
@@ -320,13 +271,13 @@
    "creator": "CurioDrop",
    "title": "The 3-Second Goldfish Memory Myth is a LIE! 🧠🐠 #funfacts #shorts",
    "published_at": "2026-12-01T17:17:35Z",
-   "views": 29462,
+   "views": 29460,
    "likes": 407,
    "comments": 6,
    "creator_followers": 25,
    "creator_median_views": 1262.0,
-   "outlier_ratio": 23.35,
-   "views_per_hour": 451.1,
+   "outlier_ratio": 23.34,
+   "views_per_hour": 448.7,
    "engagement_rate": 0.014,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -348,56 +299,17 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/mfiJDAo9mvM",
-   "creator": "Blox Paradox",
-   "title": "In This World Best Roblox Scary Story Animation Collection part #08",
-   "published_at": "2026-12-03T16:00:09Z",
-   "views": 3079,
-   "likes": 13,
-   "comments": 0,
-   "creator_followers": 10,
-   "creator_median_views": 46.0,
-   "outlier_ratio": 66.93,
-   "views_per_hour": 165.5,
-   "engagement_rate": 0.0042,
-   "category": "true story",
-   "evidence_level": "metadata only",
-   "raw": {
-    "description": "Discover unbelievable true stories brought to life through Roblox animations! From shocking real-life events and incredible survival stories to emotional moments, inspiring acts of kindness, and powerful life lessons.\n#RobloxTrueStories #TrueStory #RealLifeStories #AnimatedTrueStories #TrueEvents #LifeLessons #BullyKarma #InstantKarma #EmotionalStories #InspiringStories #SurvivalStories #HumanKindness #RealHeroes #ShockingStories #TrueStoryShorts #Tylerrstories",
-    "tags": [
-     "roblox true stories",
-     "real life stories",
-     "true story animation",
-     "animated true stories",
-     "real events",
-     "true story shorts",
-     "roblox real stories",
-     "life lessons",
-     "bully karma",
-     "school bullying",
-     "instant karma",
-     "emotional stories",
-     "inspiring stories",
-     "survival stories",
-     "miracle stories"
-    ],
-    "duration": "PT35S"
-   },
-   "rank": 11
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/HUmAEj_HaMo",
    "creator": "ITalkUSA",
    "title": "Ticking Mom Went Wrong 😂 #shorts #animation #funny",
    "published_at": "2026-12-02T17:30:47Z",
-   "views": 30038,
+   "views": 30235,
    "likes": null,
    "comments": 1,
    "creator_followers": 199,
    "creator_median_views": 1422,
-   "outlier_ratio": 21.12,
-   "views_per_hour": 731.0,
+   "outlier_ratio": 21.26,
+   "views_per_hour": 729.6,
    "engagement_rate": 0.0,
    "category": "funny situation",
    "evidence_level": "metadata only",
@@ -422,7 +334,7 @@
     ],
     "duration": "PT25S"
    },
-   "rank": 12
+   "rank": 11
   },
   {
    "platform": "youtube",
@@ -430,13 +342,13 @@
    "creator": "Scrolling Tales",
    "title": "I gained 40 pounds eating candy that said zero calories on the box | Funny Reddit Story",
    "published_at": "2026-12-02T15:00:35Z",
-   "views": 23417,
+   "views": 23426,
    "likes": 502,
    "comments": 4,
    "creator_followers": 416,
    "creator_median_views": 1060,
-   "outlier_ratio": 22.09,
-   "views_per_hour": 537.2,
+   "outlier_ratio": 22.1,
+   "views_per_hour": 533.1,
    "engagement_rate": 0.0216,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -451,40 +363,7 @@
     ],
     "duration": "PT1M26S"
    },
-   "rank": 13
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/rPDxHikqF2c",
-   "creator": "DreamXAI12",
-   "title": "In This Town, \"I Give Up\" FREEZES Time ⏸️ #shorts",
-   "published_at": "2026-12-02T13:15:26Z",
-   "views": 16456,
-   "likes": 198,
-   "comments": 0,
-   "creator_followers": 90,
-   "creator_median_views": 646,
-   "outlier_ratio": 25.47,
-   "views_per_hour": 362.9,
-   "engagement_rate": 0.012,
-   "category": "funny situation",
-   "evidence_level": "metadata only",
-   "raw": {
-    "description": "In this town, saying \"I give up\" freezes time! ⏸️ When a water tower falls toward Dad, one kid has only 7 seconds… unless he admits the one thing he never says. ❤️\n\nWhat would YOU do if you could stop time? Comment below! 👇\n\n#shorts #roblox #robloxstory #robloxshorts #timefreeze #funny #storytime #animation #fatherandson #townrule",
-    "tags": [],
-    "duration": "PT1M2S"
-   },
-   "rank": 14,
-   "hook_structure": "'In this town, [phrase] FREEZES time' - rule triggered by a common phrase.",
-   "emotional_triggers": [
-    "absurd humor",
-    "what-if curiosity"
-   ],
-   "retention_techniques": [
-    "rule shown, then abused, then backfires"
-   ],
-   "why_it_works": "Hypothesis: a rule triggered by everyday words lets the story escalate quickly with each use.",
-   "adaptation_idea": "World rule triggered by an everyday action, escalating each use, backfiring at the end."
+   "rank": 12
   },
   {
    "platform": "youtube",
@@ -492,14 +371,14 @@
    "creator": "Boss Bulletin",
    "title": "How to Use Cheat Codes in GTA 6 (Don't Lose Your Save)",
    "published_at": "2026-12-02T12:00:03Z",
-   "views": 30124,
+   "views": 30847,
    "likes": 404,
    "comments": 7,
    "creator_followers": 206,
    "creator_median_views": 1650,
-   "outlier_ratio": 18.26,
-   "views_per_hour": 646.4,
-   "engagement_rate": 0.0136,
+   "outlier_ratio": 18.7,
+   "views_per_hour": 656.9,
+   "engagement_rate": 0.0133,
    "category": "relationship drama",
    "evidence_level": "metadata only",
    "raw": {
@@ -523,30 +402,7 @@
     ],
     "duration": "PT33S"
    },
-   "rank": 15
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/GOgMx9abdUc",
-   "creator": "PIP",
-   "title": "#shorts",
-   "published_at": "2026-12-01T11:51:32Z",
-   "views": 17783,
-   "likes": 275,
-   "comments": 2,
-   "creator_followers": 213,
-   "creator_median_views": 737.0,
-   "outlier_ratio": 24.13,
-   "views_per_hour": 251.4,
-   "engagement_rate": 0.0156,
-   "category": "funny situation",
-   "evidence_level": "metadata only",
-   "raw": {
-    "description": "in this town, funny story, animated story, low poly animation, AI animation, shorts story, funny shorts, plot twist, cartoon story, viral shorts\n\n\n\n#shorts #storytime #animation #funny #aitales#relatable #views #subscribers #fyp #foryoupage",
-    "tags": [],
-    "duration": "PT1M22S"
-   },
-   "rank": 16
+   "rank": 13
   },
   {
    "platform": "youtube",
@@ -554,14 +410,14 @@
    "creator": "Mike Wowzy",
    "title": "What If Your Class Had 1,000 Students? #shorts",
    "published_at": "2026-12-02T07:46:48Z",
-   "views": 34218,
+   "views": 34635,
    "likes": 228,
    "comments": 4,
    "creator_followers": 434,
-   "creator_median_views": 2085,
-   "outlier_ratio": 16.41,
-   "views_per_hour": 673.3,
-   "engagement_rate": 0.0068,
+   "creator_median_views": 2087,
+   "outlier_ratio": 16.6,
+   "views_per_hour": 676.8,
+   "engagement_rate": 0.0067,
    "category": "funny situation",
    "evidence_level": "metadata only",
    "raw": {
@@ -569,40 +425,7 @@
     "tags": [],
     "duration": "PT1M16S"
    },
-   "rank": 17,
-   "hook_structure": "What-if scale question: 'What if your class had 1,000 students?'",
-   "emotional_triggers": [
-    "relatability",
-    "absurdity"
-   ],
-   "retention_techniques": [
-    "escalating consequences list"
-   ],
-   "why_it_works": "Hypothesis: relatable setting + absurd scale gives a new joke per beat.",
-   "adaptation_idea": "Escalate one everyday thing to absurd scale, with a counter on screen."
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/m4UycMPnEK4",
-   "creator": "Zeluga",
-   "title": "The Prisoner Who Scraped Matchsticks For Years #shorts #storytime #animation #mystery #genius #facts",
-   "published_at": "2026-12-01T14:28:36Z",
-   "views": 27298,
-   "likes": 415,
-   "comments": 4,
-   "creator_followers": 391000,
-   "creator_median_views": 1590,
-   "outlier_ratio": 17.17,
-   "views_per_hour": 400.7,
-   "engagement_rate": 0.0153,
-   "category": "funny situation",
-   "evidence_level": "metadata only",
-   "raw": {
-    "description": "Every single day for years, this prisoner asked the guards for just one matchstick. The guards laughed, thinking he was crazy—until they realized his true master plan. Watch till the end to see what happened next",
-    "tags": [],
-    "duration": "PT1M30S"
-   },
-   "rank": 18
+   "rank": 14
   },
   {
    "platform": "youtube",
@@ -610,14 +433,14 @@
    "creator": "Raza D. Films",
    "title": "He Stole Bread for 20 Years With One Thumb #shorts #story #cartoon",
    "published_at": "2026-12-02T06:02:57Z",
-   "views": 32003,
-   "likes": 642,
+   "views": 32678,
+   "likes": 643,
    "comments": 4,
    "creator_followers": 1190,
    "creator_median_views": 2065,
-   "outlier_ratio": 15.5,
-   "views_per_hour": 609.0,
-   "engagement_rate": 0.0202,
+   "outlier_ratio": 15.82,
+   "views_per_hour": 617.6,
+   "engagement_rate": 0.0198,
    "category": "relationship drama",
    "evidence_level": "metadata only",
    "raw": {
@@ -641,7 +464,7 @@
     ],
     "duration": "PT1M26S"
    },
-   "rank": 19
+   "rank": 15
   },
   {
    "platform": "youtube",
@@ -653,9 +476,9 @@
    "likes": 140,
    "comments": 9,
    "creator_followers": 123,
-   "creator_median_views": 186,
-   "outlier_ratio": 33.65,
-   "views_per_hour": 95.4,
+   "creator_median_views": 184,
+   "outlier_ratio": 34.01,
+   "views_per_hour": 94.9,
    "engagement_rate": 0.0238,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -664,7 +487,7 @@
     "tags": [],
     "duration": "PT1M21S"
    },
-   "rank": 20
+   "rank": 16
   },
   {
    "platform": "youtube",
@@ -672,14 +495,14 @@
    "creator": "ITalkUSA",
    "title": "Worst Excuse To Skip School 😂 #shorts #funny #animation #comedy",
    "published_at": "2026-12-01T17:51:18Z",
-   "views": 22686,
+   "views": 22693,
    "likes": null,
-   "comments": 5,
+   "comments": 7,
    "creator_followers": 199,
    "creator_median_views": 1422,
-   "outlier_ratio": 15.95,
-   "views_per_hour": 350.4,
-   "engagement_rate": 0.0002,
+   "outlier_ratio": 15.96,
+   "views_per_hour": 348.6,
+   "engagement_rate": 0.0003,
    "category": "funny situation",
    "evidence_level": "metadata only",
    "raw": {
@@ -702,7 +525,7 @@
     ],
     "duration": "PT25S"
    },
-   "rank": 21
+   "rank": 17
   },
   {
    "platform": "youtube",
@@ -710,13 +533,13 @@
    "creator": "Only in Blocktown",
    "title": "In This Town, Every HUSS Makes Your Tongue LONGER 👅😂 #shorts #animation #funny",
    "published_at": "2026-12-01T16:52:22Z",
-   "views": 26498,
+   "views": 26477,
    "likes": 604,
    "comments": 10,
    "creator_followers": 514,
    "creator_median_views": 1893,
-   "outlier_ratio": 14.0,
-   "views_per_hour": 403.1,
+   "outlier_ratio": 13.99,
+   "views_per_hour": 400.7,
    "engagement_rate": 0.0232,
    "category": "funny situation",
    "evidence_level": "metadata only",
@@ -725,7 +548,7 @@
     "tags": [],
     "duration": "PT1M30S"
    },
-   "rank": 22
+   "rank": 18
   },
   {
    "platform": "youtube",
@@ -733,13 +556,13 @@
    "creator": "Fiend",
    "title": "Why Prices Always End In 99 #storytime #funny #animation",
    "published_at": "2026-12-01T15:21:12Z",
-   "views": 23440,
-   "likes": 543,
+   "views": 23525,
+   "likes": 544,
    "comments": 9,
    "creator_followers": 64,
    "creator_median_views": 1634,
-   "outlier_ratio": 14.35,
-   "views_per_hour": 348.6,
+   "outlier_ratio": 14.4,
+   "views_per_hour": 348.0,
    "engagement_rate": 0.0235,
    "category": "funny situation",
    "evidence_level": "metadata only",
@@ -748,7 +571,7 @@
     "tags": [],
     "duration": "PT45S"
    },
-   "rank": 23
+   "rank": 19
   },
   {
    "platform": "youtube",
@@ -756,14 +579,14 @@
    "creator": "Fragify",
    "title": "They Called Him Crazy for Putting Glass in the Road",
    "published_at": "2026-12-03T00:47:00Z",
-   "views": 16724,
+   "views": 17441,
    "likes": 566,
    "comments": 9,
    "creator_followers": 37,
-   "creator_median_views": 1307.5,
-   "outlier_ratio": 12.79,
-   "views_per_hour": 494.5,
-   "engagement_rate": 0.0344,
+   "creator_median_views": 1308.0,
+   "outlier_ratio": 13.33,
+   "views_per_hour": 510.4,
+   "engagement_rate": 0.033,
    "category": "true story",
    "evidence_level": "metadata only",
    "raw": {
@@ -771,17 +594,7 @@
     "tags": [],
     "duration": "PT59S"
    },
-   "rank": 24,
-   "hook_structure": "'They called him crazy for...' underdog true story.",
-   "emotional_triggers": [
-    "vindication",
-    "curiosity"
-   ],
-   "retention_techniques": [
-    "doubters -> proven right arc"
-   ],
-   "why_it_works": "Hypothesis: vindication arcs reward viewers at the end.",
-   "adaptation_idea": "True stories framed as 'everyone doubted it, then...' when facts support it."
+   "rank": 20
   },
   {
    "platform": "youtube",
@@ -789,13 +602,13 @@
    "creator": "MiniXMischief",
    "title": "How Ancient China Prevented Fake Documents Without Technology! 🤯#shorts",
    "published_at": "2026-12-02T15:45:26Z",
-   "views": 44580,
+   "views": 44629,
    "likes": null,
    "comments": 4,
    "creator_followers": 39400,
    "creator_median_views": 4998,
-   "outlier_ratio": 8.92,
-   "views_per_hour": 1040.5,
+   "outlier_ratio": 8.93,
+   "views_per_hour": 1033.1,
    "engagement_rate": 0.0001,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -804,7 +617,7 @@
     "tags": [],
     "duration": "PT33S"
    },
-   "rank": 25
+   "rank": 21
   },
   {
    "platform": "youtube",
@@ -812,13 +625,13 @@
    "creator": "Rish Roblox",
    "title": "Exam where cheating is allowed.. #roblox #robloxshorts #robloxmemes #schoollife #shorts",
    "published_at": "2026-12-03T07:53:02Z",
-   "views": 15832,
+   "views": 15984,
    "likes": null,
    "comments": 0,
    "creator_followers": 41,
    "creator_median_views": 1345.0,
-   "outlier_ratio": 11.77,
-   "views_per_hour": 592.5,
+   "outlier_ratio": 11.88,
+   "views_per_hour": 590.4,
    "engagement_rate": 0.0,
    "category": "relationship drama",
    "evidence_level": "metadata only",
@@ -827,7 +640,7 @@
     "tags": [],
     "duration": "PT31S"
    },
-   "rank": 26
+   "rank": 22
   },
   {
    "platform": "youtube",
@@ -835,13 +648,13 @@
    "creator": "Daily Facts Hole",
    "title": "Find your crush initials #shorts #initials #fyp #soulmate #youtubeshorts #dailyfactshole",
    "published_at": "2026-12-01T13:00:36Z",
-   "views": 23228,
+   "views": 23264,
    "likes": 487,
    "comments": 78,
    "creator_followers": 23200,
-   "creator_median_views": 2062,
-   "outlier_ratio": 11.26,
-   "views_per_hour": 333.8,
+   "creator_median_views": 2065,
+   "outlier_ratio": 11.27,
+   "views_per_hour": 332.6,
    "engagement_rate": 0.0243,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -866,7 +679,7 @@
     ],
     "duration": "PT6S"
    },
-   "rank": 27
+   "rank": 23
   },
   {
    "platform": "youtube",
@@ -878,9 +691,9 @@
    "likes": null,
    "comments": 2,
    "creator_followers": 19,
-   "creator_median_views": 780.0,
-   "outlier_ratio": 13.75,
-   "views_per_hour": 158.0,
+   "creator_median_views": 783.0,
+   "outlier_ratio": 13.7,
+   "views_per_hour": 157.2,
    "engagement_rate": 0.0002,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -891,7 +704,7 @@
     ],
     "duration": "PT21S"
    },
-   "rank": 28
+   "rank": 24
   },
   {
    "platform": "youtube",
@@ -899,14 +712,14 @@
    "creator": "Just Reddit",
    "title": "My Boyfriend Joked About Cheating at Thanksgiving, Then I Found His Secret",
    "published_at": "2026-12-02T12:25:44Z",
-   "views": 99938,
-   "likes": 2701,
+   "views": 100438,
+   "likes": 2706,
    "comments": 27,
    "creator_followers": 17700,
    "creator_median_views": 20610,
-   "outlier_ratio": 4.85,
-   "views_per_hour": 2164.4,
-   "engagement_rate": 0.0273,
+   "outlier_ratio": 4.87,
+   "views_per_hour": 2158.7,
+   "engagement_rate": 0.0272,
    "category": "relationship drama",
    "evidence_level": "metadata only",
    "raw": {
@@ -923,46 +736,7 @@
     ],
     "duration": "PT2M2S"
    },
-   "rank": 29
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/MnxzLWKkOvA",
-   "creator": "Stickory",
-   "title": "The Gun That Shot Around Corners #Shorts #History #WW2",
-   "published_at": "2026-12-01T18:01:10Z",
-   "views": 26044,
-   "likes": 556,
-   "comments": 27,
-   "creator_followers": 26,
-   "creator_median_views": 3550.0,
-   "outlier_ratio": 7.34,
-   "views_per_hour": 403.3,
-   "engagement_rate": 0.0224,
-   "category": "funny situation",
-   "evidence_level": "metadata only",
-   "raw": {
-    "description": "His squad's last weapon — and he bent the barrel straight toward the ground. 🔫\nEvery scout who peeked around that corner got dropped. So he found a way to aim without ever looking.\n\nA bent barrel + a tiny pocket mirror = a gun that shoots around corners. 🪞\nReal curved-barrel rifles were actually built and tested during WWII.\n\nWatch till the end 👀\n\n#Shorts #History #WW2 #MilitaryHistory #Animation #CartoonHistory #Sniper #HistoryFacts #DidYouKnow #Storytime #AnimatedShorts #WeirdHistory",
-    "tags": [
-     "curved barrel rifle",
-     "krummlauf",
-     "gun that shoots around corners",
-     "bent barrel gun",
-     "ww2 weapons",
-     "ww2 history",
-     "military history",
-     "sniper story",
-     "history shorts",
-     "animated history",
-     "cartoon history",
-     "weird history",
-     "history facts",
-     "did you know",
-     "war stories"
-    ],
-    "duration": "PT58S"
-   },
-   "rank": 30
+   "rank": 25
   },
   {
    "platform": "youtube",
@@ -976,7 +750,7 @@
    "creator_followers": 64,
    "creator_median_views": 1634,
    "outlier_ratio": 8.02,
-   "views_per_hour": 324.3,
+   "views_per_hour": 321.4,
    "engagement_rate": 0.0283,
    "category": "funny situation",
    "evidence_level": "metadata only",
@@ -985,7 +759,7 @@
     "tags": [],
     "duration": "PT46S"
    },
-   "rank": 31
+   "rank": 26
   },
   {
    "platform": "youtube",
@@ -999,7 +773,7 @@
    "creator_followers": 599,
    "creator_median_views": 4792,
    "outlier_ratio": 6.29,
-   "views_per_hour": 426.0,
+   "views_per_hour": 423.9,
    "engagement_rate": 0.0,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -1008,7 +782,7 @@
     "tags": [],
     "duration": "PT26S"
    },
-   "rank": 32
+   "rank": 27
   },
   {
    "platform": "youtube",
@@ -1016,14 +790,14 @@
    "creator": "ThreadTalk: The Reddit Review Show",
    "title": "AITA for rejecting my mom and refusing to forgive her #reddit #aita #shorts",
    "published_at": "2026-12-03T05:00:24Z",
-   "views": 20649,
-   "likes": 893,
+   "views": 21392,
+   "likes": 892,
    "comments": 38,
    "creator_followers": 27500,
-   "creator_median_views": 3473,
-   "outlier_ratio": 5.95,
-   "views_per_hour": 697.7,
-   "engagement_rate": 0.0451,
+   "creator_median_views": 3522,
+   "outlier_ratio": 6.07,
+   "views_per_hour": 714.3,
+   "engagement_rate": 0.0435,
    "category": "reddit story",
    "evidence_level": "metadata only",
    "raw": {
@@ -1037,7 +811,40 @@
     ],
     "duration": "PT2M18S"
    },
-   "rank": 33
+   "rank": 28
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/S-AaXZ4nUrA",
+   "creator": "BekarKiSoch",
+   "title": "Paper Cancel Karwane Ke Liye Nakli Bhookamp 😂 | Bassi Cheating Cartoon #shorts",
+   "published_at": "2026-12-03T13:00:27Z",
+   "views": 11273,
+   "likes": 508,
+   "comments": 0,
+   "creator_followers": 179,
+   "creator_median_views": 1643,
+   "outlier_ratio": 6.86,
+   "views_per_hour": 513.6,
+   "engagement_rate": 0.0451,
+   "category": "relationship drama",
+   "evidence_level": "metadata only",
+   "raw": {
+    "description": "Bassi ki Cheating wali standup kahani, cartoon mein 😂\nPoori video Bekaar Ki Soch channel par 👉 https://youtu.be/llqMVSV268E\n\nOriginal standup: Anubhav Singh Bassi — \"Cheating\". Awaaz aur kahani unki, saara credit unhe 🙏\nCartoon: Bekaar Ki Soch\n\n#bassi #anubhavsinghbassi #cheating #standupcomedy #hindicomedy #cartoon #shorts",
+    "tags": [
+     "anubhav singh bassi",
+     "bassi",
+     "bassi cheating",
+     "bekaar ki soch",
+     "cartoon story",
+     "cheating",
+     "exam comedy",
+     "hostel life",
+     "standup comedy hindi"
+    ],
+    "duration": "PT1M20S"
+   },
+   "rank": 29
   },
   {
    "platform": "youtube",
@@ -1045,13 +852,13 @@
    "creator": "Muzzlora",
    "title": "Can Mom Save Lily's Voice? 💔 #shorts #3danimation #plottwist #funny #mom",
    "published_at": "2026-12-02T11:30:14Z",
-   "views": 20766,
+   "views": 20838,
    "likes": null,
    "comments": 3,
    "creator_followers": 755,
    "creator_median_views": 4275,
-   "outlier_ratio": 4.86,
-   "views_per_hour": 440.9,
+   "outlier_ratio": 4.87,
+   "views_per_hour": 439.1,
    "engagement_rate": 0.0001,
    "category": "funny situation",
    "evidence_level": "metadata only",
@@ -1076,7 +883,7 @@
     ],
     "duration": "PT41S"
    },
-   "rank": 34
+   "rank": 30
   },
   {
    "platform": "youtube",
@@ -1084,14 +891,14 @@
    "creator": "ThreadTalk: The Reddit Review Show",
    "title": "AITA for telling my fiancé I don’t want his best man coming #reddit #aita  #shorts",
    "published_at": "2026-12-02T05:00:02Z",
-   "views": 18070,
+   "views": 18089,
    "likes": 631,
    "comments": 41,
    "creator_followers": 27500,
-   "creator_median_views": 3473,
-   "outlier_ratio": 5.2,
-   "views_per_hour": 337.1,
-   "engagement_rate": 0.0372,
+   "creator_median_views": 3522,
+   "outlier_ratio": 5.14,
+   "views_per_hour": 335.3,
+   "engagement_rate": 0.0371,
    "category": "reddit story",
    "evidence_level": "metadata only",
    "raw": {
@@ -1105,7 +912,7 @@
     ],
     "duration": "PT1M49S"
    },
-   "rank": 35
+   "rank": 31
   },
   {
    "platform": "youtube",
@@ -1113,14 +920,14 @@
    "creator": "PureCelebrity",
    "title": "7 Weird Things You Didn’t Know About Michael Phelps 🏊 #shorts",
    "published_at": "2026-12-02T23:18:16Z",
-   "views": 29156,
+   "views": 29511,
    "likes": 606,
    "comments": 4,
    "creator_followers": 1200,
    "creator_median_views": 7311,
-   "outlier_ratio": 3.99,
-   "views_per_hour": 826.0,
-   "engagement_rate": 0.0209,
+   "outlier_ratio": 4.04,
+   "views_per_hour": 827.8,
+   "engagement_rate": 0.0207,
    "category": "facts",
    "evidence_level": "metadata only",
    "raw": {
@@ -1131,40 +938,7 @@
     ],
     "duration": "PT43S"
    },
-   "rank": 36
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/S-AaXZ4nUrA",
-   "creator": "BekarKiSoch",
-   "title": "Paper Cancel Karwane Ke Liye Nakli Bhookamp 😂 | Bassi Cheating Cartoon #shorts",
-   "published_at": "2026-12-03T13:00:27Z",
-   "views": 8562,
-   "likes": 507,
-   "comments": 0,
-   "creator_followers": 178,
-   "creator_median_views": 1581,
-   "outlier_ratio": 5.42,
-   "views_per_hour": 396.5,
-   "engagement_rate": 0.0592,
-   "category": "relationship drama",
-   "evidence_level": "metadata only",
-   "raw": {
-    "description": "Bassi ki Cheating wali standup kahani, cartoon mein 😂\nPoori video Bekaar Ki Soch channel par 👉 https://youtu.be/llqMVSV268E\n\nOriginal standup: Anubhav Singh Bassi — \"Cheating\". Awaaz aur kahani unki, saara credit unhe 🙏\nCartoon: Bekaar Ki Soch\n\n#bassi #anubhavsinghbassi #cheating #standupcomedy #hindicomedy #cartoon #shorts",
-    "tags": [
-     "anubhav singh bassi",
-     "bassi",
-     "bassi cheating",
-     "bekaar ki soch",
-     "cartoon story",
-     "cheating",
-     "exam comedy",
-     "hostel life",
-     "standup comedy hindi"
-    ],
-    "duration": "PT1M20S"
-   },
-   "rank": 37
+   "rank": 32
   },
   {
    "platform": "youtube",
@@ -1172,13 +946,13 @@
    "creator": "Rotmans",
    "title": "5 עובדות שלא ידעתם על ארנבים במיינקראפט",
    "published_at": "2026-12-01T12:00:14Z",
-   "views": 10823,
-   "likes": 340,
+   "views": 10856,
+   "likes": 341,
    "comments": 24,
    "creator_followers": 58200,
    "creator_median_views": 1930,
-   "outlier_ratio": 5.61,
-   "views_per_hour": 153.3,
+   "outlier_ratio": 5.62,
+   "views_per_hour": 153.0,
    "engagement_rate": 0.0336,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -1203,7 +977,7 @@
     ],
     "duration": "PT35S"
    },
-   "rank": 38
+   "rank": 33
   },
   {
    "platform": "youtube",
@@ -1211,14 +985,14 @@
    "creator": "Animateries",
    "title": "\"THE SOCK\" by Animateries",
    "published_at": "2026-12-01T19:08:42Z",
-   "views": 8559,
-   "likes": 125,
+   "views": 8582,
+   "likes": 124,
    "comments": 1,
    "creator_followers": 104,
    "creator_median_views": 1423.0,
-   "outlier_ratio": 6.01,
-   "views_per_hour": 134.9,
-   "engagement_rate": 0.0147,
+   "outlier_ratio": 6.03,
+   "views_per_hour": 134.5,
+   "engagement_rate": 0.0146,
    "category": "relationship drama",
    "evidence_level": "metadata only",
    "raw": {
@@ -1226,41 +1000,7 @@
     "tags": [],
     "duration": "PT36S"
    },
-   "rank": 39
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/-KmP2vIGLaU",
-   "creator": "Blocky Tales",
-   "title": "Mom Made Me Wear Five Jackets #shorts #funny #animation",
-   "published_at": "2026-12-02T15:25:17Z",
-   "views": 28204,
-   "likes": 487,
-   "comments": 14,
-   "creator_followers": 398,
-   "creator_median_views": 9284,
-   "outlier_ratio": 3.04,
-   "views_per_hour": 653.2,
-   "engagement_rate": 0.0178,
-   "category": "funny situation",
-   "evidence_level": "metadata only",
-   "raw": {
-    "description": "Mom made me wear five jackets, two scarves, a hat and a blanket, so I rolled to school. Then a snowstorm hit.\nThe story is animated and dramatized.\n#shorts #funny #animation",
-    "tags": [
-     "jacket",
-     "mom",
-     "funny story",
-     "animation",
-     "cartoon",
-     "blocky",
-     "snowstorm",
-     "bully",
-     "shorts",
-     "blocky tales"
-    ],
-    "duration": "PT58S"
-   },
-   "rank": 40
+   "rank": 34
   },
   {
    "platform": "youtube",
@@ -1268,14 +1008,14 @@
    "creator": "StickLogicWorld",
    "title": "He Tried to Buy a $23M Fighter Jet with Pepsi Points ✈️",
    "published_at": "2026-12-03T16:24:35Z",
-   "views": 5560,
+   "views": 6262,
    "likes": 79,
    "comments": 3,
    "creator_followers": 20,
    "creator_median_views": 1300,
-   "outlier_ratio": 4.28,
-   "views_per_hour": 305.6,
-   "engagement_rate": 0.0147,
+   "outlier_ratio": 4.82,
+   "views_per_hour": 337.6,
+   "engagement_rate": 0.0131,
    "category": "true story",
    "evidence_level": "metadata only",
    "raw": {
@@ -1299,7 +1039,7 @@
     ],
     "duration": "PT46S"
    },
-   "rank": 41
+   "rank": 35
   },
   {
    "platform": "youtube",
@@ -1313,7 +1053,7 @@
    "creator_followers": 25300,
    "creator_median_views": 15673,
    "outlier_ratio": 2.58,
-   "views_per_hour": 583.8,
+   "views_per_hour": 580.8,
    "engagement_rate": 0.0057,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -1338,7 +1078,69 @@
     ],
     "duration": "PT23S"
    },
-   "rank": 42
+   "rank": 36
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/sqzm0UJwkfw",
+   "creator": "In This Town",
+   "title": "In this town EVERYBODY is dumb! Except Me.  #inthistown #roblox #storytime #animation #funny #rules",
+   "published_at": "2026-12-01T18:30:15Z",
+   "views": 9205,
+   "likes": 207,
+   "comments": 3,
+   "creator_followers": 83,
+   "creator_median_views": 2222,
+   "outlier_ratio": 4.14,
+   "views_per_hour": 142.8,
+   "engagement_rate": 0.0228,
+   "category": "funny situation",
+   "evidence_level": "metadata only",
+   "raw": {
+    "description": "In this town EVERYBODY is dumb! Our mayor is a dog!\nNew weird town every day. Subscribe so you don't miss the next rule!\n#inthistown #storytime #animation #shorts",
+    "tags": [],
+    "duration": "PT1M"
+   },
+   "rank": 37
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/zFffKmylaXM",
+   "creator": "Milo-Roblox-Stories",
+   "title": "In My Town, Whatever You Draw Comes to Life 🖍️ #shorts",
+   "published_at": "2026-12-02T18:30:29Z",
+   "views": 8112,
+   "likes": 94,
+   "comments": 4,
+   "creator_followers": 85,
+   "creator_median_views": 2109.0,
+   "outlier_ratio": 3.85,
+   "views_per_hour": 200.6,
+   "engagement_rate": 0.0121,
+   "category": "funny situation",
+   "evidence_level": "metadata only",
+   "raw": {
+    "description": "In my town, whatever you draw comes to life. Ava drew a puppy. Leo drew a rocket and went to the moon for lunch. 🚀\nThere's just one problem… I'm TERRIBLE at drawing. 🥔🐴🐉\n\nNew Milo story every week, so subscribe so you don't miss the next one!\n\n#roblox #robloxstory #inmytown #storytime #animation #shorts #milo #drawing #funny",
+    "tags": [
+     "milo roblox stories",
+     "roblox story",
+     "roblox animation",
+     "roblox storytime",
+     "in my town",
+     "in my town story",
+     "animated story",
+     "story time",
+     "short story",
+     "scary story for kids",
+     "spooky story",
+     "ghost story",
+     "mystery story",
+     "creepy story",
+     "blocky animation"
+    ],
+    "duration": "PT36S"
+   },
+   "rank": 38
   },
   {
    "platform": "youtube",
@@ -1346,13 +1148,13 @@
    "creator": "Canceled Happiness ",
    "title": "RARE PHOTOS That may Blow Your Mind...#facts #history #fact #interesting #shorts #funny #factshorts",
    "published_at": "2026-12-02T06:32:44Z",
-   "views": 17952,
+   "views": 18114,
    "likes": null,
    "comments": null,
    "creator_followers": 44100,
-   "creator_median_views": 6033,
-   "outlier_ratio": 2.98,
-   "views_per_hour": 344.9,
+   "creator_median_views": 6053,
+   "outlier_ratio": 2.99,
+   "views_per_hour": 345.6,
    "engagement_rate": 0.0,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -1377,7 +1179,7 @@
     ],
     "duration": "PT2M52S"
    },
-   "rank": 43
+   "rank": 39
   },
   {
    "platform": "youtube",
@@ -1385,14 +1187,14 @@
    "creator": "QURIK TEN",
    "title": "10 Weird things you didn't know about michael jackson...",
    "published_at": "2026-12-02T22:30:00Z",
-   "views": 32453,
-   "likes": 1148,
+   "views": 32615,
+   "likes": 1147,
    "comments": 11,
    "creator_followers": 176,
-   "creator_median_views": 16771.0,
-   "outlier_ratio": 1.94,
-   "views_per_hour": 898.9,
-   "engagement_rate": 0.0357,
+   "creator_median_views": 16893.5,
+   "outlier_ratio": 1.93,
+   "views_per_hour": 894.6,
+   "engagement_rate": 0.0355,
    "category": "facts",
    "evidence_level": "metadata only",
    "raw": {
@@ -1408,7 +1210,7 @@
     ],
     "duration": "PT34S"
    },
-   "rank": 44
+   "rank": 40
   },
   {
    "platform": "youtube",
@@ -1420,9 +1222,9 @@
    "likes": null,
    "comments": 0,
    "creator_followers": 10500,
-   "creator_median_views": 19466,
+   "creator_median_views": 19463,
    "outlier_ratio": 1.89,
-   "views_per_hour": 793.9,
+   "views_per_hour": 787.9,
    "engagement_rate": 0.0,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -1431,7 +1233,36 @@
     "tags": [],
     "duration": "PT18S"
    },
-   "rank": 45
+   "rank": 41
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/zDuUTjyLM1A",
+   "creator": "ThreadTalk: The Reddit Review Show",
+   "title": "PART 2: AITA for rejecting my mom and refusing to forgive her #reddit #aita #shorts",
+   "published_at": "2026-12-03T05:00:30Z",
+   "views": 9118,
+   "likes": 442,
+   "comments": 36,
+   "creator_followers": 27500,
+   "creator_median_views": 3522,
+   "outlier_ratio": 2.59,
+   "views_per_hour": 304.5,
+   "engagement_rate": 0.0524,
+   "category": "reddit story",
+   "evidence_level": "metadata only",
+   "raw": {
+    "description": "",
+    "tags": [
+     "podcast",
+     "reddit",
+     "story",
+     "stories",
+     "viral"
+    ],
+    "duration": "PT1M53S"
+   },
+   "rank": 42
   },
   {
    "platform": "youtube",
@@ -1439,14 +1270,14 @@
    "creator": "Colton Robertson",
    "title": "Любовница Внутри Дивана?! #shorts #Измена #Любовница #СемейнаяДрама",
    "published_at": "2026-12-02T17:00:22Z",
-   "views": 62508,
-   "likes": 1548,
+   "views": 62992,
+   "likes": 1553,
    "comments": 3,
-   "creator_followers": 21200,
-   "creator_median_views": 42889,
-   "outlier_ratio": 1.46,
-   "views_per_hour": 1502.7,
-   "engagement_rate": 0.0248,
+   "creator_followers": 21300,
+   "creator_median_views": 44573,
+   "outlier_ratio": 1.41,
+   "views_per_hour": 1501.6,
+   "engagement_rate": 0.0247,
    "category": "relationship drama",
    "evidence_level": "metadata only",
    "raw": {
@@ -1470,36 +1301,30 @@
     ],
     "duration": "PT1M39S"
    },
-   "rank": 46
+   "rank": 43
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/zDuUTjyLM1A",
-   "creator": "ThreadTalk: The Reddit Review Show",
-   "title": "PART 2: AITA for rejecting my mom and refusing to forgive her #reddit #aita #shorts",
-   "published_at": "2026-12-03T05:00:30Z",
-   "views": 8877,
-   "likes": 441,
-   "comments": 36,
-   "creator_followers": 27500,
-   "creator_median_views": 3473,
-   "outlier_ratio": 2.56,
-   "views_per_hour": 300.0,
-   "engagement_rate": 0.0537,
-   "category": "reddit story",
+   "url": "https://www.youtube.com/shorts/5zsNYxefbD4",
+   "creator": "Jalal Ahamad",
+   "title": "Ancient Egypt's Mind-Blowing Trick Will Leave You Speechless! 😱🤯🔥",
+   "published_at": "2026-12-02T04:35:59Z",
+   "views": 13413,
+   "likes": 117,
+   "comments": 0,
+   "creator_followers": 49,
+   "creator_median_views": 5843.5,
+   "outlier_ratio": 2.3,
+   "views_per_hour": 246.8,
+   "engagement_rate": 0.0087,
+   "category": "facts",
    "evidence_level": "metadata only",
    "raw": {
-    "description": "",
-    "tags": [
-     "podcast",
-     "reddit",
-     "story",
-     "stories",
-     "viral"
-    ],
-    "duration": "PT1M53S"
+    "description": "😱🔥 Ancient Egypt's smartest trick will blow your mind! 🤯\n\nHow did ancient Egyptians use such clever techniques to solve problems without modern technology? Their intelligence and creativity were truly unbelievable! 🏺⚡\n\nWatch till the end to discover this mind-blowing trick! 😲\n\n👍 Like | 💬 Comment | 🔔 Subscribe for more amazing facts!\n\n#AncientEgypt #EgyptFacts #MindBlowingFacts #AmazingFacts #HistoryFacts #TheFact #ViralShorts #YouTubeShorts #Shorts #DidYouKnow\n😱🔥 Ancient Egypt's smartest trick will blow your mind! 🤯\n\nHow did ancient Egyptians use such clever techniques to solve problems withou",
+    "tags": [],
+    "duration": "PT45S"
    },
-   "rank": 47
+   "rank": 44
   },
   {
    "platform": "youtube",
@@ -1507,13 +1332,13 @@
    "creator": "Wild Alibi",
    "title": "This Sheep Hid From Shearing For 6 Years 🐑 #shorts  #sheep  #truestory #insane #cool",
    "published_at": "2026-12-02T18:30:27Z",
-   "views": 5392,
-   "likes": 64,
+   "views": 5460,
+   "likes": 65,
    "comments": 1,
    "creator_followers": 36,
-   "creator_median_views": 1701,
-   "outlier_ratio": 3.17,
-   "views_per_hour": 134.5,
+   "creator_median_views": 1800,
+   "outlier_ratio": 3.03,
+   "views_per_hour": 135.0,
    "engagement_rate": 0.0121,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -1522,30 +1347,41 @@
     "tags": [],
     "duration": "PT24S"
    },
-   "rank": 48
+   "rank": 45
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/5zsNYxefbD4",
-   "creator": "Jalal Ahamad",
-   "title": "Ancient Egypt's Mind-Blowing Trick Will Leave You Speechless! 😱🤯🔥",
-   "published_at": "2026-12-02T04:35:59Z",
-   "views": 12982,
-   "likes": 116,
+   "url": "https://www.youtube.com/shorts/sLSCoNqnrbM",
+   "creator": "What If Money",
+   "title": "In This Town, You Must Buy a LOUDER Alarm Clock… ⏰😴",
+   "published_at": "2026-12-02T20:22:18Z",
+   "views": 4122,
+   "likes": 31,
    "comments": 0,
-   "creator_followers": 49,
-   "creator_median_views": 5841.0,
-   "outlier_ratio": 2.22,
-   "views_per_hour": 240.4,
-   "engagement_rate": 0.0089,
-   "category": "facts",
+   "creator_followers": 56,
+   "creator_median_views": 1274.0,
+   "outlier_ratio": 3.24,
+   "views_per_hour": 106.8,
+   "engagement_rate": 0.0075,
+   "category": "funny situation",
    "evidence_level": "metadata only",
    "raw": {
-    "description": "😱🔥 Ancient Egypt's smartest trick will blow your mind! 🤯\n\nHow did ancient Egyptians use such clever techniques to solve problems without modern technology? Their intelligence and creativity were truly unbelievable! 🏺⚡\n\nWatch till the end to discover this mind-blowing trick! 😲\n\n👍 Like | 💬 Comment | 🔔 Subscribe for more amazing facts!\n\n#AncientEgypt #EgyptFacts #MindBlowingFacts #AmazingFacts #HistoryFacts #TheFact #ViralShorts #YouTubeShorts #Shorts #DidYouKnow\n😱🔥 Ancient Egypt's smartest trick will blow your mind! 🤯\n\nHow did ancient Egyptians use such clever techniques to solve problems withou",
-    "tags": [],
-    "duration": "PT45S"
+    "description": "In this town, if you oversleep, you have to buy a louder alarm clock… and it only gets worse. 😴⏰💦\nWould you survive a morning in this town? 👇\n\n#inthistown #robloxstory #storytime #animation #shorts #funny\n(Animation originale en style « blocs ». Non affilié à Roblox.)",
+    "tags": [
+     "what if",
+     "what if money",
+     "animated stories",
+     "money facts",
+     "economics explained",
+     "inflation",
+     "billionaire",
+     "personal finance facts",
+     "animation shorts",
+     "money shorts"
+    ],
+    "duration": "PT26S"
    },
-   "rank": 49
+   "rank": 46
   },
   {
    "platform": "youtube",
@@ -1559,7 +1395,7 @@
    "creator_followers": 111,
    "creator_median_views": 2266,
    "outlier_ratio": 2.92,
-   "views_per_hour": 103.5,
+   "views_per_hour": 103.0,
    "engagement_rate": 0.0259,
    "category": "relationship drama",
    "evidence_level": "metadata only",
@@ -1584,7 +1420,36 @@
     ],
     "duration": "PT59S"
    },
-   "rank": 50
+   "rank": 47
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/V2AbNLHCybs",
+   "creator": "Scrolling Tales",
+   "title": "As a joke, we told our 3-year-old he had a big brother. He believed us | Funny Reddit Story",
+   "published_at": "2026-12-03T15:00:35Z",
+   "views": 3227,
+   "likes": 61,
+   "comments": 0,
+   "creator_followers": 416,
+   "creator_median_views": 1060,
+   "outlier_ratio": 3.04,
+   "views_per_hour": 161.8,
+   "engagement_rate": 0.0189,
+   "category": "reddit story",
+   "evidence_level": "metadata only",
+   "raw": {
+    "description": "As a joke, we told our three-year-old he had a big brother.\nThen we forgot all about it. Three years later, his teacher asked us how old his brother was.\n\nA real Reddit post, retold as a short animated story.\nBuilt as an original painted-nesting-doll-style animation.\nSend this to someone who sniffs their socks to see if they're clean.\n\n#redditstories #parentingfail #animation #storytime",
+    "tags": [
+     "animated story",
+     "funny parenting story",
+     "parent teacher meeting",
+     "reddit stories",
+     "reddit story"
+    ],
+    "duration": "PT1M26S"
+   },
+   "rank": 48
   },
   {
    "platform": "youtube",
@@ -1592,13 +1457,13 @@
    "creator": "Ft Fact ",
    "title": "What Did T Rex Real Sound Like!? #shorts #shortsfeed #Dinosaurs",
    "published_at": "2026-12-02T13:04:06Z",
-   "views": 59389,
+   "views": 59572,
    "likes": null,
    "comments": 8,
    "creator_followers": 644,
-   "creator_median_views": 47857.5,
+   "creator_median_views": 47949.0,
    "outlier_ratio": 1.24,
-   "views_per_hour": 1304.3,
+   "views_per_hour": 1298.2,
    "engagement_rate": 0.0001,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -1607,7 +1472,7 @@
     "tags": [],
     "duration": "PT34S"
    },
-   "rank": 51
+   "rank": 49
   },
   {
    "platform": "youtube",
@@ -1615,13 +1480,13 @@
    "creator": "Anomalist",
    "title": "10 Weird Things You Didn't Know About Victor Wembanyama",
    "published_at": "2026-12-01T19:00:01Z",
-   "views": 25345,
-   "likes": 617,
+   "views": 25395,
+   "likes": 618,
    "comments": 4,
    "creator_followers": 645,
    "creator_median_views": 14717,
-   "outlier_ratio": 1.72,
-   "views_per_hour": 398.5,
+   "outlier_ratio": 1.73,
+   "views_per_hour": 397.1,
    "engagement_rate": 0.0245,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -1630,7 +1495,7 @@
     "tags": [],
     "duration": "PT49S"
    },
-   "rank": 52
+   "rank": 50
   },
   {
    "platform": "youtube",
@@ -1638,14 +1503,14 @@
    "creator": "Takanui",
    "title": "Fun Facts You Didn't Know About Sunbringer #zzz #zenlesszonezero",
    "published_at": "2026-12-02T15:06:28Z",
-   "views": 38119,
-   "likes": 1482,
+   "views": 38605,
+   "likes": 1484,
    "comments": 9,
    "creator_followers": 40400,
-   "creator_median_views": 27959,
-   "outlier_ratio": 1.36,
-   "views_per_hour": 876.4,
-   "engagement_rate": 0.0391,
+   "creator_median_views": 27961,
+   "outlier_ratio": 1.38,
+   "views_per_hour": 880.4,
+   "engagement_rate": 0.0387,
    "category": "facts",
    "evidence_level": "metadata only",
    "raw": {
@@ -1669,36 +1534,65 @@
     ],
     "duration": "PT39S"
    },
-   "rank": 53
+   "rank": 51
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/V2AbNLHCybs",
-   "creator": "Scrolling Tales",
-   "title": "As a joke, we told our 3-year-old he had a big brother. He believed us | Funny Reddit Story",
-   "published_at": "2026-12-03T15:00:35Z",
-   "views": 3029,
-   "likes": 61,
-   "comments": 0,
-   "creator_followers": 416,
-   "creator_median_views": 1060,
-   "outlier_ratio": 2.86,
-   "views_per_hour": 154.6,
-   "engagement_rate": 0.0201,
-   "category": "reddit story",
+   "url": "https://www.youtube.com/shorts/ZaPKICtCdyo",
+   "creator": "Curious Signal",
+   "title": "He Got Paid $1 for Every Breath 💸 #shorts",
+   "published_at": "2026-12-01T13:56:33Z",
+   "views": 4268,
+   "likes": 41,
+   "comments": 1,
+   "creator_followers": 2,
+   "creator_median_views": 1421.0,
+   "outlier_ratio": 3.0,
+   "views_per_hour": 61.8,
+   "engagement_rate": 0.0098,
+   "category": "funny situation",
    "evidence_level": "metadata only",
    "raw": {
-    "description": "As a joke, we told our three-year-old he had a big brother.\nThen we forgot all about it. Three years later, his teacher asked us how old his brother was.\n\nA real Reddit post, retold as a short animated story.\nBuilt as an original painted-nesting-doll-style animation.\nSend this to someone who sniffs their socks to see if they're clean.\n\n#redditstories #parentingfail #animation #storytime",
+    "description": "What if every breath you took made you one dollar? 💸\n\nAround 20,000 breaths a day means $20,000 a day. You'd quit your job, buy a mansion, get the Lamborghini and block your boss. But there's one problem: you can never stop breathing. Not even in an argument.\n\nWould you take the deal? Tell me in the comments 👇\n\n#shorts #whatif #animation #cartoon #money #funny #storytime #animatedshorts",
     "tags": [
+     "what if",
+     "what if every breath made money",
+     "paid to breathe",
+     "1 dollar every breath",
      "animated story",
-     "funny parenting story",
-     "parent teacher meeting",
-     "reddit stories",
-     "reddit story"
+     "cartoon shorts",
+     "money animation",
+     "funny animation",
+     "hypothetical",
+     "millionaire",
+     "storytime animation"
     ],
-    "duration": "PT1M26S"
+    "duration": "PT29S"
    },
-   "rank": 54
+   "rank": 52
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/GLqn7_3q8g8",
+   "creator": "Ehari facts yt ",
+   "title": "Never Make This Mistake If You Fall in Water 😱 #shorts",
+   "published_at": "2026-12-02T08:49:09Z",
+   "views": 27534,
+   "likes": null,
+   "comments": 0,
+   "creator_followers": 10500,
+   "creator_median_views": 19463,
+   "outlier_ratio": 1.41,
+   "views_per_hour": 549.2,
+   "engagement_rate": 0.0,
+   "category": "facts",
+   "evidence_level": "metadata only",
+   "raw": {
+    "description": "🌍 WELCOME TO EHARI FACTS YT! 🔥\n\n\nDiscover the amazing world of facts with Ehari Facts YT!\n\n\nHere, you will find incredible, mysterious, surprising, and mind-blowing facts about our world, science, space, history, animals, and the universe.\n\n\nOur mission is to share interesting knowledge through entertaining and educational YouTube Shorts.\n\n\nIf you love learning new things, discovering hidden mysteries, and watching amazing facts, this channel is for you!\n\n\nSubscribe to Ehari Facts YT and join our journey of knowledge and discovery.\n\n\nStay Curious!\n\nKeep Learning!\n\nKeep Exploring!\n\n\n👍 Like | 💬 ",
+    "tags": [],
+    "duration": "PT17S"
+   },
+   "rank": 53
   },
   {
    "platform": "youtube",
@@ -1710,9 +1604,9 @@
    "likes": 93,
    "comments": 23,
    "creator_followers": 40,
-   "creator_median_views": 1106,
-   "outlier_ratio": 3.21,
-   "views_per_hour": 57.2,
+   "creator_median_views": 1168,
+   "outlier_ratio": 3.04,
+   "views_per_hour": 56.8,
    "engagement_rate": 0.0327,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -1737,53 +1631,7 @@
     ],
     "duration": "PT1M29S"
    },
-   "rank": 55
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/GLqn7_3q8g8",
-   "creator": "Ehari facts yt ",
-   "title": "Never Make This Mistake If You Fall in Water 😱 #shorts",
-   "published_at": "2026-12-02T08:49:09Z",
-   "views": 27534,
-   "likes": null,
-   "comments": 0,
-   "creator_followers": 10500,
-   "creator_median_views": 19466,
-   "outlier_ratio": 1.41,
-   "views_per_hour": 553.1,
-   "engagement_rate": 0.0,
-   "category": "facts",
-   "evidence_level": "metadata only",
-   "raw": {
-    "description": "🌍 WELCOME TO EHARI FACTS YT! 🔥\n\n\nDiscover the amazing world of facts with Ehari Facts YT!\n\n\nHere, you will find incredible, mysterious, surprising, and mind-blowing facts about our world, science, space, history, animals, and the universe.\n\n\nOur mission is to share interesting knowledge through entertaining and educational YouTube Shorts.\n\n\nIf you love learning new things, discovering hidden mysteries, and watching amazing facts, this channel is for you!\n\n\nSubscribe to Ehari Facts YT and join our journey of knowledge and discovery.\n\n\nStay Curious!\n\nKeep Learning!\n\nKeep Exploring!\n\n\n👍 Like | 💬 ",
-    "tags": [],
-    "duration": "PT17S"
-   },
-   "rank": 56
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/BOntQ1Ynk2E",
-   "creator": "DUSKBORNE",
-   "title": "The Man Who Could Never Stop Eating 😱 Tarrare's Insane True Story",
-   "published_at": "2026-12-02T00:35:07Z",
-   "views": 2210,
-   "likes": 51,
-   "comments": 0,
-   "creator_followers": 23,
-   "creator_median_views": 639.5,
-   "outlier_ratio": 3.46,
-   "views_per_hour": 38.1,
-   "engagement_rate": 0.0231,
-   "category": "true story",
-   "evidence_level": "metadata only",
-   "raw": {
-    "description": "In 18th-century France, one man shocked everyone with an appetite that could not be satisfied.\n\nTarrare could devour mountains of food, eat meals meant for fifteen people, and still ask for more. Soldiers stared. Doctors were baffled. And no amount of food was ever enough.\n\nThis is the unbelievable true story of the hungriest man in history.\n\n👇 How much do you think YOU could eat in one sitting?\n\n#Shorts #Tarrare #TrueStory #History #DarkHistory #WeirdHistory #Storytime #Animation #France #UnsolvedMystery",
-    "tags": [],
-    "duration": "PT39S"
-   },
-   "rank": 57
+   "rank": 54
   },
   {
    "platform": "youtube",
@@ -1791,14 +1639,14 @@
    "creator": "JC Facts Zone",
    "title": "indias most dangerous snake #shorts #shortsfeed #shortsvideo #india #snake #facts #factshorts #world",
    "published_at": "2026-12-03T06:30:30Z",
-   "views": 8899,
-   "likes": 510,
+   "views": 9180,
+   "likes": 508,
    "comments": 2,
    "creator_followers": 804,
    "creator_median_views": 5261,
-   "outlier_ratio": 1.69,
-   "views_per_hour": 316.8,
-   "engagement_rate": 0.0575,
+   "outlier_ratio": 1.74,
+   "views_per_hour": 322.7,
+   "engagement_rate": 0.0556,
    "category": "facts",
    "evidence_level": "metadata only",
    "raw": {
@@ -1822,7 +1670,30 @@
     ],
     "duration": "PT44S"
    },
-   "rank": 58
+   "rank": 55
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/BOntQ1Ynk2E",
+   "creator": "DUSKBORNE",
+   "title": "The Man Who Could Never Stop Eating 😱 Tarrare's Insane True Story",
+   "published_at": "2026-12-02T00:35:07Z",
+   "views": 2205,
+   "likes": 51,
+   "comments": 0,
+   "creator_followers": 23,
+   "creator_median_views": 639.5,
+   "outlier_ratio": 3.45,
+   "views_per_hour": 37.8,
+   "engagement_rate": 0.0231,
+   "category": "true story",
+   "evidence_level": "metadata only",
+   "raw": {
+    "description": "In 18th-century France, one man shocked everyone with an appetite that could not be satisfied.\n\nTarrare could devour mountains of food, eat meals meant for fifteen people, and still ask for more. Soldiers stared. Doctors were baffled. And no amount of food was ever enough.\n\nThis is the unbelievable true story of the hungriest man in history.\n\n👇 How much do you think YOU could eat in one sitting?\n\n#Shorts #Tarrare #TrueStory #History #DarkHistory #WeirdHistory #Storytime #Animation #France #UnsolvedMystery",
+    "tags": [],
+    "duration": "PT39S"
+   },
+   "rank": 56
   },
   {
    "platform": "youtube",
@@ -1830,14 +1701,14 @@
    "creator": "Pencil Explorer",
    "title": "Why Pepsi Owed This Man a Fighter Jet #history #pepsi #shorts",
    "published_at": "2026-12-03T10:51:50Z",
-   "views": 3380,
+   "views": 3409,
    "likes": 45,
    "comments": 3,
    "creator_followers": 17,
    "creator_median_views": 1470,
-   "outlier_ratio": 2.3,
-   "views_per_hour": 142.4,
-   "engagement_rate": 0.0142,
+   "outlier_ratio": 2.32,
+   "views_per_hour": 141.5,
+   "engagement_rate": 0.0141,
    "category": "true story",
    "evidence_level": "metadata only",
    "raw": {
@@ -1857,7 +1728,7 @@
     ],
     "duration": "PT30S"
    },
-   "rank": 59
+   "rank": 57
   },
   {
    "platform": "youtube",
@@ -1865,14 +1736,14 @@
    "creator": "Rising Charts",
    "title": "Random rap facts you didn't know 🤯🪖",
    "published_at": "2026-12-01T21:00:01Z",
-   "views": 83490,
-   "likes": 4211,
+   "views": 84072,
+   "likes": 4215,
    "comments": 22,
    "creator_followers": 139000,
-   "creator_median_views": 119486,
+   "creator_median_views": 119616,
    "outlier_ratio": 0.7,
-   "views_per_hour": 1355.3,
-   "engagement_rate": 0.0507,
+   "views_per_hour": 1357.0,
+   "engagement_rate": 0.0504,
    "category": "facts",
    "evidence_level": "metadata only",
    "raw": {
@@ -1896,7 +1767,7 @@
     ],
     "duration": "PT1M2S"
    },
-   "rank": 60
+   "rank": 58
   },
   {
    "platform": "youtube",
@@ -1904,13 +1775,13 @@
    "creator": "Flashmode",
    "title": "Purane Kilon Ke Darwaze Andar Ki Taraf Kyun Khulte The?  #shorts",
    "published_at": "2026-12-02T02:32:43Z",
-   "views": 28560,
+   "views": 28650,
    "likes": null,
    "comments": 3,
    "creator_followers": 30000,
-   "creator_median_views": 28560,
+   "creator_median_views": 28650,
    "outlier_ratio": 1.0,
-   "views_per_hour": 509.5,
+   "views_per_hour": 507.9,
    "engagement_rate": 0.0001,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -1924,7 +1795,7 @@
     ],
     "duration": "PT1M34S"
    },
-   "rank": 61
+   "rank": 59
   },
   {
    "platform": "youtube",
@@ -1932,13 +1803,13 @@
    "creator": "A2z Factly ",
    "title": "One thief cheated another thief #shorts",
    "published_at": "2026-12-02T09:05:15Z",
-   "views": 26420,
+   "views": 26421,
    "likes": null,
    "comments": 0,
    "creator_followers": 30300,
-   "creator_median_views": 26426,
+   "creator_median_views": 26421,
    "outlier_ratio": 1.0,
-   "views_per_hour": 533.6,
+   "views_per_hour": 529.8,
    "engagement_rate": 0.0,
    "category": "relationship drama",
    "evidence_level": "metadata only",
@@ -1947,7 +1818,7 @@
     "tags": [],
     "duration": "PT34S"
    },
-   "rank": 62
+   "rank": 60
   },
   {
    "platform": "youtube",
@@ -1955,14 +1826,14 @@
    "creator": "EGGXPOSE",
    "title": "3 Weird Facts You Didn't Know About The Grinch! #grinch #shorts #movies",
    "published_at": "2026-12-01T19:28:27Z",
-   "views": 21138,
-   "likes": 168,
+   "views": 21444,
+   "likes": 167,
    "comments": 1,
    "creator_followers": 371000,
-   "creator_median_views": 21138,
+   "creator_median_views": 21444,
    "outlier_ratio": 1.0,
-   "views_per_hour": 334.8,
-   "engagement_rate": 0.008,
+   "views_per_hour": 337.8,
+   "engagement_rate": 0.0078,
    "category": "facts",
    "evidence_level": "metadata only",
    "raw": {
@@ -1986,7 +1857,7 @@
     ],
     "duration": "PT42S"
    },
-   "rank": 63
+   "rank": 61
   },
   {
    "platform": "youtube",
@@ -1994,13 +1865,13 @@
    "creator": "FACTO HUBS",
    "title": "Man Played GTA in Real Life 😱 #shorts #facts",
    "published_at": "2026-12-03T11:30:10Z",
-   "views": 10665,
+   "views": 11170,
    "likes": null,
    "comments": 1,
    "creator_followers": 2750,
-   "creator_median_views": 10665,
+   "creator_median_views": 11170,
    "outlier_ratio": 1.0,
-   "views_per_hour": 461.7,
+   "views_per_hour": 476.3,
    "engagement_rate": 0.0001,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -2025,7 +1896,30 @@
     ],
     "duration": "PT49S"
    },
-   "rank": 64
+   "rank": 62
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/cnwngTgCTYE",
+   "creator": "Infotainment Zone",
+   "title": "Uncle's Christmas Test #shorts #satisfying #story",
+   "published_at": "2026-12-03T12:00:16Z",
+   "views": 5499,
+   "likes": 57,
+   "comments": 1,
+   "creator_followers": 199000,
+   "creator_median_views": 4250,
+   "outlier_ratio": 1.29,
+   "views_per_hour": 239.6,
+   "engagement_rate": 0.0105,
+   "category": "reddit story",
+   "evidence_level": "metadata only",
+   "raw": {
+    "description": "A rich uncle offers everything to whoever skips their own family on Christmas, and one mom chooses her daughter.\nA Reddit story from r/AITA, retold with names and details changed.\n#RedditStories #AITA #Storytime",
+    "tags": [],
+    "duration": "PT41S"
+   },
+   "rank": 63
   },
   {
    "platform": "youtube",
@@ -2033,14 +1927,14 @@
    "creator": "Dhruvil FX. ",
    "title": "Ye Billi Nakli Lagti Hai Par 100% Asli Hai 😱 #shorts #facts #cat",
    "published_at": "2026-12-01T13:54:44Z",
-   "views": 13249,
+   "views": 13421,
    "likes": null,
    "comments": 6,
    "creator_followers": 2410,
    "creator_median_views": 11482,
-   "outlier_ratio": 1.15,
-   "views_per_hour": 192.9,
-   "engagement_rate": 0.0005,
+   "outlier_ratio": 1.17,
+   "views_per_hour": 194.4,
+   "engagement_rate": 0.0004,
    "category": "facts",
    "evidence_level": "metadata only",
    "raw": {
@@ -2052,30 +1946,46 @@
     ],
     "duration": "PT26S"
    },
-   "rank": 65
+   "rank": 64
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/cnwngTgCTYE",
-   "creator": "Infotainment Zone",
-   "title": "Uncle's Christmas Test #shorts #satisfying #story",
-   "published_at": "2026-12-03T12:00:16Z",
-   "views": 5317,
-   "likes": 57,
-   "comments": 1,
-   "creator_followers": 199000,
-   "creator_median_views": 4252,
-   "outlier_ratio": 1.25,
-   "views_per_hour": 235.3,
-   "engagement_rate": 0.0109,
-   "category": "reddit story",
+   "url": "https://www.youtube.com/shorts/DYBXTfR7MZI",
+   "creator": "Rainlit Village",
+   "title": "Gopal’s Digital Scale & The Most Honest Shopkeeper in Chamanpur Funny Animated Village Story #shorts",
+   "published_at": "2026-12-03T16:35:17Z",
+   "views": 13423,
+   "likes": 63,
+   "comments": 2,
+   "creator_followers": 682000,
+   "creator_median_views": 16020,
+   "outlier_ratio": 0.84,
+   "views_per_hour": 730.8,
+   "engagement_rate": 0.0048,
+   "category": "funny situation",
    "evidence_level": "metadata only",
    "raw": {
-    "description": "A rich uncle offers everything to whoever skips their own family on Christmas, and one mom chooses her daughter.\nA Reddit story from r/AITA, retold with names and details changed.\n#RedditStories #AITA #Storytime",
-    "tags": [],
-    "duration": "PT41S"
+    "description": "Gopal brings a brand-new digital weighing scale to his village grocery shop so nobody can accuse him of weighing less ever again. There’s just one problem: Gopal refuses to believe he weighs more than 70 kg, so he secretly dials the scale back by 2 kg! Meanwhile, knowing her husband’s old habits, his wife Kamla secretly adjusts the scale down by another 2 kg that very night.\nThe result? Half the village lines up at their shop, a week’s worth of rations disappears in a single day, and the Panchayat crowns Gopal the most honest shopkeeper in Chamanpur! 😂 Watch till the end to see how Gopal and K",
+    "tags": [
+     "funny animated village story",
+     "gopal digital weighing scale story",
+     "most honest shopkeeper comedy",
+     "husband wife funny animation",
+     "indian village animated story",
+     "funny short story in english",
+     "village shopkeeper comedy video",
+     "desi comedy animated story",
+     "digital scale funny story",
+     "moral comedy story animation",
+     "chamanpur village story",
+     "husband wife secret comedy",
+     "animated comedy storytime",
+     "funny cartoon story for adults",
+     "village grocery shop comedy"
+    ],
+    "duration": "PT2M26S"
    },
-   "rank": 66
+   "rank": 65
   },
   {
    "platform": "youtube",
@@ -2083,13 +1993,13 @@
    "creator": "ItsMichelle💝",
    "title": "Do you agree?😓 #handmade #cheating #love #relationship #puzzle #papercraft #diy #shorts #story",
    "published_at": "2026-12-01T15:00:25Z",
-   "views": 34048,
+   "views": 34072,
    "likes": 697,
    "comments": 2,
    "creator_followers": 157000,
-   "creator_median_views": 44901,
+   "creator_median_views": 44990,
    "outlier_ratio": 0.76,
-   "views_per_hour": 503.7,
+   "views_per_hour": 501.4,
    "engagement_rate": 0.0205,
    "category": "relationship drama",
    "evidence_level": "metadata only",
@@ -2098,7 +2008,7 @@
     "tags": [],
     "duration": "PT28S"
    },
-   "rank": 67
+   "rank": 66
   },
   {
    "platform": "youtube",
@@ -2106,13 +2016,13 @@
    "creator": "Impossible True Stories",
    "title": "He Didn't Eat for 382 Days",
    "published_at": "2026-12-01T18:30:38Z",
-   "views": 2088,
+   "views": 2086,
    "likes": 13,
    "comments": 0,
    "creator_followers": 24,
    "creator_median_views": 930,
-   "outlier_ratio": 2.25,
-   "views_per_hour": 32.6,
+   "outlier_ratio": 2.24,
+   "views_per_hour": 32.4,
    "engagement_rate": 0.0062,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -2131,6 +2041,36 @@
     ],
     "duration": "PT27S"
    },
+   "rank": 67
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Ls8kMeDjavA",
+   "creator": "Kartik Unlocks ",
+   "title": "Unexpected 😳 | Kartik Unlocks |#shorts #facts #viral #amazingfacts  #mindfacts #robbery #knowledge",
+   "published_at": "2026-12-03T05:18:07Z",
+   "views": 11581,
+   "likes": null,
+   "comments": 5,
+   "creator_followers": 3000,
+   "creator_median_views": 13048,
+   "outlier_ratio": 0.89,
+   "views_per_hour": 390.5,
+   "engagement_rate": 0.0004,
+   "category": "facts",
+   "evidence_level": "metadata only",
+   "raw": {
+    "description": "Unexpected 😳 | Kartik Unlocks |\n \nNotice:This channel is purely for entertainment & education purpose and I have not reuse or done any repititive work on this channel.i make orignal and unique content.\n\nFor any inquiry: kripalchavada82@gmail.com\n\nYour quires---\nmind facts, fact minded, amazing mind facts, mind blown facts, mind blowing facts, subconscious mind facts, 1000 mind blowing facts, facts in hindi, hindi fact shorts, mindblowing facts, mind blowing psychology facts, new facts in hindi, mind-blowing facts, facts about the subconscious mind, mind, fact, mind-blowing fun facts, mind blow",
+    "tags": [
+     "shorts",
+     "viral",
+     "amazing facts",
+     "robbery",
+     "factoholic",
+     "777"
+    ],
+    "duration": "PT49S"
+   },
    "rank": 68
   },
   {
@@ -2139,13 +2079,13 @@
    "creator": "Ehari facts yt ",
    "title": "#dios",
    "published_at": "2026-12-02T02:18:35Z",
-   "views": 17132,
+   "views": 17209,
    "likes": null,
    "comments": 0,
    "creator_followers": 10500,
-   "creator_median_views": 19466,
+   "creator_median_views": 19463,
    "outlier_ratio": 0.88,
-   "views_per_hour": 304.3,
+   "views_per_hour": 303.8,
    "engagement_rate": 0.0,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -2163,38 +2103,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/yLWDebWb-7c",
-   "creator": "StoryTimeBoblox",
-   "title": "In my school, lunch is your biggest FEAR... #shorts",
-   "published_at": "2026-12-02T18:00:09Z",
-   "views": 10712,
-   "likes": 143,
-   "comments": 0,
-   "creator_followers": 499,
-   "creator_median_views": 11087,
-   "outlier_ratio": 0.97,
-   "views_per_hour": 263.8,
-   "engagement_rate": 0.0133,
-   "category": "funny situation",
-   "evidence_level": "metadata only",
-   "raw": {
-    "description": "Every Friday, the lunch lady serves your biggest fear. Mine is always an empty plate. #shorts #storytime #animation #roblox #robloxstories #scary",
-    "tags": [
-     "storytime",
-     "animation",
-     "roblox story",
-     "roblox stories",
-     "scary",
-     "shorts",
-     "school",
-     "lunch"
-    ],
-    "duration": "PT1M4S"
-   },
-   "rank": 70
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/ACqEII0nTEE",
    "creator": "Dex Is Larping",
    "title": "I Got Caught Cheating On My Girlfriend On a 40-Foot Screen 😳 #shorts",
@@ -2205,7 +2113,7 @@
    "creator_followers": 198,
    "creator_median_views": 13450.0,
    "outlier_ratio": 0.91,
-   "views_per_hour": 281.3,
+   "views_per_hour": 279.1,
    "engagement_rate": 0.0265,
    "category": "relationship drama",
    "evidence_level": "metadata only",
@@ -2230,7 +2138,7 @@
     ],
     "duration": "PT1M58S"
    },
-   "rank": 71
+   "rank": 70
   },
   {
    "platform": "youtube",
@@ -2244,7 +2152,7 @@
    "creator_followers": 1880,
    "creator_median_views": 1539.5,
    "outlier_ratio": 1.74,
-   "views_per_hour": 46.8,
+   "views_per_hour": 46.5,
    "engagement_rate": 0.0194,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -2253,39 +2161,30 @@
     "tags": [],
     "duration": "PT52S"
    },
-   "rank": 72
+   "rank": 71
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/yl0NDIMRzTI",
-   "creator": "Fact Tez",
-   "title": "6 Shocking Everyday Facts 😱",
-   "published_at": "2026-12-01T13:00:22Z",
-   "views": 8603,
-   "likes": null,
-   "comments": 1,
-   "creator_followers": 1040,
-   "creator_median_views": 8603,
+   "url": "https://www.youtube.com/shorts/G4sA1u6qokE",
+   "creator": "Bloxy Tales",
+   "title": "Roblox Animation Story | Shadow Quit #animation #robloxstory #roblox #funny # #inthistown",
+   "published_at": "2026-12-03T12:04:25Z",
+   "views": 5668,
+   "likes": 130,
+   "comments": 4,
+   "creator_followers": 49,
+   "creator_median_views": 5668,
    "outlier_ratio": 1.0,
-   "views_per_hour": 123.6,
-   "engagement_rate": 0.0001,
-   "category": "facts",
+   "views_per_hour": 247.7,
+   "engagement_rate": 0.0236,
+   "category": "funny situation",
    "evidence_level": "metadata only",
    "raw": {
-    "description": "6 Shocking Everyday Facts  😱\n\nKeywords:\n\neveryday life facts \nshocking human facts\npsychology facts about humans\nrandom facts in Hindi\namazing facts about everyday things\ninteresting human facts\nfacts you didn't know\ndaily life facts\nmind blowing facts in Hindi\nhuman behavior facts\nunknown facts about humans\nrare human facts\nquick facts shorts\nFact Tez shorts\nrochak tathya in Hindi \n\nHashtags:\n\n#shorts #facts #hindifacts #humanfacts #amazingfacts #randomfacts #interestingfacts #dailyfacts #psychologyfacts #facttez",
-    "tags": [
-     "everyday life facts",
-     "shocking human facts",
-     "psychology facts about humans",
-     "random facts in Hindi",
-     "amazing facts about everyday things",
-     "interesting human facts",
-     "facts you didn't know",
-     "daily life facts"
-    ],
-    "duration": "PT33S"
+    "description": "My shadow quit. 😳 No warning, no two weeks' notice. It just packed up, walked out my front door, and took my attention with it. Now I can't focus on ANYTHING, and the whole town is acting weird about it. 👀\n\nShould I chase it down or let it go? Tell me in the comments 👇\n\n#roblox #robloxanimation #robloxstory #animation #shorts #storytime #robloxedit",
+    "tags": [],
+    "duration": "PT1M2S"
    },
-   "rank": 73
+   "rank": 72
   },
   {
    "platform": "youtube",
@@ -2293,14 +2192,14 @@
    "creator": "Case Closed and Popcorn ",
    "title": "#viral #viralvideo #fyp #redditreadings #reddit #redditstories #shorts  #memes #fypシ #world #shorts",
    "published_at": "2026-12-03T11:00:13Z",
-   "views": 4054,
-   "likes": 87,
+   "views": 4357,
+   "likes": 86,
    "comments": 4,
    "creator_followers": 119,
-   "creator_median_views": 4054,
+   "creator_median_views": 4357,
    "outlier_ratio": 1.0,
-   "views_per_hour": 171.8,
-   "engagement_rate": 0.0224,
+   "views_per_hour": 181.9,
+   "engagement_rate": 0.0207,
    "category": "reddit story",
    "evidence_level": "metadata only",
    "raw": {
@@ -2308,7 +2207,7 @@
     "tags": [],
     "duration": "PT10S"
    },
-   "rank": 74
+   "rank": 73
   },
   {
    "platform": "youtube",
@@ -2316,13 +2215,13 @@
    "creator": "Hidden Reality",
    "title": "Aloe Vera Benefits: 7 Amazing Uses You Didn't Know 🌿 #shorts #facts",
    "published_at": "2026-12-03T06:30:01Z",
-   "views": 20103,
+   "views": 20197,
    "likes": null,
    "comments": 0,
-   "creator_followers": 656,
-   "creator_median_views": 41547.0,
-   "outlier_ratio": 0.48,
-   "views_per_hour": 715.4,
+   "creator_followers": 657,
+   "creator_median_views": 41642.5,
+   "outlier_ratio": 0.49,
+   "views_per_hour": 709.8,
    "engagement_rate": 0.0,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -2347,7 +2246,7 @@
     ],
     "duration": "PT41S"
    },
-   "rank": 75
+   "rank": 74
   },
   {
    "platform": "youtube",
@@ -2355,13 +2254,13 @@
    "creator": "Filmi WMR",
    "title": "Christopher Nolan Untold Story 😱 #christophernolan #shorts",
    "published_at": "2026-12-02T11:07:23Z",
-   "views": 88998,
-   "likes": 2975,
+   "views": 89136,
+   "likes": 2978,
    "comments": 18,
    "creator_followers": 204000,
-   "creator_median_views": 336353,
+   "creator_median_views": 336417,
    "outlier_ratio": 0.26,
-   "views_per_hour": 1874.5,
+   "views_per_hour": 1863.5,
    "engagement_rate": 0.0336,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -2380,7 +2279,7 @@
     ],
     "duration": "PT2M57S"
    },
-   "rank": 76
+   "rank": 75
   },
   {
    "platform": "youtube",
@@ -2388,14 +2287,14 @@
    "creator": "FGtheexplainer",
    "title": "10 Weird Things You Didn't Know About Angelina Jolie",
    "published_at": "2026-12-02T19:03:14Z",
-   "views": 159389,
-   "likes": 14347,
+   "views": 160650,
+   "likes": 14374,
    "comments": 57,
    "creator_followers": 373000,
-   "creator_median_views": 1069562,
+   "creator_median_views": 1070094,
    "outlier_ratio": 0.15,
-   "views_per_hour": 4030.2,
-   "engagement_rate": 0.0904,
+   "views_per_hour": 4026.1,
+   "engagement_rate": 0.0898,
    "category": "facts",
    "evidence_level": "metadata only",
    "raw": {
@@ -2403,7 +2302,7 @@
     "tags": [],
     "duration": "PT54S"
    },
-   "rank": 77
+   "rank": 76
   },
   {
    "platform": "youtube",
@@ -2411,14 +2310,14 @@
    "creator": "SRKT WORLD ",
    "title": "ഇവനെ പോലുള്ള ചെറ്റകളെ എന്ത് ചെയ്യണം 😳 #shorts #newsupdate #trendingnow #kennasunny #cheatingstory",
    "published_at": "2026-12-03T09:16:47Z",
-   "views": 8539,
+   "views": 8901,
    "likes": 203,
    "comments": 5,
    "creator_followers": 73100,
-   "creator_median_views": 17105,
-   "outlier_ratio": 0.5,
-   "views_per_hour": 337.2,
-   "engagement_rate": 0.0244,
+   "creator_median_views": 17121,
+   "outlier_ratio": 0.52,
+   "views_per_hour": 346.7,
+   "engagement_rate": 0.0234,
    "category": "relationship drama",
    "evidence_level": "metadata only",
    "raw": {
@@ -2426,7 +2325,7 @@
     "tags": [],
     "duration": "PT1M56S"
    },
-   "rank": 78
+   "rank": 77
   },
   {
    "platform": "youtube",
@@ -2434,13 +2333,13 @@
    "creator": "Crazy Facts Hindi",
    "title": "😱 10 Popular Foods You Didn't Know Came From These Countries!",
    "published_at": "2026-12-03T15:13:16Z",
-   "views": 31954,
+   "views": 32637,
    "likes": null,
    "comments": 4,
    "creator_followers": 189000,
-   "creator_median_views": 188610,
+   "creator_median_views": 188723,
    "outlier_ratio": 0.17,
-   "views_per_hour": 1648.7,
+   "views_per_hour": 1653.8,
    "engagement_rate": 0.0001,
    "category": "facts",
    "evidence_level": "metadata only",
@@ -2465,6 +2364,29 @@
     ],
     "duration": "PT23S"
    },
+   "rank": 78
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/QtAp9Pn6Bmc",
+   "creator": "FlavorHaven",
+   "title": "#foryou #funny #lifeisbutadream #storytime #youtubeshorts #memes #viralvideo #funnyvideo #shorts",
+   "published_at": "2026-12-02T09:53:00Z",
+   "views": 12546,
+   "likes": 81,
+   "comments": 1,
+   "creator_followers": 1260,
+   "creator_median_views": 28837,
+   "outlier_ratio": 0.44,
+   "views_per_hour": 255.7,
+   "engagement_rate": 0.0065,
+   "category": "funny situation",
+   "evidence_level": "metadata only",
+   "raw": {
+    "description": "",
+    "tags": [],
+    "duration": "PT8S"
+   },
    "rank": 79
   },
   {
@@ -2473,14 +2395,14 @@
    "creator": "Jaxley Clips",
    "title": "They Poured OIL Into a Deadly Storm… And Saved 10 Lives 🌊",
    "published_at": "2026-12-03T00:00:19Z",
-   "views": 2021,
+   "views": 2034,
    "likes": 30,
    "comments": 0,
    "creator_followers": 23,
-   "creator_median_views": 2143.5,
-   "outlier_ratio": 0.94,
-   "views_per_hour": 58.4,
-   "engagement_rate": 0.0148,
+   "creator_median_views": 2131.0,
+   "outlier_ratio": 0.95,
+   "views_per_hour": 58.2,
+   "engagement_rate": 0.0147,
    "category": "true story",
    "evidence_level": "metadata only",
    "raw": {
@@ -2512,14 +2434,14 @@
    "creator": "Ultimate Wrestling Files",
    "title": "Big Show Got CAUGHT Cheating At Dominoes 😂",
    "published_at": "2026-12-03T14:30:02Z",
-   "views": 18676,
-   "likes": 612,
+   "views": 19138,
+   "likes": 613,
    "comments": 1,
-   "creator_followers": 1510,
-   "creator_median_views": 154723.0,
+   "creator_followers": 1520,
+   "creator_median_views": 155392.0,
    "outlier_ratio": 0.12,
-   "views_per_hour": 929.1,
-   "engagement_rate": 0.0328,
+   "views_per_hour": 935.6,
+   "engagement_rate": 0.0321,
    "category": "relationship drama",
    "evidence_level": "metadata only",
    "raw": {
@@ -2547,9 +2469,9 @@
    "likes": 45,
    "comments": 0,
    "creator_followers": 2,
-   "creator_median_views": 180.5,
-   "outlier_ratio": 7.44,
-   "views_per_hour": 37.6,
+   "creator_median_views": 195.5,
+   "outlier_ratio": 6.87,
+   "views_per_hour": 37.2,
    "engagement_rate": 0.0335,
    "category": "relationship drama",
    "evidence_level": "metadata only",
@@ -2577,7 +2499,7 @@
    "creator_followers": 2,
    "creator_median_views": 796,
    "outlier_ratio": 1.46,
-   "views_per_hour": 18.0,
+   "views_per_hour": 17.9,
    "engagement_rate": 0.0095,
    "category": "relationship drama",
    "evidence_level": "metadata only",
@@ -2598,8 +2520,8 @@
    "likes": 1,
    "comments": 0,
    "creator_followers": 2,
-   "creator_median_views": 180.5,
-   "outlier_ratio": 0.2,
+   "creator_median_views": 195.5,
+   "outlier_ratio": 0.18,
    "views_per_hour": 1.0,
    "engagement_rate": 0.0278,
    "category": "relationship drama",
@@ -2627,8 +2549,8 @@
    "likes": 0,
    "comments": 0,
    "creator_followers": 2,
-   "creator_median_views": 180.5,
-   "outlier_ratio": 0.23,
+   "creator_median_views": 195.5,
+   "outlier_ratio": 0.21,
    "views_per_hour": 1.2,
    "engagement_rate": 0.0,
    "category": "relationship drama",
@@ -2688,8 +2610,8 @@
    "likes": 0,
    "comments": 0,
    "creator_followers": 1,
-   "creator_median_views": 2.5,
-   "outlier_ratio": 0.8,
+   "creator_median_views": 3.0,
+   "outlier_ratio": 0.67,
    "views_per_hour": 0.0,
    "engagement_rate": 0.0,
    "category": "relationship drama",
@@ -2834,7 +2756,7 @@
    "creator_followers": 204,
    "creator_median_views": 690,
    "outlier_ratio": 1.99,
-   "views_per_hour": 70.9,
+   "views_per_hour": 69.6,
    "engagement_rate": 0.0372,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -2862,7 +2784,7 @@
    "creator_followers": 50,
    "creator_median_views": 493,
    "outlier_ratio": 2.06,
-   "views_per_hour": 20.9,
+   "views_per_hour": 20.7,
    "engagement_rate": 0.0099,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -2893,7 +2815,7 @@
    "creator_followers": 28,
    "creator_median_views": 879,
    "outlier_ratio": 1.17,
-   "views_per_hour": 17.9,
+   "views_per_hour": 17.8,
    "engagement_rate": 0.0388,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -2923,7 +2845,7 @@
    "creator_followers": 50,
    "creator_median_views": 493,
    "outlier_ratio": 2.0,
-   "views_per_hour": 18.7,
+   "views_per_hour": 18.6,
    "engagement_rate": 0.0213,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -2977,7 +2899,7 @@
    "creator_followers": 28,
    "creator_median_views": 879,
    "outlier_ratio": 0.61,
-   "views_per_hour": 16.1,
+   "views_per_hour": 15.9,
    "engagement_rate": 0.0259,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -3007,7 +2929,7 @@
    "creator_followers": 4,
    "creator_median_views": 477,
    "outlier_ratio": 2.28,
-   "views_per_hour": 15.2,
+   "views_per_hour": 15.1,
    "engagement_rate": 0.0101,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -3030,7 +2952,7 @@
    "creator_followers": 4,
    "creator_median_views": 0,
    "outlier_ratio": null,
-   "views_per_hour": 19.5,
+   "views_per_hour": 19.3,
    "engagement_rate": 0.0182,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -3051,9 +2973,9 @@
    "likes": 5,
    "comments": 0,
    "creator_followers": 0,
-   "creator_median_views": 226.0,
-   "outlier_ratio": 2.3,
-   "views_per_hour": 8.9,
+   "creator_median_views": 228.0,
+   "outlier_ratio": 2.28,
+   "views_per_hour": 8.8,
    "engagement_rate": 0.0096,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -3076,7 +2998,7 @@
    "creator_followers": 1150,
    "creator_median_views": 1086,
    "outlier_ratio": 1.69,
-   "views_per_hour": 57.3,
+   "views_per_hour": 56.7,
    "engagement_rate": 0.0185,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -3093,14 +3015,14 @@
    "creator": "o3wn",
    "title": "Reddit Story Wow 🫡 #Reddit #story #animation",
    "published_at": "2026-12-03T02:30:56Z",
-   "views": 1721,
+   "views": 1716,
    "likes": 37,
    "comments": 0,
    "creator_followers": 1150,
    "creator_median_views": 1086,
    "outlier_ratio": 1.58,
-   "views_per_hour": 53.6,
-   "engagement_rate": 0.0215,
+   "views_per_hour": 52.9,
+   "engagement_rate": 0.0216,
    "category": "reddit story",
    "evidence_level": "metadata only",
    "raw": {
@@ -3116,14 +3038,14 @@
    "creator": "Grounded",
    "title": "My Boyfriend cheated on me - a true story from reddit.  #animation #cartoonstory",
    "published_at": "2026-12-02T18:19:34Z",
-   "views": 1636,
-   "likes": 26,
+   "views": 1649,
+   "likes": 27,
    "comments": 0,
    "creator_followers": 340,
    "creator_median_views": 1429,
-   "outlier_ratio": 1.14,
+   "outlier_ratio": 1.15,
    "views_per_hour": 40.6,
-   "engagement_rate": 0.0159,
+   "engagement_rate": 0.0164,
    "category": "reddit story",
    "evidence_level": "metadata only",
    "raw": {
@@ -3145,7 +3067,7 @@
    "creator_followers": 1150,
    "creator_median_views": 1086,
    "outlier_ratio": 1.57,
-   "views_per_hour": 30.9,
+   "views_per_hour": 30.7,
    "engagement_rate": 0.0234,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -3168,7 +3090,7 @@
    "creator_followers": 1150,
    "creator_median_views": 1086,
    "outlier_ratio": 1.19,
-   "views_per_hour": 23.2,
+   "views_per_hour": 23.1,
    "engagement_rate": 0.044,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -3181,24 +3103,24 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/1qn7z5tur-c",
-   "creator": "o3wn",
-   "title": "Cheeseburger Man 🍔 #Shorts #reddit #story #funny",
-   "published_at": "2026-12-01T15:12:08Z",
-   "views": 1300,
-   "likes": 57,
-   "comments": 1,
-   "creator_followers": 1150,
-   "creator_median_views": 1086,
-   "outlier_ratio": 1.2,
-   "views_per_hour": 19.3,
+   "url": "https://www.youtube.com/shorts/yG-_Epya8jI",
+   "creator": "BlockTaleNib",
+   "title": "My Host Family Begged Me Not to Go Home… 😭🌋",
+   "published_at": "2026-12-03T14:48:56Z",
+   "views": 1344,
+   "likes": 58,
+   "comments": 2,
+   "creator_followers": 40,
+   "creator_median_views": 1271.5,
+   "outlier_ratio": 1.06,
+   "views_per_hour": 66.7,
    "engagement_rate": 0.0446,
    "category": "reddit story",
    "evidence_level": "metadata only",
    "raw": {
-    "description": "#funny #funnyvideos #funnymike #funnycatvideos #funnysongs #funnyanimalvideos #funnydogvideos #funnyand #funnyandscaryvideos #funnyandgold #funnyandthecrew #funnyandscary #funnyanddraco #funnyandweirdvideos #funnyandcringevideo #funnyandrewtatemoments #funnyandscaryvideosatthesametime #funnyandflagrant #funnyandmelon #funnyandscarystuff #funnyandcutecatvideos #funnyandweirdsongs #short #shorts #shortsforkids #shortfilm #shorthorrorfilm #shortsforgirls #shortdrama #shortgameking #shortyparty #shortdramafullmovie #shortstories #shortsyoutube #shortbusshawty #shortcat #shortvideo #shortskirtlongj",
+    "description": "On my last day as an exchange student in Russia, my host family broke down in tears and begged me not to fly home. 😭\n\nThe reason? A tabloid said the Yellowstone supervolcano was about to erupt… and wipe out the whole world. Except Western Russia. 🌋🗺️\n\n(For the record: Yellowstone's alert level is still NORMAL.)\n\nWould YOU have gotten on that plane? 👇\n\nBased on a story shared on Reddit. Animated and dramatized.\n\n#Shorts #RedditStories #StoryTime #ExchangeStudent #animation \n\nreddit stories, reddit story animated, animated story, story time, roblox story, roblox animation, exchange student, host",
     "tags": [],
-    "duration": "PT54S"
+    "duration": "PT1M4S"
    },
    "rank": 106
   },
@@ -3214,7 +3136,7 @@
    "creator_followers": 12,
    "creator_median_views": 1115,
    "outlier_ratio": 1.25,
-   "views_per_hour": 35.8,
+   "views_per_hour": 35.4,
    "engagement_rate": 0.0215,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -3242,6 +3164,29 @@
   },
   {
    "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/1qn7z5tur-c",
+   "creator": "o3wn",
+   "title": "Cheeseburger Man 🍔 #Shorts #reddit #story #funny",
+   "published_at": "2026-12-01T15:12:08Z",
+   "views": 1300,
+   "likes": 57,
+   "comments": 1,
+   "creator_followers": 1150,
+   "creator_median_views": 1086,
+   "outlier_ratio": 1.2,
+   "views_per_hour": 19.2,
+   "engagement_rate": 0.0446,
+   "category": "reddit story",
+   "evidence_level": "metadata only",
+   "raw": {
+    "description": "#funny #funnyvideos #funnymike #funnycatvideos #funnysongs #funnyanimalvideos #funnydogvideos #funnyand #funnyandscaryvideos #funnyandgold #funnyandthecrew #funnyandscary #funnyanddraco #funnyandweirdvideos #funnyandcringevideo #funnyandrewtatemoments #funnyandscaryvideosatthesametime #funnyandflagrant #funnyandmelon #funnyandscarystuff #funnyandcutecatvideos #funnyandweirdsongs #short #shorts #shortsforkids #shortfilm #shorthorrorfilm #shortsforgirls #shortdrama #shortgameking #shortyparty #shortdramafullmovie #shortstories #shortsyoutube #shortbusshawty #shortcat #shortvideo #shortskirtlongj",
+    "tags": [],
+    "duration": "PT54S"
+   },
+   "rank": 108
+  },
+  {
+   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/HD6yJhGwdbs",
    "creator": "ClipersValutX",
    "title": "He Went For A Walk And Came Home With A Job #animation #funny #facts #memes #cartoon",
@@ -3252,7 +3197,7 @@
    "creator_followers": 8,
    "creator_median_views": 1309,
    "outlier_ratio": 0.91,
-   "views_per_hour": 40.7,
+   "views_per_hour": 40.3,
    "engagement_rate": 0.0293,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -3261,7 +3206,7 @@
     "tags": [],
     "duration": "PT53S"
    },
-   "rank": 108
+   "rank": 109
   },
   {
    "platform": "youtube",
@@ -3275,7 +3220,7 @@
    "creator_followers": 12,
    "creator_median_views": 1115,
    "outlier_ratio": 1.21,
-   "views_per_hour": 27.5,
+   "views_per_hour": 27.3,
    "engagement_rate": 0.0126,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -3299,7 +3244,7 @@
     ],
     "duration": "PT22S"
    },
-   "rank": 109
+   "rank": 110
   },
   {
    "platform": "youtube",
@@ -3311,9 +3256,9 @@
    "likes": 31,
    "comments": 2,
    "creator_followers": 15,
-   "creator_median_views": 1377.5,
+   "creator_median_views": 1378.5,
    "outlier_ratio": 0.86,
-   "views_per_hour": 57.0,
+   "views_per_hour": 56.1,
    "engagement_rate": 0.0278,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -3330,7 +3275,7 @@
     ],
     "duration": "PT1M20S"
    },
-   "rank": 110
+   "rank": 111
   },
   {
    "platform": "youtube",
@@ -3342,9 +3287,9 @@
    "likes": 32,
    "comments": 0,
    "creator_followers": 24,
-   "creator_median_views": 1182.0,
+   "creator_median_views": 1183.5,
    "outlier_ratio": 1.03,
-   "views_per_hour": 21.1,
+   "views_per_hour": 21.0,
    "engagement_rate": 0.0263,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -3352,44 +3297,6 @@
     "description": "She took my grandmother's earrings at a college formal. Fifteen years later I turned on the TV and watched her confess to it. Now she's sent me a friend request… what would you say to her? 👇\n\nBased on a true story shared on Reddit (r/stories).\n\n#shorts #storytime #redditstories #reddit #animation #animatedstory #truestory #karma #college #funny",
     "tags": [],
     "duration": "PT1M13S"
-   },
-   "rank": 111
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/QEbEDNuebrM",
-   "creator": "Operation: Private Island",
-   "title": "I Put A Lock On My Daughter's Door To Keep Her Cousins Out, And My Wife Is Furious 🔒 #shorts #reddit",
-   "published_at": "2026-12-01T18:06:16Z",
-   "views": 1268,
-   "likes": 33,
-   "comments": 3,
-   "creator_followers": 451,
-   "creator_median_views": 1346,
-   "outlier_ratio": 0.94,
-   "views_per_hour": 19.7,
-   "engagement_rate": 0.0284,
-   "category": "reddit story",
-   "evidence_level": "metadata only",
-   "raw": {
-    "description": "My brother-in-law and his twins moved in and kept raiding my 16-year-old's room. After they ruined the makeup kit she saved a month for, I put a lock on her door. Now the whole house is giving us the silent treatment.\n\n\nDay 12 of animating reddit stories until I can buy a private island 🏝️\nProgress: $-15 / $350,000\n\nNew animated reddit story every day. Subscribe to follow the island journey 🏝️\n\n#redditstories  #reddit  #storytime  #animation  #shorts",
-    "tags": [
-     "reddit stories",
-     "reddit",
-     "storytime",
-     "animated story",
-     "animation",
-     "cartoon",
-     "reddit animated",
-     "aita",
-     "family drama",
-     "in-laws",
-     "stealing",
-     "protective dad",
-     "teenage daughter",
-     "shorts"
-    ],
-    "duration": "PT1M2S"
    },
    "rank": 112
   },
@@ -3399,13 +3306,13 @@
    "creator": "Reddit Shorts Hub",
    "title": "An Entitled Driver Cut Me Off In The Drive Thru Then Paid My Entire Bill ☕💥 #shorts",
    "published_at": "2026-12-03T21:00:12Z",
-   "views": 1171,
+   "views": 1234,
    "likes": null,
    "comments": 0,
    "creator_followers": 273,
-   "creator_median_views": 6523,
-   "outlier_ratio": 0.18,
-   "views_per_hour": 86.1,
+   "creator_median_views": 6532,
+   "outlier_ratio": 0.19,
+   "views_per_hour": 88.4,
    "engagement_rate": 0.0,
    "category": "reddit story",
    "evidence_level": "metadata only",
@@ -3614,7 +3521,7 @@
    "creator_followers": 40,
    "creator_median_views": 1426,
    "outlier_ratio": 1.35,
-   "views_per_hour": 30.9,
+   "views_per_hour": 30.8,
    "engagement_rate": 0.0124,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -3637,7 +3544,7 @@
    "creator_followers": 11,
    "creator_median_views": 1395,
    "outlier_ratio": 1.0,
-   "views_per_hour": 24.9,
+   "views_per_hour": 24.8,
    "engagement_rate": 0.053,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -3662,13 +3569,13 @@
    "creator": "SHOCKLY",
    "title": "Pizza Hut Delivered Pizza to SPACE?!",
    "published_at": "2026-12-02T12:30:15Z",
-   "views": 1581,
+   "views": 1582,
    "likes": 24,
    "comments": 1,
    "creator_followers": 12,
    "creator_median_views": 1762,
    "outlier_ratio": 0.9,
-   "views_per_hour": 34.3,
+   "views_per_hour": 34.1,
    "engagement_rate": 0.0158,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -3707,7 +3614,7 @@
    "creator_followers": 38,
    "creator_median_views": 1237,
    "outlier_ratio": 1.17,
-   "views_per_hour": 65.7,
+   "views_per_hour": 64.7,
    "engagement_rate": 0.0186,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -3743,7 +3650,7 @@
    "creator_followers": 24,
    "creator_median_views": 1269,
    "outlier_ratio": 1.17,
-   "views_per_hour": 62.7,
+   "views_per_hour": 61.8,
    "engagement_rate": 0.0419,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -3776,13 +3683,13 @@
    "creator": "blox_reel_story67",
    "title": "6 Pranksters Got a Royal Tour of a Battleship 🚢 #shorts #history #truestory  #animation #funny",
    "published_at": "2026-12-02T00:30:34Z",
-   "views": 1252,
+   "views": 1249,
    "likes": 34,
    "comments": 0,
    "creator_followers": 33,
    "creator_median_views": 1282,
-   "outlier_ratio": 0.98,
-   "views_per_hour": 21.6,
+   "outlier_ratio": 0.97,
+   "views_per_hour": 21.4,
    "engagement_rate": 0.0272,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -3802,10 +3709,10 @@
    "views": 1657,
    "likes": 54,
    "comments": 1,
-   "creator_followers": 33,
+   "creator_followers": 34,
    "creator_median_views": 1225,
    "outlier_ratio": 1.35,
-   "views_per_hour": 23.7,
+   "views_per_hour": 23.6,
    "engagement_rate": 0.0332,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -3828,7 +3735,7 @@
    "creator_followers": 8,
    "creator_median_views": 1325,
    "outlier_ratio": 1.09,
-   "views_per_hour": 23.7,
+   "views_per_hour": 23.5,
    "engagement_rate": 0.0256,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -3861,14 +3768,14 @@
    "creator": "CurioBross",
    "title": "He Tried to Buy a Fighter Jet With Pepsi Points 💀",
    "published_at": "2026-12-02T10:43:04Z",
-   "views": 1395,
+   "views": 1399,
    "likes": 35,
    "comments": 4,
    "creator_followers": 3,
    "creator_median_views": 1451,
    "outlier_ratio": 0.96,
-   "views_per_hour": 29.1,
-   "engagement_rate": 0.028,
+   "views_per_hour": 29.0,
+   "engagement_rate": 0.0279,
    "category": "true story",
    "evidence_level": "metadata only",
    "raw": {
@@ -3894,13 +3801,13 @@
    "creator": "stickmanstoria",
    "title": "The Most Polite Accidental Invasion in History #animatedshorts #cartoonshorts #funfacts #truestory",
    "published_at": "2026-12-02T11:55:36Z",
-   "views": 1668,
+   "views": 1669,
    "likes": 32,
    "comments": 0,
    "creator_followers": 27,
    "creator_median_views": 1210,
    "outlier_ratio": 1.38,
-   "views_per_hour": 35.7,
+   "views_per_hour": 35.5,
    "engagement_rate": 0.0192,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -3923,7 +3830,7 @@
    "creator_followers": 12,
    "creator_median_views": 1270.5,
    "outlier_ratio": 1.22,
-   "views_per_hour": 22.9,
+   "views_per_hour": 22.8,
    "engagement_rate": 0.0109,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -3952,7 +3859,7 @@
    "creator_followers": 29,
    "creator_median_views": 1397,
    "outlier_ratio": 1.06,
-   "views_per_hour": 24.9,
+   "views_per_hour": 24.7,
    "engagement_rate": 0.0,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -3985,12 +3892,12 @@
    "creator": "3ʳᵈ Benchers",
    "title": "28 Log 1 Mahine Tak Sirf Train Ginte Rahe 😳 Nakli Railway Naukri!",
    "published_at": "2026-12-03T10:30:08Z",
-   "views": 1466,
+   "views": 1488,
    "likes": null,
    "comments": 1,
    "creator_followers": 2610,
    "creator_median_views": 1609,
-   "outlier_ratio": 0.91,
+   "outlier_ratio": 0.92,
    "views_per_hour": 60.8,
    "engagement_rate": 0.0007,
    "category": "true story",
@@ -4024,13 +3931,13 @@
    "creator": "PastFlip",
    "title": "Why He Built an Entire Army of Cardboard Trucks in a War! 📦🪖 #shorts #history",
    "published_at": "2026-12-02T01:00:15Z",
-   "views": 1476,
+   "views": 1475,
    "likes": 30,
    "comments": 0,
    "creator_followers": 1090,
-   "creator_median_views": 1476,
+   "creator_median_views": 1475,
    "outlier_ratio": 1.0,
-   "views_per_hour": 25.6,
+   "views_per_hour": 25.5,
    "engagement_rate": 0.0203,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -4064,7 +3971,7 @@
    "creator_followers": 187,
    "creator_median_views": 1319,
    "outlier_ratio": 1.36,
-   "views_per_hour": 39.4,
+   "views_per_hour": 39.1,
    "engagement_rate": 0.0006,
    "category": "true story",
    "evidence_level": "metadata only",
@@ -4101,9 +4008,9 @@
    "likes": 19,
    "comments": 0,
    "creator_followers": 41,
-   "creator_median_views": 1306.0,
-   "outlier_ratio": 1.13,
-   "views_per_hour": 40.8,
+   "creator_median_views": 1314.5,
+   "outlier_ratio": 1.12,
+   "views_per_hour": 40.4,
    "engagement_rate": 0.0129,
    "category": "funny situation",
    "evidence_level": "metadata only",
@@ -4142,7 +4049,7 @@
    "creator_followers": 23,
    "creator_median_views": 1247,
    "outlier_ratio": 1.0,
-   "views_per_hour": 38.0,
+   "views_per_hour": 37.6,
    "engagement_rate": 0.0024,
    "category": "funny situation",
    "evidence_level": "metadata only",
@@ -4165,7 +4072,7 @@
    "creator_followers": 7,
    "creator_median_views": 1212,
    "outlier_ratio": 1.07,
-   "views_per_hour": 20.1,
+   "views_per_hour": 20.0,
    "engagement_rate": 0.0292,
    "category": "funny situation",
    "evidence_level": "metadata only",
@@ -4188,7 +4095,7 @@
    "creator_followers": 7,
    "creator_median_views": 1212,
    "outlier_ratio": 1.0,
-   "views_per_hour": 25.5,
+   "views_per_hour": 25.3,
    "engagement_rate": 0.0149,
    "category": "funny situation",
    "evidence_level": "metadata only",
@@ -4205,7 +4112,7 @@
    "creator": "Milo Messed Up",
    "title": "I Sent My Crush Confession to the ENTIRE School 😭 #Shorts #Storytime #animation",
    "published_at": "2026-12-02T00:30:37Z",
-   "views": 659,
+   "views": 658,
    "likes": 7,
    "comments": 0,
    "creator_followers": 487,
@@ -4244,14 +4151,14 @@
    "creator": "Plot Twist Studios",
    "title": "Dr. Grumble Part 4: In This Town, Secrets You Keep Too Long Come Out as a Cough 🚌",
    "published_at": "2026-12-03T19:00:00Z",
-   "views": 327,
+   "views": 340,
    "likes": 5,
    "comments": 0,
    "creator_followers": 124,
    "creator_median_views": 363,
-   "outlier_ratio": 0.9,
-   "views_per_hour": 21.0,
-   "engagement_rate": 0.0153,
+   "outlier_ratio": 0.94,
+   "views_per_hour": 21.3,
+   "engagement_rate": 0.0147,
    "category": "funny situation",
    "evidence_level": "metadata only",
    "raw": {
@@ -4320,6 +4227,29 @@
   },
   {
    "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/y9V8n4hmSp0",
+   "creator": "Confession Toons",
+   "title": "Two O Parents Can't Have a B Baby. #storytime #shorts",
+   "published_at": "2026-12-03T23:00:18Z",
+   "views": 136,
+   "likes": 5,
+   "comments": 1,
+   "creator_followers": 7,
+   "creator_median_views": 1212,
+   "outlier_ratio": 0.11,
+   "views_per_hour": 11.4,
+   "engagement_rate": 0.0441,
+   "category": "funny situation",
+   "evidence_level": "metadata only",
+   "raw": {
+    "description": "One blood test. One brother. A confession story, animated.\n\nNew confession every day. Follow for more.\n\n#confession #storytime #animation #shorts #twist",
+    "tags": [],
+    "duration": "PT41S"
+   },
+   "rank": 142
+  },
+  {
+   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/GuZkXA7qz_0",
    "creator": "The Confession Room",
    "title": "#oddlysatisfying #storytime #animation #trueconfessions",
@@ -4338,29 +4268,6 @@
     "description": "",
     "tags": [],
     "duration": "PT23S"
-   },
-   "rank": 142
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/y9V8n4hmSp0",
-   "creator": "Confession Toons",
-   "title": "Two O Parents Can't Have a B Baby. #storytime #shorts",
-   "published_at": "2026-12-03T23:00:18Z",
-   "views": 124,
-   "likes": 5,
-   "comments": 1,
-   "creator_followers": 7,
-   "creator_median_views": 1212,
-   "outlier_ratio": 0.1,
-   "views_per_hour": 10.7,
-   "engagement_rate": 0.0484,
-   "category": "funny situation",
-   "evidence_level": "metadata only",
-   "raw": {
-    "description": "One blood test. One brother. A confession story, animated.\n\nNew confession every day. Follow for more.\n\n#confession #storytime #animation #shorts #twist",
-    "tags": [],
-    "duration": "PT41S"
    },
    "rank": 143
   },
@@ -4413,8 +4320,8 @@
    "likes": 0,
    "comments": 0,
    "creator_followers": 4,
-   "creator_median_views": 6,
-   "outlier_ratio": 0.67,
+   "creator_median_views": 4,
+   "outlier_ratio": 1.0,
    "views_per_hour": 0.2,
    "engagement_rate": 0.0,
    "category": "funny situation",
@@ -4438,7 +4345,7 @@
    "creator_followers": 7,
    "creator_median_views": 1212,
    "outlier_ratio": 0.25,
-   "views_per_hour": 15.2,
+   "views_per_hour": 14.9,
    "engagement_rate": 0.0034,
    "category": "funny situation",
    "evidence_level": "metadata only",
@@ -4448,88 +4355,6 @@
     "duration": "PT45S"
    },
    "rank": 146
-  },
-  {
-   "platform": "tiktok/instagram (secondhand)",
-   "url": "https://virlo.ai/agents/roblox-storytelling-cg2spb",
-   "creator": "multiple (virlo.ai research agent)",
-   "title": "Roblox storytelling niche: 'In This Town/World' narratives",
-   "views": null,
-   "category": "funny situation",
-   "evidence_level": "metadata only",
-   "source_note": "secondhand: virlo.ai reports 2.6K videos analysed, 82 'In This Town/World' videos; example hooks at 6.8M and 12.7M views (their numbers, unverified by us)",
-   "hook_structure": "'In this town, [rule]...' first line states the world rule.",
-   "emotional_triggers": [
-    "curiosity",
-    "absurd humor"
-   ],
-   "retention_techniques": [
-    "rule -> exploit -> backfire"
-   ],
-   "why_it_works": "Hypothesis: instantly legible premise in one line; matches our 3D blocky look.",
-   "adaptation_idea": "Original rule-world story with our cast; and a FACTS version about real towns."
-  },
-  {
-   "platform": "tiktok (secondhand)",
-   "url": "https://newengen.com/insights/tiktok-trends/",
-   "creator": "multiple",
-   "title": "Zombie Outbreak Survival Stories (second-person, daily beats) - Dec 2026 trend list",
-   "views": null,
-   "category": "funny situation",
-   "evidence_level": "metadata only",
-   "source_note": "secondhand trend round-up, no numbers",
-   "hook_structure": "Second-person scenario ('You wake up and...') with daily beats.",
-   "emotional_triggers": [
-    "suspense",
-    "what-would-you-do"
-   ],
-   "retention_techniques": [
-    "day counter",
-    "choices"
-   ],
-   "why_it_works": "Hypothesis: putting the viewer in the story drives 'I would...' comments.",
-   "adaptation_idea": "Second-person hook + on-screen counter."
-  },
-  {
-   "platform": "x/news (secondhand)",
-   "url": "https://www.azfamily.com/2026/08/14/theyll-go-anything-thats-green-goats-owner-speaks-up-after-viral-video-shows-animals-boarding-bus/",
-   "creator": "TriMet (via Gray News)",
-   "title": "Two pygmy goats board a Portland bus; TriMet clip passed 3 million views",
-   "views": null,
-   "category": "unbelievable true story",
-   "evidence_level": "text read",
-   "source_note": "views per article, not measured by us",
-   "hook_structure": "Animals doing a human routine (commuting).",
-   "emotional_triggers": [
-    "delight",
-    "absurdity"
-   ],
-   "retention_techniques": [
-    "official deadpan quotes as punchlines",
-    "happy-ending twist"
-   ],
-   "why_it_works": "Hypothesis: harmless absurd news with an official joking along is very shareable.",
-   "adaptation_idea": "TRUE STORY retold with verified quotes only."
-  },
-  {
-   "platform": "tiktok (secondhand)",
-   "url": "https://virlo.ai/trending/2026-12-02",
-   "creator": "multiple",
-   "title": "Spotify Wrapped 2026 is the top trending topic (Dec 2)",
-   "views": null,
-   "category": "relationship drama",
-   "evidence_level": "metadata only",
-   "source_note": "secondhand: virlo.ai topic velocity 333K views/hour (their number)",
-   "hook_structure": "Seasonal shared moment everybody is posting about.",
-   "emotional_triggers": [
-    "relatability",
-    "exposure/cringe"
-   ],
-   "retention_techniques": [
-    "reveal of what the stats 'expose'"
-   ],
-   "why_it_works": "Hypothesis: a timely shared ritual makes a fiction premise instantly relatable.",
-   "adaptation_idea": "Fiction: a Wrapped stat exposes something in a relationship, with a double twist."
   }
  ]
 }
