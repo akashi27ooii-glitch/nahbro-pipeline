@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-05",
+  "started": "2026-12-05T05:40:46.419008-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "3 guys broke out of Alcatraz with spoons and raincoats",
+      "voice": "cast: af_bella, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-05/2026-12-05_v1_morning.mp4",
+      "seconds": 55.6,
+      "preview": "logs/previews/2026-12-05_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-05/2026-12-05_v1_morning.mp4",
+      "scheduled_for": "2026-12-05T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b13ecb41a3bc28f858b0da6",
+          "status": "scheduled",
+          "dueAt": "2026-12-05T17:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b13ecb41a3bc28f858b0ded",
+          "status": "scheduled",
+          "dueAt": "2026-12-05T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "My Secret Santa won $500. Now he wants half.",
+      "voice": "cast: af_bella, af_heart, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-05/2026-12-05_v2_afternoon.mp4",
+      "seconds": 49.9,
+      "preview": "logs/previews/2026-12-05_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-05/2026-12-05_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-05T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b13eedd8376aa575d3a936e",
+          "status": "scheduled",
+          "dueAt": "2026-12-05T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b13eede87057e4ad9cae0a8",
+          "status": "scheduled",
+          "dueAt": "2026-12-05T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "I've faked a British accent at work for 2 years",
+      "voice": "cast: af_bella, af_heart, am_fenrir, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-05/2026-12-05_v3_evening.mp4",
+      "seconds": 46.1,
+      "preview": "logs/previews/2026-12-05_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-05/2026-12-05_v3_evening.mp4",
+      "scheduled_for": "2026-12-05T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b13f0d3290714f1531a4ab0",
+          "status": "scheduled",
+          "dueAt": "2026-12-06T01:30:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b13f0d41a3bc28f858db266",
+          "status": "scheduled",
+          "dueAt": "2026-12-06T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    }
+  ],
+  "errors": [],
+  "finished": "2026-12-05T06:09:08.632600-05:00"
+}
