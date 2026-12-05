@@ -1,0 +1,388 @@
+{
+ "concept": "alcatraz-spoons",
+ "viral_score": 75.3,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "unbelievable true story",
+ "structure": "cold-open claim -> tools escalate one by one -> the one left behind -> unsolved ending, comment choice",
+ "hook_style": "statement",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "3 guys broke out of Alcatraz with spoons and raincoats",
+ "caption": "June 1962. Spoons, fake heads and a raft made of raincoats. They were never found. Did they make it?",
+ "hashtags": "#truestory #alcatraz #history #escape #unsolved",
+ "sources": [
+  "https://www.fbi.gov/history/famous-cases/alcatraz-escape",
+  "https://www.history.com/articles/escape-from-alcatraz-june-11-1962",
+  "https://www.npr.org/2012/06/12/154766199/50-years-later-mystery-of-alcatraz-escape-endures"
+ ],
+ "highlight": [
+  "ALCATRAZ",
+  "SPOONS",
+  "HEADS",
+  "HAIR",
+  "FIFTY",
+  "RAINCOATS",
+  "NEVER",
+  "FOUND"
+ ],
+ "voice": "",
+ "roles": {},
+ "sentences": [
+  {
+   "text": "Three guys broke out of Alcatraz... using spoons.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "big": "ALCATRAZ",
+    "dez": null
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "June eleventh, nineteen sixty two. Frank Morris and two brothers, John and Clarence Anglin.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "JUNE 11, 1962",
+    "dez": null
+   }
+  },
+  {
+   "text": "Wait, the island prison? Nobody gets out of there.",
+   "speaker": "marcus",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_boyfriend",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Nobody gets out of there."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "They chipped out the air vents in their cells with sharpened spoons from the kitchen.",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_boyfriend",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "marcus_shocked",
+     "at": 0.6
+    },
+    "camera": "punch",
+    "big": "SPOONS",
+    "dez": null
+   }
+  },
+  {
+   "text": "Bro, I can't even open a jar.",
+   "speaker": "tash",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "tash_bestie",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I can't even open a jar."
+    },
+    "motion": "jump",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "But guards check the beds at night... so they built fake heads.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Painted heads with real human hair, tucked into their beds.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "shake",
+    "big": "REAL HAIR",
+    "dez": null
+   }
+  },
+  {
+   "text": "And it fooled the night guards.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "tash_bestie",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "tash_shocked",
+     "at": 0.5
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Then the water. So they gathered more than fifty raincoats... and made a raft.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "whip",
+    "big": "50+ RAINCOATS",
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, a raincoat boat?",
+   "speaker": "marcus",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "A raincoat BOAT?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "A fourth man was in on it. He couldn't get out of his cell in time.",
+   "speaker": "narrator",
+   "emotion": "sad",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "motion": "shiver",
+    "dez": null
+   }
+  },
+  {
+   "text": "The other three pushed off into the dark.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "Searchers found a paddle and a life vest.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🛟",
+      0.8,
+      0.3,
+      220
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "And the bodies?",
+   "speaker": "tash",
+   "emotion": "scared",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "And the bodies?"
+    },
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Never found.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "motion": "jump",
+    "camera": "punch",
+    "big": "NEVER FOUND",
+    "dez": null
+   }
+  },
+  {
+   "text": "Nobody ever proved they died. So... did three guys with spoons beat Alcatraz?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "tash_shocked",
+      0.25,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.5,
+      1.0
+     ],
+     [
+      "marcus_shocked",
+      0.75,
+      1.0
+     ]
+    ],
+    "stamp": "DID THEY MAKE IT?",
+    "dez": null
+   }
+  }
+ ]
+}

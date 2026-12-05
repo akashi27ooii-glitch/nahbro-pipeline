@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-05",
+ "concepts": [
+  {
+   "slug": "alcatraz-spoons",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "Three inmates escape Alcatraz in 1962 with sharpened spoons, dummy heads made with real hair and a raft of 50+ raincoats, and were never found.",
+   "hook": "Three guys broke out of Alcatraz using spoons.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/TH9y-71K75g: research 2026-12-05 rank 2 (3744x outlier) - list the absurd tools as escalating beats (structure only, facts verified ourselves)"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 9,
+    "relatability": 5,
+    "originality": 6,
+    "retention": 8,
+    "shareability": 7,
+    "comments": 8,
+    "visual": 8,
+    "audience": 7
+   },
+   "why": "Measured outlier topic, concrete visual objects, unsolved ending drives 'they made it / they drowned' comments; well-known story lowers originality.",
+   "viral_score": 75.3,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?"
+   ],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "emu-war",
+   "label": "FACTS",
+   "category": "crazy facts",
+   "logline": "Australia sent soldiers with machine guns against 20,000 emus in 1932, and the emus were called the winners.",
+   "hook": "Australia went to war with birds. The birds won.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/DnD3DVyNiAs: research 2026-12-05 rank 9 and 2026-12-04 rank 6 - institution vs animals (structure only)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 6,
+    "relatability": 4,
+    "originality": 4,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 8,
+    "audience": 7
+   },
+   "why": "Funny and verified, but heavily memed already, so many viewers know the ending.",
+   "viral_score": 63.4,
+   "weaknesses": [
+    "relatability 4/10: Has the viewer lived, feared or seen this situation?",
+    "originality 4/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "secret-santa-scratcher",
+   "label": "FICTION",
+   "category": "who's right",
+   "logline": "At the office Secret Santa, a guy gifts a two-dollar scratch ticket under a $25 limit; it wins $500 and now he wants half.",
+   "hook": "My coworker gave me a two dollar Secret Santa gift. Now he wants half of it back.",
+   "inspired_by": [
+    "https://virlo.ai/trends/2026-12: 'POV: you're the villain' reversal (secondhand)",
+    "AITA 50/50 split stories (cakegate pattern, https://www.dailydot.com/unclick/reddit-cakegate-discourse/): small domestic dispute where both sides have a point (structure only)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 9,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 10,
+    "visual": 7,
+    "audience": 7
+   },
+   "why": "Seasonal (gift exchanges this month), money + fairness splits viewers, ending is a genuine who's-right.",
+   "viral_score": 78.6,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "fake-accent-job",
+   "label": "FICTION",
+   "category": "funny confession",
+   "logline": "A guy fakes a British accent in a job interview, keeps it up for two years, gets transferred to London and meets a boss who is faking it too.",
+   "hook": "I've been faking a British accent at work for two years.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/c9MmJhfF2mY: research 2026-12-05 rank 21 - harmless confession that keeps getting worse (structure only)"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 6,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 7,
+    "audience": 7
+   },
+   "why": "Confession that escalates every beat with a double twist; voice acting can play the bad accent.",
+   "viral_score": 75.9,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "cheating-allowed-final",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "A teacher says cheating is allowed on the final; the whole class copies the top student, who saw it coming.",
+   "hook": "Our teacher said cheating was allowed on the final.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/NC0BwJjdyEU: research 2026-12-05 rank 16 - rule-breaks-expectation premise (structure only; school setting, no relationship content)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 4,
+    "retention": 7,
+    "shareability": 6,
+    "comments": 6,
+    "visual": 6,
+    "audience": 6
+   },
+   "why": "Same premise as a current outlier, so too close to theirs; originality low.",
+   "viral_score": 66.8,
+   "weaknesses": [
+    "originality 4/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "goats-take-the-bus",
+   "label": "TRUE STORY",
+   "category": "funny situation",
+   "logline": "Two escaped goats board a Portland city bus (Aug 2026).",
+   "hook": "Two goats tried to take the city bus to work.",
+   "inspired_by": [
+    "unselected concept from 2026-12-04 (KPTV/Gray News coverage)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 6,
+    "relatability": 6,
+    "originality": 6,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 5,
+    "visual": 7,
+    "audience": 6
+   },
+   "why": "Cute but short, news is months old, weak comment hook.",
+   "viral_score": 63.5,
+   "weaknesses": [
+    "comments 5/10: Does it make people pick a side, confess, or correct it?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "group-chat-vote",
+   "label": "FICTION",
+   "category": "internet drama",
+   "logline": "A friend group votes in the chat on whether to uninvite one member from the trip, forgetting she's in the chat.",
+   "hook": "We voted to kick her off the trip. In the group chat. She was in the group chat.",
+   "inspired_by": [
+    "ThreadTalk AITA friendship shorts (research 2026-12-05 ranks 5, 23): friend-group conflict (structure only)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 5,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 7,
+    "visual": 6,
+    "audience": 6
+   },
+   "why": "Relatable cringe, but the wrong-chat reveal is familiar and close to our Dec 2 premise.",
+   "viral_score": 67.1,
+   "weaknesses": [
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.4,
+  "emotion": 1.1,
+  "curiosity": 1.2,
+  "relatability": 1.0,
+  "originality": 0.8,
+  "retention": 1.2,
+  "shareability": 1.0,
+  "comments": 1.0,
+  "visual": 0.7,
+  "audience": 0.6
+ }
+}

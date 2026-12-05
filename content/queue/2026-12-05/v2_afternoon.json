@@ -1,0 +1,393 @@
+{
+ "concept": "secret-santa-scratcher",
+ "viral_score": 78.6,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "who's right",
+ "structure": "petty gift -> petty reaction -> jackpot -> claim on the prize -> third party claims it too -> choose who gets it",
+ "hook_style": "confession",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "My Secret Santa won $500. Now he wants half.",
+ "caption": "Twenty five dollar limit. Two dollar gift. Five hundred dollar problem. Who gets the money? (Fictional story)",
+ "hashtags": "#secretsanta #storytime #whosright #office #plottwist",
+ "sources": [],
+ "highlight": [
+  "TWO",
+  "DOLLAR",
+  "HALF",
+  "FIVE",
+  "HUNDRED",
+  "WE",
+  "GIFT",
+  "HR"
+ ],
+ "voice": "",
+ "roles": {},
+ "sentences": [
+  {
+   "text": "My coworker gave me a two dollar Secret Santa gift... and now he wants half of it back.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "marcus_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "punch",
+    "big": "$2 GIFT",
+    "dez": null
+   }
+  },
+  {
+   "text": "The limit was twenty five dollars. I got Marcus wireless earbuds.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "big": "$25 LIMIT",
+    "dez": null
+   }
+  },
+  {
+   "text": "Marcus hands me... one scratch ticket.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "marcus_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🎟️",
+      0.5,
+      0.32,
+      240
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "It's the thought that counts, bro.",
+   "speaker": "marcus",
+   "emotion": "smug",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "marcus_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "It's the thought that counts."
+    },
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Two dollars? Nah, that's crazy.",
+   "speaker": "tash",
+   "emotion": "disgusted",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "tash_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "bubble": {
+     "who": 0,
+     "text": "Two dollars? Nah."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So I scratch it right there at my desk, just to be petty.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "First number matches... second number matches...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Five hundred dollars!",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "marcus_shocked",
+     "at": 0.4
+    },
+    "motion": "jump",
+    "camera": "punch",
+    "big": "$500",
+    "dez": null
+   }
+  },
+  {
+   "text": "Yo! WE won!",
+   "speaker": "marcus",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "marcus_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "WE won!"
+    },
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "We?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_boyfriend",
+      0.7,
+      1.0
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "I picked the ticket. That's my luck, bro.",
+   "speaker": "marcus",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I picked it. My luck."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Oh, so now it's a team effort?",
+   "speaker": "tash",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "tash_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "It was a gift! Gifts don't come with a profit split!",
+   "speaker": "narrator",
+   "emotion": "angry",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "shake",
+    "big": "NO SPLIT",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then Kayla from HR walks over...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_main",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "shocked"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Gifts over the limit go to the office party fund.",
+   "speaker": "kayla",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Over the limit = party fund."
+    },
+    "swap": {
+     "index": 1,
+     "to": "marcus_angry",
+     "at": 0.6
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So who gets the five hundred? Me, Marcus... or the party?",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "marcus_angry",
+      0.25,
+      1.0
+     ],
+     [
+      "dez_shocked",
+      0.5,
+      1.0
+     ],
+     [
+      "kayla_smug",
+      0.75,
+      1.0
+     ]
+    ],
+    "stamp": "WHO GETS IT?",
+    "dez": null
+   }
+  }
+ ]
+}

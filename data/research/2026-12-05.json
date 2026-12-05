@@ -31,7 +31,12 @@
     "tags": [],
     "duration": "PT1M37S"
    },
-   "rank": 1
+   "rank": 1,
+   "hook_structure": "Title names a famous concept + emotional emoji ('Psychological Horror Hidden Inside'): promises a dark secret behind a known word.",
+   "emotional_triggers": "dread, curiosity",
+   "retention_techniques": "hidden-meaning reveal; title implies a payoff held to the end",
+   "why_it_works": "Hypothesis: 'hidden horror inside a familiar thing' framing; 285x the creator's median on metadata only.",
+   "adaptation_idea": "Take a familiar place/object and reveal one unsettling real mechanism behind it (structure only)."
   },
   {
    "platform": "youtube",
@@ -93,7 +98,12 @@
     ],
     "duration": "PT1M8S"
    },
-   "rank": 3
+   "rank": 3,
+   "hook_structure": "Concrete absurd tools in the title (spoons, dummy heads, raincoats) instead of a general claim.",
+   "emotional_triggers": "awe, underdog admiration, mystery",
+   "retention_techniques": "list of improbable tools as escalating beats; unresolved ending",
+   "why_it_works": "Hypothesis: specific, visual, low-tech objects against a 'maximum security' system create contrast; 3744x outlier on metadata only.",
+   "adaptation_idea": "True underdog-vs-system story told through the objects, ending on the unsolved question (verify facts ourselves)."
   },
   {
    "platform": "youtube",
@@ -132,7 +142,12 @@
     ],
     "duration": "PT35S"
    },
-   "rank": 4
+   "rank": 4,
+   "hook_structure": "Compilation of Roblox-style animated 'real life stories'.",
+   "emotional_triggers": "shock, humor",
+   "retention_techniques": "fast animated storytime, character dialogue",
+   "why_it_works": "Hypothesis: the blocky animated storytime format keeps pulling views even for small channels.",
+   "adaptation_idea": "Keep our 3D blocky look with characters saying their own lines."
   },
   {
    "platform": "youtube",
@@ -171,7 +186,12 @@
     ],
     "duration": "PT31S"
    },
-   "rank": 5
+   "rank": 5,
+   "hook_structure": "Reversal promised in the title: power move that backfires ('He forgot who paid for it').",
+   "emotional_triggers": "righteous anger, satisfaction",
+   "retention_techniques": "setup of arrogance -> reveal of who holds the real power",
+   "why_it_works": "Hypothesis: comeuppance title gives the ending away but viewers stay to see it land.",
+   "adaptation_idea": "Fiction where the person with the obvious power doesn't have it; reveal late."
   },
   {
    "platform": "youtube",
@@ -334,7 +354,12 @@
     "tags": [],
     "duration": "PT43S"
    },
-   "rank": 10
+   "rank": 10,
+   "hook_structure": "'The war a country lost to birds' contradiction headline.",
+   "emotional_triggers": "disbelief, humor",
+   "retention_techniques": "absurd official response escalating",
+   "why_it_works": "Hypothesis: institution humiliated by animals is a repeatable true-story shape (also seen in yesterday's research).",
+   "adaptation_idea": "Emu War told through verified quotes and numbers, deadpan."
   },
   {
    "platform": "youtube",
@@ -363,7 +388,12 @@
     ],
     "duration": "PT1M26S"
    },
-   "rank": 11
+   "rank": 11,
+   "hook_structure": "First-person confession with a twist in the premise (zero calories that weren't).",
+   "emotional_triggers": "cringe, humor",
+   "retention_techniques": "confession that gets worse",
+   "why_it_works": "Hypothesis: self-own confessions invite 'that's you' shares.",
+   "adaptation_idea": "Confession that escalates and ends with a second self-own."
   },
   {
    "platform": "youtube",
@@ -502,7 +532,12 @@
     "tags": [],
     "duration": "PT59S"
    },
-   "rank": 16
+   "rank": 16,
+   "hook_structure": "'They called him crazy for X' underdog-inventor title.",
+   "emotional_triggers": "vindication, curiosity",
+   "retention_techniques": "mocked -> proven right arc",
+   "why_it_works": "Hypothesis: ridicule-then-vindication arc with an everyday object payoff.",
+   "adaptation_idea": "Use the mocked-then-right arc for a different, verified story."
   },
   {
    "platform": "youtube",
@@ -525,7 +560,12 @@
     "tags": [],
     "duration": "PT31S"
    },
-   "rank": 17
+   "rank": 17,
+   "hook_structure": "A rule that breaks expectations ('exam where cheating is allowed').",
+   "emotional_triggers": "curiosity, humor",
+   "retention_techniques": "world-rule premise then abuse of the rule",
+   "why_it_works": "Hypothesis: 'what if X was allowed' premise invites viewers to imagine their own move.",
+   "adaptation_idea": "World-rule premise with a twist on who exploits it."
   },
   {
    "platform": "youtube",
@@ -666,7 +706,12 @@
     ],
     "duration": "PT2M18S"
    },
-   "rank": 22
+   "rank": 22,
+   "hook_structure": "Funny confession framing a mundane loyalty as a relationship ('I cheated on my barber').",
+   "emotional_triggers": "humor, relatability",
+   "retention_techniques": "relationship language applied to an everyday situation",
+   "why_it_works": "Hypothesis: cheating vocabulary in a harmless context gets the click without real drama.",
+   "adaptation_idea": "Everyday confession told like a scandal that keeps getting worse."
   },
   {
    "platform": "youtube",
@@ -803,7 +848,12 @@
     "tags": [],
     "duration": "PT46S"
    },
-   "rank": 27
+   "rank": 27,
+   "hook_structure": "Everyday mystery question ('Why ice cream samples are so tiny').",
+   "emotional_triggers": "curiosity, humor",
+   "retention_techniques": "animated explainer with a comedic answer",
+   "why_it_works": "Hypothesis: tiny everyday mysteries are relatable and quick.",
+   "adaptation_idea": "Everyday-situation question with a comic escalation."
   },
   {
    "platform": "youtube",
@@ -4421,6 +4471,32 @@
     "duration": "PT11S"
    },
    "rank": 146
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.socialpilot.co/blog/tiktok-trends",
+   "creator": "SocialPilot (round-up)",
+   "title": "December 1-10, 2026 trends: 'the deadpan story', In This Town stories (Rising)",
+   "evidence_level": "secondhand",
+   "views": null,
+   "hook_structure": "'In this town...' world-rule opener told deadpan",
+   "emotional_triggers": "absurdity, humor",
+   "retention_techniques": "rule -> consequences escalating, deadpan delivery",
+   "why_it_works": "Hypothesis (secondhand): deadpan delivery of an absurd premise is this week's dominant pattern; Virlo lists the related 'In this town' sound as fading since Nov 13, so sources disagree.",
+   "adaptation_idea": "Deadpan narrator beats before the loud line; we already used 'In this town' on Dec 4, so don't repeat the opener."
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": "Virlo (tracker)",
+   "title": "58 December trends from 27,935 TikTok/IG videos; top: 'My moon my man' couple montage (3,718 videos, peaking); 'POV: You're the Villain But...' listed",
+   "evidence_level": "secondhand",
+   "views": null,
+   "hook_structure": "POV / couple formats dominate",
+   "emotional_triggers": "romance, villain-reversal",
+   "retention_techniques": "POV framing",
+   "why_it_works": "Hypothesis (secondhand): villain-POV reversal fits who's-right stories.",
+   "adaptation_idea": "Who's-right story where the narrator might be the villain."
   }
  ]
 }

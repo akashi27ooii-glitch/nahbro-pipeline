@@ -1,0 +1,402 @@
+{
+ "concept": "fake-accent-job",
+ "viral_score": 75.9,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "funny confession",
+ "structure": "confession -> how it started -> it keeps getting worse -> forced to prove it -> mirror twist -> keep the secret?",
+ "hook_style": "confession",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "I've faked a British accent at work for 2 years",
+ "caption": "It started with one 'cheers' in a job interview. It did not stay small. Snitch or keep the secret? (Fictional story)",
+ "hashtags": "#storytime #confession #funny #worklife #plottwist",
+ "sources": [],
+ "roles": {
+  "marcus": "bully"
+ },
+ "highlight": [
+  "BRITISH",
+  "TWO",
+  "YEARS",
+  "CHEERS",
+  "LONDON",
+  "PASSPORT",
+  "OHIO",
+  "SIX"
+ ],
+ "voice": "",
+ "sentences": [
+  {
+   "text": "I've been faking a British accent at work for two years.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "big": "2 YEARS",
+    "dez": null
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "The job interview was going so bad, I panicked... and said cheers.",
+   "speaker": "narrator",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kayla_main",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "shiver",
+    "dez": null
+   }
+  },
+  {
+   "text": "Ooh! Where are you from?",
+   "speaker": "kayla",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kayla_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Ooh! Where are you from?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "I said London. I have never been on a plane.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "big": "LONDON",
+    "dez": null
+   }
+  },
+  {
+   "text": "Got the job on the spot.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kayla_main",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Two years of saying brilliant to everything.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, he said brilliant during a fire drill.",
+   "speaker": "tash",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "He said BRILLIANT. At a fire drill."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Then my boss calls me in... with great news.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kayla_main",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "We're sending you to the London office!",
+   "speaker": "kayla",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kayla_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "dez_shocked",
+     "at": 0.5
+    },
+    "camera": "punch",
+    "bubble": {
+     "who": 0,
+     "text": "You're going to LONDON!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Bro. I didn't even have a passport.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "motion": "jump",
+    "camera": "shake",
+    "big": "NO PASSPORT",
+    "dez": null
+   }
+  },
+  {
+   "text": "So I land in London, sweating, and meet my new boss.",
+   "speaker": "narrator",
+   "emotion": "scared",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "whip",
+    "dez": null
+   }
+  },
+  {
+   "text": "Alright, mate? Welcome to London.",
+   "speaker": "marcus",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "marcus_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "bubble": {
+     "who": 0,
+     "text": "Alright, mate?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Wait... his accent is worse than mine.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "marcus_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Please don't tell them. I'm from Ohio.",
+   "speaker": "marcus",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "marcus_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "marcus_shocked",
+     "at": 0.3
+    },
+    "camera": "punch",
+    "bubble": {
+     "who": 0,
+     "text": "I'm from OHIO."
+    },
+    "big": "OHIO",
+    "dez": null
+   }
+  },
+  {
+   "text": "He's been faking it for six years.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "marcus_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "6 YEARS",
+    "dez": null
+   }
+  },
+  {
+   "text": "So do I snitch on my boss... or say cheers for the rest of my life?",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "marcus_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "SNITCH OR CHEERS?",
+    "dez": null
+   }
+  }
+ ]
+}
