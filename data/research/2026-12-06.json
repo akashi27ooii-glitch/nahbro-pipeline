@@ -31,7 +31,12 @@
     "tags": [],
     "duration": "PT1M37S"
    },
-   "rank": 1
+   "rank": 1,
+   "hook_structure": "'Psychological horror hidden inside' + a named real object: dark-secret reveal about a real building",
+   "emotional_triggers": "dread, awe, 'being watched' paranoia",
+   "retention_techniques": "title promises a hidden secret; description tags suggest a 1-guard-controls-1000 number hook",
+   "why_it_works": "Hypothesis (metadata only, nothing watched): real-place + psychological twist + huge number claim; 508x creator median suggests the topic (surveillance prison) broke out, not the channel.",
+   "adaptation_idea": "True-story/facts about the man behind the idea with an ironic loop ending (Bentham's own body now on permanent display, watched forever); verify everything ourselves."
   },
   {
    "platform": "youtube",
@@ -54,7 +59,12 @@
     "tags": [],
     "duration": "PT42S"
    },
-   "rank": 2
+   "rank": 2,
+   "hook_structure": "mystery-voice premise: 'The secret voice that warned a soldier'",
+   "emotional_triggers": "awe, eeriness",
+   "retention_techniques": "unexplained-event setup with the answer held to the end",
+   "why_it_works": "Hypothesis (metadata only, nothing watched): unexplained-warning stories hold viewers for the explanation.",
+   "adaptation_idea": "Hold the explanation of a strange true event until the final line."
   },
   {
    "platform": "youtube",
@@ -266,7 +276,12 @@
     ],
     "duration": "PT1M7S"
    },
-   "rank": 8
+   "rank": 8,
+   "hook_structure": "lifelong-rule-broken: 'My mom has NEVER reached three... until today'",
+   "emotional_triggers": "nostalgia, dread, humor",
+   "retention_techniques": "universal childhood memory + 'until today' forces the viewer to wait for what happens at three",
+   "why_it_works": "Hypothesis (metadata only, nothing watched): everyone knows the countdown; the 'until today' breaks a pattern the viewer has lived.",
+   "adaptation_idea": "Family funny-situation where a lifelong household rule finally triggers and the consequence is absurd; don't use the mom countdown itself."
   },
   {
    "platform": "youtube",
@@ -335,7 +350,12 @@
     "tags": [],
     "duration": "PT1M31S"
    },
-   "rank": 11
+   "rank": 11,
+   "hook_structure": "absurd-literal premise: 'My shadow quit and opened a business'",
+   "emotional_triggers": "absurdity, humor",
+   "retention_techniques": "impossible premise played straight, escalation of how far it goes",
+   "why_it_works": "Hypothesis (metadata only, nothing watched): one-line impossible premise is instantly clear and shareable; 19x median.",
+   "adaptation_idea": "Absurd literal premise told deadpan (e.g. a sign from the universe that is far too literal)."
   },
   {
    "platform": "youtube",
@@ -450,7 +470,12 @@
     "tags": [],
     "duration": "PT49S"
    },
-   "rank": 16
+   "rank": 16,
+   "hook_structure": "extreme reaction claim: 'I turned my house into a fortress to escape my crazy ex'",
+   "emotional_triggers": "fear, humor, relationship drama",
+   "retention_techniques": "escalating defenses, each one shown",
+   "why_it_works": "Hypothesis (metadata only, nothing watched): escalation list with a visual for each step in 3D animation; 9.6x median.",
+   "adaptation_idea": "Relationship story where each item in a gift is an escalating reveal (structure only)."
   },
   {
    "platform": "youtube",
@@ -682,7 +707,12 @@
     ],
     "duration": "PT1M27S"
    },
-   "rank": 23
+   "rank": 23,
+   "hook_structure": "'What if' role-reversal premise",
+   "emotional_triggers": "humor, debate",
+   "retention_techniques": "hypothetical world with consequences",
+   "why_it_works": "Hypothesis (metadata only, nothing watched): gender-debate premises drive comments; 9.6x median.",
+   "adaptation_idea": "Use a who's-right everyday debate ending rather than a gender premise."
   },
   {
    "platform": "youtube",
@@ -770,7 +800,12 @@
     ],
     "duration": "PT1M6S"
    },
-   "rank": 26
+   "rank": 26,
+   "hook_structure": "cold-open mystery: 'He asked to borrow one at a party. The music stopped.'",
+   "emotional_triggers": "curiosity, cringe",
+   "retention_techniques": "withholds the object ('one') so viewers stay to learn what it was",
+   "why_it_works": "Hypothesis (metadata only, nothing watched): deliberately vague noun in the title creates a curiosity gap; 7.9x median.",
+   "adaptation_idea": "Hook that withholds the key object until mid-video."
   },
   {
    "platform": "youtube",
@@ -796,7 +831,12 @@
     ],
     "duration": "PT1M3S"
    },
-   "rank": 27
+   "rank": 27,
+   "hook_structure": "brag hook: 'How I got everyone into the concert for FREE'",
+   "emotional_triggers": "admiration, humor, rule-breaking",
+   "retention_techniques": "step-by-step scheme with a payoff",
+   "why_it_works": "Hypothesis (metadata only, nothing watched): scheme stories make viewers want the trick; 3D animated, 7.95x median.",
+   "adaptation_idea": "Scheme that backfires in a funny situation."
   },
   {
    "platform": "youtube",
@@ -4291,6 +4331,45 @@
     "duration": "PT11S"
    },
    "rank": 143
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.socialpilot.co/blog/tiktok-trends",
+   "creator": "SocialPilot (round-up, Dec 1 2026)",
+   "title": "Dec 1-10 TikTok trends: 'brr basket' winter gift basket (#burrbasket 39.5K videos); 'In this town' deadpan stories; 'wait let me wipe the lens' reveal",
+   "evidence_level": "secondhand",
+   "views": null,
+   "hook_structure": "gift-reveal: item-by-item packing then handover",
+   "emotional_triggers": "warmth, anticipation",
+   "retention_techniques": "one item per beat, reveal at the end",
+   "why_it_works": "Hypothesis (secondhand): seasonal gifting format, each item is a mini-reveal.",
+   "adaptation_idea": "Relationship story where a winter gift basket's items are revealed one by one and each reveal gets worse/better (twist)."
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.socialpilot.co/blog/instagram-reels-trends",
+   "creator": "SocialPilot (round-up, Dec 1 2026)",
+   "title": "Dec 2-10 Reels templates: 'Give Me a Sign' (89K Reels, peak); 'Comment December to manifest' (1.1M)",
+   "evidence_level": "secondhand",
+   "views": null,
+   "hook_structure": "ask for a sign -> answer appears on screen",
+   "emotional_triggers": "hope, humor",
+   "retention_techniques": "setup question, on-screen answer payoff",
+   "why_it_works": "Hypothesis (secondhand): simple question/answer reveal; comment prompts drive engagement.",
+   "adaptation_idea": "Funny situation where someone asks the universe for a sign and gets increasingly absurd literal signs."
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": "Virlo (tracker, updated Dec 6 2026)",
+   "title": "67 December trends from 31,691 TikTok/IG videos; 'In this town' fading; 'POV: You're the Villain But...' and 'Report to the North Pole for work' listed",
+   "evidence_level": "secondhand",
+   "views": null,
+   "hook_structure": "POV / villain reversal; holiday workplace POV",
+   "emotional_triggers": "humor, self-recognition",
+   "retention_techniques": "POV framing",
+   "why_it_works": "Hypothesis (secondhand): holiday framing is everywhere; 'In this town' is fading so avoid it.",
+   "adaptation_idea": "December-themed stories; who's-right where the narrator might be the villain."
   }
  ]
 }

@@ -1,0 +1,216 @@
+{
+ "date": "2026-12-06",
+ "concepts": [
+  {
+   "slug": "gavle-goat-arson",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "Since 1966 a Swedish town builds a giant straw Christmas goat and people keep burning it: the first one on New Year's Eve 1966, an American tourist in 2001 who thought it was legal, a Santa and a gingerbread man with burning arrows in 2005.",
+   "hook": "Every Christmas, a town in Sweden builds a giant goat... and every Christmas, someone tries to burn it.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/TH9y-71K75g: research 12-05/12-06 outlier (958x) - escalating absurd-detail list for a true story (structure only)",
+    "https://www.socialpilot.co/blog/tiktok-trends: December holiday moments dominate the week (secondhand)"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 6,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 8,
+    "audience": 7
+   },
+   "why": "Seasonal right now (the goat is up this month), absurd escalating attackers, 'whose side are you on: goat or arsonists' comments; fully verifiable.",
+   "viral_score": 77.7,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "bentham-watched-forever",
+   "label": "FACTS",
+   "category": "crazy facts",
+   "logline": "The man who designed the prison where you never know if you're being watched is now sitting in a glass case at a London university, watched every day; students once stole his head.",
+   "hook": "The guy who invented the creepiest prison ever is still sitting in a glass box in London.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/_ihghltSrZc: research 12-06 rank 1 (508x outlier, 5.4M views) - panopticon topic; we take the man behind it, not their angle"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 9,
+    "relatability": 4,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 7,
+    "visual": 6,
+    "audience": 6
+   },
+   "why": "Rides the measured panopticon outlier with an ironic loop; second source for some details still thin, relatability low.",
+   "viral_score": 70.9,
+   "weaknesses": [
+    "relatability 4/10: Has the viewer lived, feared or seen this situation?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "brr-basket-receipts",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "Her boyfriend makes her a cute winter 'brr basket'; item by item she realizes every single thing in it is stuff she lent him, then the last item is his ex's scarf, then the twist: his roommate packed it.",
+   "hook": "My boyfriend made me a winter gift basket, and I already own everything in it.",
+   "inspired_by": [
+    "https://www.socialpilot.co/blog/tiktok-trends: 'brr basket' trend (#burrbasket 39.5K videos, secondhand) - item-by-item reveal structure",
+    "https://www.youtube.com/shorts/hvCi5fiiBPY: escalating items, each one a visual beat (structure only)"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 8,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 9,
+    "comments": 8,
+    "visual": 8,
+    "audience": 8
+   },
+   "why": "Trending format turned into drama, every item is a reveal, very shareable 'this is you' energy.",
+   "viral_score": 82.4,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "universe-sign",
+   "label": "FICTION",
+   "category": "funny situation",
+   "logline": "He asks the universe for a sign whether to text his ex; the signs get absurdly literal (a billboard, a fortune cookie, his ex's own mom), then the final sign: she texts him first... to ask for her hoodie back.",
+   "hook": "I asked the universe for a sign and it straight-up sent me a billboard.",
+   "inspired_by": [
+    "https://www.socialpilot.co/blog/instagram-reels-trends: 'Give Me a Sign' Reels template (89K, secondhand) - ask then answer appears",
+    "https://www.youtube.com/shorts/ROJnQduihS8: absurd literal premise played straight (19x median)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 8,
+    "audience": 7
+   },
+   "why": "Absurd escalation with a relatable core (texting your ex); the deflating twist ending is comment bait.",
+   "viral_score": 76.5,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "lobster-split",
+   "label": "FICTION",
+   "category": "who's right",
+   "logline": "Group dinner: one friend orders lobster and three cocktails, then says 'let's just split it evenly'; the narrator only had water, and pays exactly for what he ate... in coins.",
+   "hook": "My friend ordered a lobster, then said let's split the bill evenly.",
+   "inspired_by": [
+    "https://virlo.ai/trends/2026-12: 'He wanna pay full price' / villain-POV trends (secondhand) - who's-right ending"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 7,
+    "curiosity": 6,
+    "relatability": 9,
+    "originality": 5,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 7,
+    "audience": 7
+   },
+   "why": "Hugely relatable debate but a saturated premise; low originality.",
+   "viral_score": 72.2,
+   "weaknesses": [
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "house-rule-triggered",
+   "label": "FICTION",
+   "category": "funny confession",
+   "logline": "For 20 years Dad said 'if you break the TV, you're moving out'; today I broke the TV, and Dad actually had a moving truck booked... for himself.",
+   "hook": "My dad warned me for twenty years. Today it finally happened.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/tT1INWLi8EU: 'never... until today' lifelong-rule-broken structure (22x median), not its premise"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 6,
+    "audience": 7
+   },
+   "why": "Proven 'until today' tension, but premise close to the source and payoff is weaker.",
+   "viral_score": 70.0,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "concert-sneak-backfire",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "He sneaks his whole friend group into a sold-out concert through the staff door, and ends up handed a mic on stage as the 'replacement opener'.",
+   "hook": "I snuck six people into a sold-out concert, and somehow I ended up on stage.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/nRkW76g9MPw: scheme story structure (7.95x median)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 6,
+    "originality": 6,
+    "retention": 8,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 7,
+    "audience": 6
+   },
+   "why": "Fun escalation but needs a concert set we don't have; ending less comment-worthy.",
+   "viral_score": 70.4,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.4,
+  "emotion": 1.1,
+  "curiosity": 1.2,
+  "relatability": 1.0,
+  "originality": 0.8,
+  "retention": 1.2,
+  "shareability": 1.0,
+  "comments": 1.0,
+  "visual": 0.7,
+  "audience": 0.6
+ }
+}

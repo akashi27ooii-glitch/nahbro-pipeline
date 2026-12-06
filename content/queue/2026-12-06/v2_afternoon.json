@@ -1,0 +1,380 @@
+{
+ "concept": "brr-basket-receipts",
+ "viral_score": 82.4,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "voice": "",
+ "roles": {},
+ "structure": "cold-open contradiction -> item-by-item reveal (each worse) -> suspicious item -> calm reveal -> panic -> gift or warning?",
+ "hook_style": "confession",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "My girlfriend's winter gift basket was full of MY stuff",
+ "caption": "Item 1: my socks. Item 2: my mug. Item 3... Gift or warning? (Fictional story)",
+ "hashtags": "#storytime #brrbasket #relationships #plottwist #christmas",
+ "sources": [],
+ "highlight": [
+  "MY",
+  "SOCKS",
+  "MUG",
+  "HOODIE",
+  "EX",
+  "COUSIN",
+  "WARNING"
+ ],
+ "sentences": [
+  {
+   "text": "My girlfriend made me a winter gift basket... and I already own everything in it.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🧺",
+      0.5,
+      0.3,
+      300
+     ]
+    ],
+    "camera": "punch",
+    "big": "BRR BASKET",
+    "dez": null
+   }
+  },
+  {
+   "text": "Kayla's been watching brr basket videos all week, so I'm hyped.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_main",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": null
+   }
+  },
+  {
+   "text": "Open it, babe! I packed it myself!",
+   "speaker": "kayla",
+   "emotion": "excited",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_main",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Open it, babe!"
+    },
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Item one. Fuzzy socks... with my name written on the tag.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "emoji": [
+     [
+      "🧦",
+      0.5,
+      0.3,
+      280
+     ]
+    ],
+    "big": "ITEM 1",
+    "flags": 1,
+    "dez": null
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "They were in my drawer. Finders keepers.",
+   "speaker": "kayla",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Finders keepers."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Item two. Hot chocolate... in my own mug.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "☕",
+      0.5,
+      0.3,
+      280
+     ]
+    ],
+    "camera": "push",
+    "big": "ITEM 2",
+    "flags": 2,
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "I've been looking for that mug since October!",
+   "speaker": "narrator",
+   "emotion": "angry",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "shake",
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, it's called recycling, babe.",
+   "speaker": "kayla",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "It's called recycling."
+    },
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Back at her place, item three... a gray hoodie.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "big": "ITEM 3",
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Bro... that's the hoodie my EX stole two years ago!",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "dez_shocked",
+     "at": 0.4
+    },
+    "camera": "punch",
+    "big": "MY EX?!",
+    "flags": 3,
+    "dez": null
+   }
+  },
+  {
+   "text": "So how does my girlfriend have it?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "Oh, Jess? She's my cousin.",
+   "speaker": "kayla",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kayla_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Jess is my cousin."
+    },
+    "camera": "push",
+    "dez": "shocked"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Your COUSIN?!",
+   "speaker": "narrator",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "jump",
+    "camera": "punch",
+    "big": "COUSIN?!",
+    "dez": null
+   }
+  },
+  {
+   "text": "Yep. She says merry Christmas.",
+   "speaker": "kayla",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kayla_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "She says merry Christmas."
+    },
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "So is this basket a gift... or a warning? Keep her, or run?",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "GIFT OR WARNING?",
+    "dez": null
+   }
+  }
+ ]
+}

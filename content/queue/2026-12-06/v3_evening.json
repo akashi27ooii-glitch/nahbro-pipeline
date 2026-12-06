@@ -1,0 +1,436 @@
+{
+ "concept": "universe-sign",
+ "viral_score": 76.5,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "funny situation",
+ "voice": "",
+ "roles": {},
+ "structure": "absurd claim -> late-night ask -> signs escalate (billboard, fortune cookie, her mom) -> he texts -> deflating reply -> sign or troll?",
+ "hook_style": "statement",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "I asked the universe for a sign. It sent a billboard.",
+ "caption": "Billboard. Fortune cookie. Her MOM. Then I finally texted her... (Fictional story) Sign or troll?",
+ "hashtags": "#storytime #funny #texttheex #plottwist #relatable",
+ "sources": [],
+ "highlight": [
+  "SIGN",
+  "BILLBOARD",
+  "TEXT",
+  "HER",
+  "CONTACTS",
+  "MOM",
+  "WHO"
+ ],
+ "sentences": [
+  {
+   "text": "I asked the universe for one sign... and it sent me a billboard.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "punch",
+    "big": "A SIGN",
+    "dez": null
+   }
+  },
+  {
+   "text": "Three months after the breakup, I'm staring at Tash's number at two in the morning.",
+   "speaker": "narrator",
+   "emotion": "sad",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "📱",
+      0.5,
+      0.3,
+      240
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "So I whisper, universe, if I should text her... give me a sign.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Next morning I walk outside, look up...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_boyfriend",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "A giant billboard that literally says TEXT HER!",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_boyfriend",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "dez_shocked",
+     "at": 0.3
+    },
+    "motion": "jump",
+    "big": "TEXT HER",
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, bro, that's a phone company ad.",
+   "speaker": "marcus",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "marcus_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "That's an ad, bro."
+    },
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Could be a coincidence, bro.",
+   "speaker": "marcus",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "marcus_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Coincidence."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So at lunch, I crack open a fortune cookie...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🥠",
+      0.5,
+      0.3,
+      260
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Yo, it says your answer is in your contacts!",
+   "speaker": "marcus",
+   "emotion": "excited",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "marcus_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Check your contacts!"
+    },
+    "big": "CONTACTS",
+    "dez": null
+   }
+  },
+  {
+   "text": "Who even writes these?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "Then the waitress drops off our bill...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "It's Tash's MOM! She's our waitress!",
+   "speaker": "narrator",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "kayla_smug",
+     "at": 0.5
+    },
+    "camera": "punch",
+    "motion": "jump",
+    "big": "HER MOM?!",
+    "dez": null
+   }
+  },
+  {
+   "text": "She talks about you a lot, you know.",
+   "speaker": "kayla",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "She talks about you."
+    },
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Okay, universe, I hear you. I text her: hey, I miss you.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Me",
+     "text": "hey. i miss you"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Three dots... then she replies...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.6
+  },
+  {
+   "text": "Who is this?",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "phone": {
+     "from": "Tash",
+     "text": "who is this?"
+    },
+    "camera": "shake",
+    "big": "WHO?!",
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, the universe said text her, not that she'd answer!",
+   "speaker": "marcus",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "marcus_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Universe said text her!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So was that a sign... or was the universe just trolling me?",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "SIGN OR TROLL?",
+    "dez": null
+   }
+  }
+ ]
+}

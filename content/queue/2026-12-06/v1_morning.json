@@ -1,0 +1,397 @@
+{
+ "concept": "gavle-goat-arson",
+ "viral_score": 77.7,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "unbelievable true story",
+ "voice": "",
+ "roles": {},
+ "structure": "cold-open paradox -> origin burns year one -> attackers escalate one by one -> town fights back -> it still burns -> pick a side",
+ "hook_style": "statement",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "Sweden builds a giant Christmas goat. People keep burning it.",
+ "caption": "A Swedish town has built a giant straw Yule goat every December since 1966, and it's been torched or wrecked at least 35 times. Team goat or team chaos?",
+ "hashtags": "#truestory #sweden #christmas #gavlegoat #history #storytime",
+ "sources": [
+  "https://en.wikipedia.org/wiki/G%C3%A4vle_goat",
+  "https://www.npr.org/sections/thetwo-way/2016/11/30/503881528/swedish-revelers-get-their-goat-again-as-holiday-tradition-meets-annual-arson",
+  "https://www.cbc.ca/amp/1.6290300",
+  "https://cyprus-mail.com/2021/12/17/giant-swedish-yule-goat-torched-again-after-5-year-respite",
+  "https://www.theregister.com/2021/12/29/yule_goat_arson/"
+ ],
+ "highlight": [
+  "GOAT",
+  "BURN",
+  "SANTA",
+  "GINGERBREAD",
+  "ARROWS",
+  "LEGAL",
+  "THIRTY",
+  "FIVE",
+  "JAIL"
+ ],
+ "sentences": [
+  {
+   "text": "Every Christmas, a Swedish town builds a giant straw goat... and every Christmas, someone tries to burn it.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "emoji": [
+     [
+      "🐐",
+      0.5,
+      0.3,
+      440
+     ]
+    ],
+    "camera": "push",
+    "big": "GIANT GOAT",
+    "dez": null
+   }
+  },
+  {
+   "text": "In Gävle, the first one went up in nineteen sixty six.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🐐",
+      0.5,
+      0.28,
+      380
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "1966",
+    "dez": null
+   }
+  },
+  {
+   "text": "It made it to New Year's Eve... then somebody burned it down.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🔥",
+      0.5,
+      0.3,
+      400
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "dez_shocked",
+     "at": 0.6
+    },
+    "big": "BURNED: 1",
+    "dez": null
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "Since then, it's been torched or wrecked at least thirty five times!",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "punch",
+    "big": "35+ TIMES",
+    "dez": null
+   }
+  },
+  {
+   "text": "In two thousand one, an American tourist set it on fire.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "marcus_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🔥",
+      0.75,
+      0.35,
+      260
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "His excuse? His Swedish friends said burning it was a legal tradition.",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "marcus_boyfriend",
+      0.3,
+      1.0
+     ],
+     [
+      "dez_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Bro, what?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "It was not. Over two weeks in jail...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "marcus_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "big": "JAIL",
+    "dez": "smug"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "HAHA, plus a bill of about ten thousand dollars.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "$10,000",
+    "bubble": {
+     "who": 0,
+     "text": "Expensive tradition."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Then in two thousand five, two people show up in costume...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Santa and a gingerbread man, firing burning arrows!",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "emoji": [
+     [
+      "🎅",
+      0.22,
+      0.3,
+      300
+     ],
+     [
+      "🏹",
+      0.78,
+      0.3,
+      300
+     ]
+    ],
+    "camera": "punch",
+    "motion": "jump",
+    "big": "SANTA?!",
+    "dez": null
+   }
+  },
+  {
+   "text": "They were never caught.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": null
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "So now: guards, cameras all night, and a goat soaked in flame retardant.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "tash_bestie",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🐐",
+      0.5,
+      0.25,
+      300
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "GUARDS",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Didn't matter. In twenty sixteen, it burned hours after its fiftieth birthday party.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "emoji": [
+     [
+      "🎂",
+      0.3,
+      0.3,
+      240
+     ],
+     [
+      "🔥",
+      0.7,
+      0.3,
+      300
+     ]
+    ],
+    "camera": "shake",
+    "big": "50TH BDAY",
+    "dez": null
+   }
+  },
+  {
+   "text": "And every December, they rebuild it. So who's winning: the goat, or the arsonists?",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "emoji": [
+     [
+      "🐐",
+      0.5,
+      0.25,
+      360
+     ]
+    ],
+    "stamp": "GOAT VS FIRE",
+    "dez": null
+   }
+  }
+ ]
+}
