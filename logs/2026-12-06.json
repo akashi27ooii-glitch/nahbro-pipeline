@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-06",
+  "started": "2026-12-06T05:44:15.607852-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "Sweden builds a giant Christmas goat. People keep burning it.",
+      "voice": "cast: am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-06/2026-12-06_v1_morning.mp4",
+      "seconds": 56.6,
+      "preview": "logs/previews/2026-12-06_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-06/2026-12-06_v1_morning.mp4",
+      "scheduled_for": "2026-12-06T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b153ec11835e1e9e93ebf35",
+          "status": "scheduled",
+          "dueAt": "2026-12-06T17:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b153ec11835e1e9e93ebf79",
+          "status": "scheduled",
+          "dueAt": "2026-12-06T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "My girlfriend's winter gift basket was full of MY stuff",
+      "voice": "cast: af_heart, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-06/2026-12-06_v2_afternoon.mp4",
+      "seconds": 46.2,
+      "preview": "logs/previews/2026-12-06_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-06/2026-12-06_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-06T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b1540c68f3fff7d72e52b96",
+          "status": "scheduled",
+          "dueAt": "2026-12-06T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1540c78f3fff7d72e52c06",
+          "status": "scheduled",
+          "dueAt": "2026-12-06T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "I asked the universe for a sign. It sent a billboard.",
+      "voice": "cast: af_heart, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-06/2026-12-06_v3_evening.mp4",
+      "seconds": 58.3,
+      "preview": "logs/previews/2026-12-06_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-06/2026-12-06_v3_evening.mp4",
+      "scheduled_for": "2026-12-06T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b1543228f3fff7d72e675b0",
+          "status": "scheduled",
+          "dueAt": "2026-12-07T01:30:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1543236f7991d6c53b5076",
+          "status": "scheduled",
+          "dueAt": "2026-12-07T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    }
+  ],
+  "errors": [],
+  "finished": "2026-12-06T06:12:35.163205-05:00"
+}
