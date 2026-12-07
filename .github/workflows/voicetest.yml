@@ -1,6 +1,8 @@
 name: Voice test
 on:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   voices:
     runs-on: ubuntu-latest
@@ -16,7 +18,10 @@ jobs:
           pip install chatterbox-tts || true
           pip install kokoro misaki[en] soundfile || true
       - run: python tools/voice_test.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: voicetest
-          path: build/voicetest
+      - name: Save samples as mp3 in the repo
+        run: |
+          mkdir -p voicetest
+          for f in build/voicetest/*.wav; do ffmpeg -loglevel error -y -i "$f" -b:a 96k "voicetest/$(basename "${f%.wav}").mp3"; done
+          cp build/voicetest/timings.json voicetest/
+          git config user.name "nahbro-bot"; git config user.email "nahbro-bot@users.noreply.github.com"
+          git add voicetest && git commit -m "Voice samples [skip ci]" && git pull --rebase -q && git push
