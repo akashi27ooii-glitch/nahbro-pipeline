@@ -50,6 +50,7 @@ def render(spec, voice_audio, sr, spans, words, out_path):
 
     scenes = [s["scene"] for s in spec["sentences"]]
     assert len(scenes) == len(spans)
+    _FACE_MEMO.clear()  # prop escape directions are per video
     voice_audio, words = R2.bleep(voice_audio, sr, words)
     caps = R2.caption_chunks(words, spec.get("highlight", []), max_words=spec.get("caption_words", CAPTION_WORDS))
     total = len(voice_audio) / sr + 0.7
@@ -89,10 +90,11 @@ def render(spec, voice_audio, sr, spans, words, out_path):
             for fi in range(n_frames):
                 t = fi / FPS
                 res = pg.evaluate(f"renderAt({t:.4f})")
-                heads = [(hx * W, hy * H, ok) for hx, hy, ok in res["heads"]]
+                heads = [(h[0] * W, h[1] * H, h[2]) for h in res["heads"]]
+                faces = [(h[3] * W, h[4] * H, h[5] * H) for h in res["heads"] if len(h) > 5 and h[2]]
                 frame = Image.open(io.BytesIO(base64.b64decode(res["img"].split(",", 1)[1]))).convert("RGB")
                 frame = frame.resize((W, H), Image.LANCZOS).convert("RGBA")
-                _overlays(frame, scenes, sstart, send, t, fi, heads, caps, label, brand)
+                _overlays(frame, scenes, sstart, send, t, fi, heads, caps, label, brand, faces)
                 enc.stdin.write(frame.convert("RGB").tobytes())
             if errors:
                 raise RuntimeError("3D stage error: " + "; ".join(errors))
@@ -116,7 +118,51 @@ def _speaker_index(sentence, sc):
     return None
 
 
-def _overlays(canvas, scenes, sstart, send, t, fi, heads, caps, label, brand):
+_FACE_MEMO = {}
+
+
+def _face_safe(x, y, size, faces, key, memo=_FACE_MEMO):
+    """Move a prop so it never covers a face. Faces are (cx, cy, half-height) in output pixels.
+    The prop keeps its spot when it is clear; otherwise it slides sideways (away from the
+    nearest face, toward the roomier side), then above the head, and in tight close-ups it
+    shrinks into the upper corner. The chosen escape direction is remembered per scene/prop
+    so it doesn't flip between frames."""
+    r = size / 2
+
+    def hits(px, py, pr):
+        return [f for f in faces if abs(px - f[0]) < pr + f[2] * 1.15 and abs(py - f[1]) < pr + f[2] * 1.25]
+
+    if not hits(x, y, r):
+        return x, y, 1.0
+    choice = memo.get(key)
+    if choice is None:
+        f = min(hits(x, y, r), key=lambda f: abs(x - f[0]))
+        choice = memo[key] = "left" if f[0] > W / 2 else "right"
+    for _ in range(3):
+        hs = hits(x, y, r)
+        if not hs:
+            return x, y, 1.0
+        if choice == "left":
+            x = min(f[0] - f[2] * 1.15 - r - 10 for f in hs)
+        elif choice == "right":
+            x = max(f[0] + f[2] * 1.15 + r + 10 for f in hs)
+        else:
+            y = min(f[1] - f[2] * 1.25 - r - 10 for f in hs)
+        if x < r + 20 or x > W - r - 20 or y < 520:
+            if choice in ("left", "right"):
+                choice = memo[key] = "up"
+                x = min(max(x, r + 20), W - r - 20)
+            else:
+                break
+    if not hits(x, y, r) and y >= 520:
+        return x, y, 1.0
+    # tight close-up: small, in the corner on the far side of the main face, under the headline
+    f = max(faces, key=lambda f: f[2])
+    s = 0.6
+    return (W - 150 if f[0] < W / 2 else 150), 600, s
+
+
+def _overlays(canvas, scenes, sstart, send, t, fi, heads, caps, label, brand, faces=()):
     si = max(i for i in range(len(scenes)) if sstart[i] <= t)
     sc = scenes[si]
     lt = t - sstart[si]
@@ -125,7 +171,8 @@ def _overlays(canvas, scenes, sstart, send, t, fi, heads, caps, label, brand):
     for ei, (ch, xf, yf, size) in enumerate(sc.get("emoji", [])):
         e = R2.ease_out_back((lt - ei * 0.08) / 0.3)
         if e > 0:
-            R2.paste_center(canvas, R2.emoji_img(ch, size), W * xf, 480 + yf * 820 + math.sin(t * 2.6 + ei) * 12, max(0.05, e))
+            px, py, k = _face_safe(W * xf, 480 + yf * 820, size, faces, (si, ei))
+            R2.paste_center(canvas, R2.emoji_img(ch, int(size * k)), px, py + math.sin(t * 2.6 + ei) * 12, max(0.05, e))
 
     bub = sc.get("bubble")
     if bub and lt > 0.15:

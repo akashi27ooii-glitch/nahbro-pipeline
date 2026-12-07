@@ -472,7 +472,7 @@ window.renderAt = function (t) {
   else if (s.bubble && typeof s.bubble.who === 'number' && s.bubble.who < s.cast.length) focus = s.bubble.who;
   const swapT = sw ? (sw.at ?? .5) * dur : 1e9;
 
-  const heads = [];
+  const heads = [], faces = [];
   s.cast.forEach((c, ci) => {
     const p = person(c.key, c.id); p.g.visible = true;
     let x = (c.x - .5) * 8.5; let y = 0; const phase = ci * 1.7 + i;
@@ -504,8 +504,10 @@ window.renderAt = function (t) {
     if (p.faceMat.map !== p.faces[fe]) { p.faceMat.map = p.faces[fe]; p.faceMat.needsUpdate = true; }
     const sc = c.id === 'dez' && c.scale >= 1.4 ? 1.1 : 1;
     p.g.scale.setScalar(sc); p.g.position.set(x, y, 0); p.g.rotation.y = ry;
-    p.headG.getWorldPosition(tmpV); tmpV.y += 2.0 * sc;
-    heads.push(tmpV.clone());
+    p.headG.getWorldPosition(tmpV);
+    const hb = tmpV.clone(), hc = tmpV.clone(); hc.y += .75 * sc; // head bottom and face centre
+    tmpV.y += 2.0 * sc;
+    heads.push(tmpV.clone()); faces.push([hc, hb]);
   });
 
   // ---------- camera
@@ -542,7 +544,11 @@ window.renderAt = function (t) {
   cam.position.copy(P); fill.position.copy(P).add(new THREE.Vector3(0, 3, 0)); fill.target.position.copy(L); cam.fov = fov; cam.lookAt(L); cam.updateProjectionMatrix();
   renderer.render(scene, cam);
   // screen positions of each head top, for speech bubbles
-  const hs = heads.map(v => { const q = v.clone().project(cam); return [(q.x + 1) / 2, (1 - q.y) / 2, q.z < 1 ? 1 : 0]; });
+  // plus each face centre and its half-height on screen, so overlays can keep props off faces
+  const hs = heads.map((v, k) => {
+    const q = v.clone().project(cam), c = faces[k][0].clone().project(cam), d = faces[k][1].clone().project(cam);
+    return [(q.x + 1) / 2, (1 - q.y) / 2, q.z < 1 ? 1 : 0, (c.x + 1) / 2, (1 - c.y) / 2, Math.abs(c.y - d.y) / 2];
+  });
   if (window.WANT_IMAGE) return { heads: hs, img: canvas.toDataURL('image/jpeg', .94) };
   return hs;
 };
