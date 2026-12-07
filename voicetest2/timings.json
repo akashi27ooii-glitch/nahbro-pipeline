@@ -1,0 +1,42 @@
+{
+ "01_deep_storyteller_male": {
+  "seconds_to_make": 67.0,
+  "audio_seconds": 12.6
+ },
+ "02_warm_male": {
+  "seconds_to_make": 63.9,
+  "audio_seconds": 13.6
+ },
+ "03_young_hype_male": {
+  "seconds_to_make": 54.0,
+  "audio_seconds": 11.8
+ },
+ "04_british_male": {
+  "seconds_to_make": 64.4,
+  "audio_seconds": 14.1
+ },
+ "05_warm_female": {
+  "seconds_to_make": 66.4,
+  "audio_seconds": 15.4
+ },
+ "06_hype_female": {
+  "seconds_to_make": 65.3,
+  "audio_seconds": 14.6
+ },
+ "07_default_max_drama": {
+  "seconds_to_make": 64.0,
+  "audio_seconds": 14.8
+ },
+ "08_reactions_deep_male": {
+  "seconds_to_make": 33.3,
+  "audio_seconds": 18.2
+ },
+ "09_reactions_female": {
+  "seconds_to_make": 31.8,
+  "audio_seconds": 17.4
+ },
+ "10_reactions_young_male": {
+  "seconds_to_make": 29.5,
+  "audio_seconds": 16.1
+ }
+}
