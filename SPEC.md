@@ -123,3 +123,12 @@ Videos render as a blocky 3D world (think the animated storytime reels Steven pi
     - Vary the energy: a quiet or deadpan beat before the loudest moment. Never three loud sentences in a row.
     - Double payoff: the twist, then one more turn in the last 3 seconds. The last line should make the first line hit differently on a rewatch (loops).
     - Every video ends on something worth commenting: a choice, a verdict or a "what would you do?" Never "like and subscribe".
+
+
+## 3D upgrade (Dec 6)
+
+- New locations: `sky` (a world above the clouds, floating islands, a tower), `school_ext` (outside "TOWN HIGH" with a crowd). Streets, school, restaurant and office now have background crowds automatically.
+- New characters (3D): `kai` (white spiky hair, black hoodie), `mia` (purple hair with bangs), `jay` (red tee, cap), `gramps` (older man, glasses). Use them like the others: `kai_neutral`, `mia_shocked`, `jay_angry`, `gramps_smug`. Don't make every video about Dez: give stories their own main character and use Dez as the narrator/reactor.
+- The first sentence in each new location gets an automatic establishing crane shot, so start a new place with a sentence of at least ~1.5 s.
+- Captions are big single words (config `caption_words: 1`).
+- High-concept "world rules" hooks work well with this look ("In this town, every lie...", "When you fall asleep here, you wake up in the clouds"). Write our own; never reuse another creator's premise or lines.

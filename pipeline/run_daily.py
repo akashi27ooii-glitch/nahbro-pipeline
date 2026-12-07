@@ -40,7 +40,8 @@ def check_spec(spec):
     for i, s in enumerate(spec.get("sentences", [])):
         sc = s.get("scene", {})
         names = [c[0] for c in sc.get("chars", [])] + ([sc["swap"]["to"]] if sc.get("swap") else [])
-        bad = [n for n in names if n not in assets]
+        cast3d = set(CFG.get("cast3d", []))
+        bad = [n for n in names if n not in assets and n.split("_")[0] not in cast3d]
         if bad:
             problems.append(f"sentence {i + 1}: unknown character asset {bad}")
     text = " ".join(s["text"] for s in spec.get("sentences", []))

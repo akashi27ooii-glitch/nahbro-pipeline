@@ -21,6 +21,12 @@ import render as R2  # 2D renderer: overlays, captions, audio
 
 W, H, FPS = R2.W, R2.H, R2.FPS
 STAGE = Path(__file__).resolve().parent / "stage3d"
+try:
+    import json as _json
+    _CFG = _json.loads((Path(__file__).resolve().parent.parent / "config.json").read_text())
+except Exception:
+    _CFG = {}
+CAPTION_WORDS = int(_CFG.get("caption_words", 3))  # 1 = big single-word captions mid-screen
 RW, RH = 720, 1280  # 3D is drawn at this size and upscaled: ~2.5x faster on CPU-only runners
 
 
@@ -45,7 +51,7 @@ def render(spec, voice_audio, sr, spans, words, out_path):
     scenes = [s["scene"] for s in spec["sentences"]]
     assert len(scenes) == len(spans)
     voice_audio, words = R2.bleep(voice_audio, sr, words)
-    caps = R2.caption_chunks(words, spec.get("highlight", []))
+    caps = R2.caption_chunks(words, spec.get("highlight", []), max_words=spec.get("caption_words", CAPTION_WORDS))
     total = len(voice_audio) / sr + 0.7
     n_frames = int(total * FPS)
     sstart = [0.0] + [spans[i][0] - 0.05 for i in range(1, len(spans))]
@@ -173,4 +179,7 @@ def _overlays(canvas, scenes, sstart, send, t, fi, heads, caps, label, brand):
         ws, flags, starts, c0, c1 = cur[-1]
         active = max(i for i, st in enumerate(starts) if st <= t) if any(st <= t for st in starts) else 0
         k = R2.ease_out_back((t - c0) / 0.16)
-        R2.paste_center(canvas, R2.caption_img(ws, flags, active), W / 2, 1460, 0.6 + 0.4 * k)
+        if len(ws) == 1:  # single-word style: bigger, a bit higher, pops on every word
+            R2.paste_center(canvas, R2.caption_img(ws, flags, 0), W / 2, 1180, (0.7 + 0.3 * k) * 1.35)
+        else:
+            R2.paste_center(canvas, R2.caption_img(ws, flags, active), W / 2, 1460, 0.6 + 0.4 * k)

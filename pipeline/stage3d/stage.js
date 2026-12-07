@@ -220,6 +220,44 @@ defSet('desert', { bg: '#ffc07a', fog: ['#ffd29a', 50, 170], hemi: ['#fff1d6', '
   box(3, 3, 3, '#d9a75a', 6, 1.2, -2, g); // a rock
 });
 
+
+defSet('sky', { bg: '#9fd2ff', fog: ['#cfe8ff', 30, 120], hemi: ['#ffffff', '#b9d6ff', 1.15], sun: ['#fff6e6', 2.0, [12, 30, 20]], exp: 1.08 }, g => {
+  // a world above the clouds: soft cloud floor, floating islands, a distant tower
+  for (let x = -60; x <= 60; x += 5) for (let z = -70; z <= 20; z += 5) box(5.2 + R() * 2, 1.2 + R() * 1.2, 5.2 + R() * 2, R() < .5 ? '#ffffff' : '#f2f7ff', x + R() * 2, -.8 + R() * .5, z + R() * 2, g, { cast: false });
+  for (let i = 0; i < 14; i++) cloud(g, -60 + R() * 120, 6 + R() * 22, -90 + R() * 60);
+  function island(x, y, z, s) {
+    box(6 * s, 1.2 * s, 6 * s, '#6fbf5a', x, y, z, g); box(5 * s, 2 * s, 5 * s, '#8a6a4a', x, y - 1.5 * s, z, g); box(3 * s, 2 * s, 3 * s, '#7a5a3a', x, y - 3.3 * s, z, g);
+    box(.5 * s, 2.5 * s, .5 * s, '#8a5a32', x + 1 * s, y + 1.8 * s, z, g); box(2.4 * s, 1.6 * s, 2.4 * s, '#3fae4f', x + 1 * s, y + 3.6 * s, z, g);
+  }
+  island(-16, 9, -30, 1.4); island(18, 14, -40, 1.1); island(-6, 18, -60, 1.6); island(26, 5, -18, .8);
+  const tower = new THREE.Group(); box(5, 26, 5, '#f0e6d2', 0, 13, 0, tower); box(6, 2, 6, '#c9b896', 0, 26.5, 0, tower); box(5.4, 4, 5.4, '#ffffff', 0, 29, 0, tower); box(4, 3, 4, '#3a9e8a', 0, 32.5, 0, tower);
+  for (let y = 5; y < 24; y += 4) box(1.4, 2, .3, '#7aa7d9', 0, y, 2.6, tower, { glow: .3 });
+  tower.position.set(10, -4, -55); g.add(tower);
+  // stepping-stone clouds the characters stand on
+  box(14, 1, 8, '#ffffff', 0, -.5, 0, g);
+});
+
+defSet('school_ext', DAY, g => {
+  box(240, 1, 240, '#6fbf5a', 0, -.5, 0, g);
+  for (let x = -24; x < 24; x += 2) for (let z = -8; z < 14; z += 2) box(2, .2, 2, ((x + z) / 2) % 2 ? '#c9c4b8' : '#b8b2a5', x + 1, -.1, z + 1, g, { cast: false });
+  const brick = new THREE.CanvasTexture((() => { const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d'); x.fillStyle = '#a5483a'; x.fillRect(0, 0, 256, 256); x.strokeStyle = '#6e2b22'; x.lineWidth = 5; for (let r = 0; r < 8; r++) { x.beginPath(); x.moveTo(0, r * 32); x.lineTo(256, r * 32); x.stroke(); for (let k = 0; k < 4; k++) { const bx = k * 64 + (r % 2) * 32; x.beginPath(); x.moveTo(bx, r * 32); x.lineTo(bx, r * 32 + 32); x.stroke(); } } return c; })());
+  brick.wrapS = brick.wrapT = THREE.RepeatWrapping; brick.repeat.set(10, 5); brick.colorSpace = THREE.SRGBColorSpace;
+  const bm = new THREE.MeshStandardMaterial({ map: brick, roughness: .9 });
+  box(56, 18, 10, bm, 0, 9, -16, g); box(58, 1.2, 11, '#e9e2d0', 0, 18.6, -16, g);
+  for (let fl = 0; fl < 2; fl++) for (let x = -24; x <= 24; x += 6) if (Math.abs(x) > 4) { box(3.4, 3.6, .3, '#ffffff', x, 5 + fl * 7, -10.9, g); box(3, 3.2, .3, '#a9dcff', x, 5 + fl * 7, -10.8, g, { glow: .25 }); }
+  box(7, 7, .4, '#ffffff', 0, 3.5, -10.8, g); box(6, 6.4, .4, '#3b2a20', 0, 3.2, -10.7, g);
+  sign('TOWN HIGH', 16, 3, 0, 14.6, -10.6, g, { color: '#ffffff', bg: '#1d4e89', size: 180 });
+  for (let k = 0; k < 4; k++) box(12 - k * 1.2, .5, 1.4, '#d8d2c4', 0, .25 + k * .5, -9.6 + k * .6 * -1, g);
+  // flagpole, trees, bike rack, bench, food truck
+  box(.25, 14, .25, '#dddddd', -16, 7, -8, g); box(3, 1.8, .05, '#e63946', -14.5, 13, -8, g);
+  for (const x of [-22, 22, -30, 30]) { box(.9, 5, .9, '#8a5a32', x, 2.5, -6, g); box(4.4, 3, 4.4, '#3fae4f', x, 6, -6, g); box(3, 1.6, 3, '#5acb5f', x, 8.1, -6, g); }
+  box(5, .3, 1.4, '#7a4a2a', 9, 1.4, -6, g); for (const s of [-2, 2]) box(.3, 1.4, 1.2, '#444', 9 + s, .7, -6, g);
+  const truck = new THREE.Group(); box(8, 4.4, 3.6, '#ffd166', 0, 2.6, 0, truck); box(3, 3, 3.5, '#f4a261', 5, 2, 0, truck); box(4.5, 1.6, .2, '#2b2b2b', -.5, 3.4, 1.85, truck); sign('TACOS', 4, 1, -.5, 5.4, 1.9, truck, { color: '#e63946', size: 160 });
+  for (const [x, z] of [[-2.5, 1.9], [3.5, 1.9], [-2.5, -1.9], [3.5, -1.9]]) { const w = new THREE.Mesh(new THREE.CylinderGeometry(.7, .7, .5, 16), M('#111')); w.rotation.x = Math.PI / 2; w.position.set(x, .7, z); truck.add(w); }
+  truck.position.set(-20, 0, 2); truck.rotation.y = .4; g.add(truck);
+  for (let i = 0; i < 10; i++) cloud(g, -70 + R() * 140, 32 + R() * 10, -120 + R() * 40);
+});
+
 const builtSets = {};
 const pointPool = [];
 for (let i = 0; i < 3; i++) { const p = new THREE.PointLight('#fff', 0, 30, 1.6); scene.add(p); pointPool.push(p); }
@@ -282,22 +320,39 @@ const CAST = {
   kayla: { skin: '#c68a63', shirt: '#2a9d8f', pants: '#264653', shoes: '#ffffff', hair: 'bun', hairC: '#3b2418', lashes: true, earrings: true },
   marcus: { skin: '#8d5a3b', shirt: '#3d5a80', pants: '#22252b', shoes: '#f2f2f2', hair: 'short', hairC: '#1a1a1a', chain: true, phone: true },
   tash: { skin: '#f1c6a8', shirt: '#9b8ac4', pants: '#3a3f8f', shoes: '#f4a6c0', hair: 'long', hairC: '#f4a6c0', lashes: true, glasses: true, blush: true },
+  kai: { skin: '#f3d3b8', shirt: '#1e1e24', pants: '#3b5b92', shoes: '#ffffff', hair: 'spiky', hairC: '#e9ecf2', hood: true, hoodC: '#2a2a33' },
+  mia: { skin: '#f6d1bd', shirt: '#7c5cbf', pants: '#2b2b3a', shoes: '#f5efe6', hair: 'bangs', hairC: '#a78bfa', lashes: true, blush: true },
+  gramps: { skin: '#e8c4a6', shirt: '#9aa3ad', pants: '#4a4f57', shoes: '#3a2a20', hair: 'bald', hairC: '#f2f2f2', glasses: true },
+  jay: { skin: '#a0673f', shirt: '#e63946', pants: '#1f2b44', shoes: '#ffffff', hair: 'cap', hairC: '#1d4e89' },
   dez: { skin: '#9a9aa8', shirt: '#f28c28', pants: '#1b2440', shoes: '#f5efe6', hair: 'ears', hairC: '#5e5e6e', mask: true, nose: true, tail: true, hood: true, browC: '#f5efe6' },
 };
 
+const EXTRA_SHIRTS = ['#e63946', '#2a9d8f', '#f4a261', '#3d5a80', '#ffd166', '#9b8ac4', '#06d6a0', '#ef476f', '#ffffff', '#222831', '#8ecae6'];
+const EXTRA_PANTS = ['#264653', '#22252b', '#3a3f8f', '#5a4632', '#1d3557', '#6c757d'];
+const EXTRA_SKIN = ['#f3d3b8', '#e8b896', '#c68a63', '#a0673f', '#8d5a3b', '#6b4226'];
+const EXTRA_HAIR = ['short', 'long', 'bun', 'spiky', 'cap', 'bangs'];
+const EXTRA_HAIRC = ['#1a1a1a', '#3b2418', '#7a4a20', '#e9c46a', '#d62828', '#2b2b2b', '#f4a6c0'];
+function extraLook(n) {
+  const pick = (a, k) => a[(n * 7 + k * 13) % a.length];
+  return { skin: pick(EXTRA_SKIN, 1), shirt: pick(EXTRA_SHIRTS, 2), pants: pick(EXTRA_PANTS, 3), shoes: pick(['#ffffff', '#111111', '#e63946'], 4), hair: pick(EXTRA_HAIR, 5), hairC: pick(EXTRA_HAIRC, 6), lashes: n % 3 === 0 };
+}
 function makePerson(id) {
-  const o = CAST[id] || CAST.marcus; const g = new THREE.Group(); scene.add(g);
+  const o = CAST[id] || (id.startsWith('extra') ? extraLook(+id.slice(5)) : CAST.marcus); const g = new THREE.Group(); scene.add(g);
   const faces = {}; for (const e of ['neutral', 'neutral_blink', 'talk', 'shocked', 'angry', 'angry_blink', 'smug', 'smug_blink']) faces[e] = faceTex(o, e);
   const sk = M(o.skin); const faceMat = new THREE.MeshStandardMaterial({ map: faces.neutral, roughness: .8 });
   const hip = new THREE.Group(); hip.position.y = 2; g.add(hip);
   box(1.7, 1.9, 1, o.shirt, 0, 1, 0, hip);
-  if (o.hood) { box(1.5, .5, .9, '#d9731a', 0, 2.1, -.45, hip); box(.5, .4, .1, '#f5efe6', 0, 1.2, .52, hip, { cast: false }); }
+  if (o.hood) { box(1.5, .5, .9, o.hoodC || '#d9731a', 0, 2.1, -.45, hip); box(.5, .4, .1, '#f5efe6', 0, 1.2, .52, hip, { cast: false }); }
   const headG = new THREE.Group(); headG.position.y = 2.05; hip.add(headG);
   box(1.55, 1.5, 1.5, [sk, sk, sk, sk, faceMat, sk], 0, .75, 0, headG);
   const hc = o.hairC;
   if (o.hair === 'bun') { box(1.65, .45, 1.65, hc, 0, 1.6, 0, headG); box(1.65, 1.2, .3, hc, 0, .95, -.72, headG); box(.85, .75, .85, hc, 0, 2.1, -.25, headG); }
   else if (o.hair === 'long') { box(1.65, .45, 1.65, hc, 0, 1.6, 0, headG); box(1.7, 2.6, .35, hc, 0, .3, -.72, headG); box(.3, 2.2, 1.4, hc, -.84, .5, -.1, headG); box(.3, 2.2, 1.4, hc, .84, .5, -.1, headG); box(1.2, .3, .2, hc, .1, 1.35, .76, headG); }
   else if (o.hair === 'ears') { box(.5, .6, .3, hc, -.55, 1.75, 0, headG); box(.5, .6, .3, hc, .55, 1.75, 0, headG); box(.25, .3, .1, '#f5efe6', -.55, 1.7, .16, headG, { cast: false }); box(.25, .3, .1, '#f5efe6', .55, 1.7, .16, headG, { cast: false }); }
+  else if (o.hair === 'spiky') { box(1.66, .4, 1.66, hc, 0, 1.6, 0, headG); for (let k = 0; k < 7; k++) { const sp = box(.5, .8, .5, hc, -.6 + (k % 4) * .4, 1.95 + (k > 3 ? .1 : 0), (k > 3 ? -.3 : .35), headG); sp.rotation.z = (k % 2 ? .35 : -.35); sp.rotation.x = k > 3 ? -.3 : .4; } box(1.66, .5, .3, hc, 0, 1.3, .7, headG); box(.3, 1.1, 1.5, hc, -.84, 1.1, -.05, headG); box(.3, 1.1, 1.5, hc, .84, 1.1, -.05, headG); }
+  else if (o.hair === 'bangs') { box(1.68, .5, 1.68, hc, 0, 1.62, 0, headG); box(1.68, .55, .3, hc, 0, 1.25, .72, headG); box(1.72, 2.9, .4, hc, 0, .2, -.7, headG); box(.32, 2.6, 1.5, hc, -.86, .4, -.05, headG); box(.32, 2.6, 1.5, hc, .86, .4, -.05, headG); }
+  else if (o.hair === 'bald') { box(.3, .5, 1.3, hc, -.8, 1.05, -.05, headG); box(.3, .5, 1.3, hc, .8, 1.05, -.05, headG); box(1.62, .3, .3, hc, 0, 1.0, -.72, headG); }
+  else if (o.hair === 'cap') { box(1.66, .5, 1.66, hc, 0, 1.68, 0, headG); box(1.5, .14, .9, hc, 0, 1.45, 1.1, headG); box(1.6, .3, .25, '#1a1a1a', 0, 1.25, -.7, headG); }
   else box(1.62, .38, 1.62, hc, 0, 1.6, 0, headG);
   if (o.earrings) { box(.15, .3, .15, '#ffd23f', -.82, .45, .1, headG, { cast: false }); box(.15, .3, .15, '#ffd23f', .82, .45, .1, headG, { cast: false }); }
   const limb = (x, y, c, len, wdt) => { const p = new THREE.Group(); p.position.set(x, y, 0); hip.add(p); box(wdt, len, .7, c, 0, -len / 2, 0, p); return p; };
@@ -345,6 +400,34 @@ function walkCycle(p, t, amt) {
 }
 function resetLegs(p) { p.lL.rotation.x = p.lR.rotation.x = 0; }
 
+
+// ------------------------------------------------------------ crowds (background extras)
+const CROWD = { street: 9, street_night: 4, school_ext: 12, school: 6, restaurant: 5, office: 4, sky: 0, room: 0, studio: 0, space: 0, desert: 0 };
+const crowds = {};
+function crowdFor(set) {
+  if (crowds[set]) return crowds[set];
+  const n = CROWD[set] ?? 0; const list = [];
+  for (let k = 0; k < n; k++) {
+    const p = makePerson('extra' + (k + set.length * 5));
+    const walker = k % 3 === 0;
+    list.push({ p, x: -16 + (k * 37 % 32), z: -3.5 - (k * 23 % 9) * .9, walker, dir: k % 2 ? 1 : -1, speed: .9 + (k % 4) * .25, phase: k * 1.3, ry: (k % 5 - 2) * .35 });
+    p.g.scale.setScalar(.95 + (k % 3) * .05);
+  }
+  crowds[set] = list; return list;
+}
+function animateCrowd(set, t) {
+  for (const k in crowds) if (k !== set) for (const c of crowds[k]) c.p.g.visible = false;
+  for (const c of crowdFor(set)) {
+    const p = c.p; p.g.visible = true;
+    applyPose(p, (Math.floor(t / 2.5 + c.phase) % 4 === 0) ? 'talk' : 'neutral', .2, t, c.phase);
+    resetLegs(p);
+    let x = c.x;
+    if (c.walker) { x = ((c.x + c.dir * c.speed * t * 2 + 30) % 60 + 60) % 60 - 30; walkCycle(p, t + c.phase, 1); p.g.rotation.y = c.dir > 0 ? Math.PI / 2 : -Math.PI / 2; }
+    else p.g.rotation.y = c.ry;
+    p.g.position.set(x, 0, c.z);
+  }
+}
+
 // ------------------------------------------------------------ timeline + director
 let TL = null;
 const SHOTS = ['wide', 'medium', 'two', 'low', 'medium', 'high', 'close', 'two', 'medium', 'low'];
@@ -356,13 +439,17 @@ window.setup = function (timeline) {
     for (const c of s.cast) { seen[c.id] = (seen[c.id] || 0) + 1; c.key = c.id + (seen[c.id] > 1 ? '#' + seen[c.id] : ''); }
   }
   // pre-build everything used so the first frames do not stall
-  for (const s of TL.scenes) { useSet(s.bg || 'studio'); for (const c of s.cast) person(c.key, c.id); }
+  for (const s of TL.scenes) { useSet(s.bg || 'studio'); crowdFor(s.bg || 'studio'); for (const c of s.cast) person(c.key, c.id); }
+  // mark the first scene in each new location so the director opens it with an establishing shot
+  TL.scenes.forEach((s, i) => { s.newPlace = i === 0 || (s.bg || 'studio') !== (TL.scenes[i - 1].bg || 'studio'); });
   return true;
 };
 
 function shotFor(s, i) {
   if (s.shot) return s.shot;
   const n = s.cast.length;
+  if (s.newPlace && i > 0 && s.camera !== 'punch' && (s.t1 - s.t0) > 1.2) return 'establish';
+  if (n === 2 && i % 4 === 3 && s.camera !== 'punch') return 'ots';
   if (n === 0) return i % 2 ? 'high' : 'wide';
   if (s.camera === 'punch') return 'close';
   if (i === 0 && n > 1) return TL.seed % 2 ? 'two' : 'medium';
@@ -377,6 +464,7 @@ window.renderAt = function (t) {
   const s = scs[i]; const lt = t - s.t0; const dur = Math.max(.3, s.t1 - s.t0);
   useSet(s.bg || 'studio');
   for (const k in people) people[k].g.visible = false;
+  animateCrowd(s.bg || 'studio', t);
 
   // focus character: whoever changes face, then whoever speaks, then the first
   const sw = s.swap; let focus = 0;
@@ -428,7 +516,9 @@ window.renderAt = function (t) {
   const side = (i % 2 ? 1 : -1);
   let pos, look, fov = 42;
   const spread = xs.length > 1 ? Math.max(...xs) - Math.min(...xs) : 0;
-  if (shot === 'wide') { pos = [cx + side * 3, 5.5, 17 + spread * .6]; look = [cx, 3.6, 0]; fov = 46; }
+  if (shot === 'establish') { const e = easeIO(clamp(lt / Math.min(dur, 2.2))); pos = [lerp(cx - side * 10, cx + side * 3, e), lerp(18, 6, e), lerp(38, 17 + spread * .6, e)]; look = [cx, lerp(6, 3.8, e), 0]; fov = 48; }
+  else if (shot === 'ots' && xs.length > 1) { const o2 = xs[(focus + 1) % xs.length]; pos = [o2 + (o2 > fx ? 1.6 : -1.6), 5.6, 5.5]; look = [fx, 4.4, 0]; fov = 40; }
+  else if (shot === 'wide') { pos = [cx + side * 3, 5.5, 17 + spread * .6]; look = [cx, 3.6, 0]; fov = 46; }
   else if (shot === 'high') { pos = [cx + side * 2, 13, 13 + spread * .5]; look = [cx, 2.5, 0]; fov = 46; }
   else if (shot === 'low') { pos = [fx + side * 2.5, 1.5, 11 + spread * .4]; look = [fx, 4.4, 0]; fov = 46; }
   else if (shot === 'close') { pos = [fx + side * .6, 5.0, 8.2]; look = [fx, 4.6, 0]; fov = 36; }

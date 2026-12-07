@@ -328,7 +328,7 @@ def paste_bottom(canvas, im, cx, by, scale=1.0):
     canvas.alpha_composite(im, (int(cx - im.width / 2), int(by - im.height)))
 
 
-def caption_chunks(words, hl):
+def caption_chunks(words, hl, max_words=3):
     """Group words into 1-3 word captions, never across sentences, break after punctuation.
     Returns (words, flags, word_starts, t0, t1)."""
     hl = {h.upper() for h in hl}
@@ -337,7 +337,7 @@ def caption_chunks(words, hl):
         cur.append((w, t0, t1, si))
         nxt = words[i + 1] if i + 1 < len(words) else None
         end = (
-            len(cur) >= 3
+            len(cur) >= max_words
             or re.search(r"[.!?,:]$", w)
             or nxt is None
             or nxt[3] != si

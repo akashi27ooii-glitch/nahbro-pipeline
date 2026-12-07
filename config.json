@@ -153,5 +153,12 @@
     "note": "Rotate voices; keep hook style, length, labels and animation rules unchanged until it concludes.",
     "paused": "2026-12-03",
     "why": "Replaced by per-character voice acting at Steven's request; start the next experiment (hook_style) on Monday."
-  }
+  },
+  "caption_words": 1,
+  "cast3d": [
+    "kai",
+    "mia",
+    "gramps",
+    "jay"
+  ]
 }
