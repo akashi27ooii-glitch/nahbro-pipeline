@@ -99,7 +99,7 @@ Videos render as a blocky 3D world (think the animated storytime reels Steven pi
 - **Movement**: `slide_in` makes a character walk into frame (entrances), `jump` for shock, `shiver` for cold or nerves.
 - **Camera**: `punch` slams into a close-up (twists, "Bro, what?"), `push` slowly creeps in (tension), `shake` hits on impact. The last sentence automatically gets a riser and a bass hit.
 - Keep emoji props to 0-2 per scene: the set itself should tell you where we are.
-- Props must not cover faces: in the 3D renderer an emoji at x 0.5, y 0.25-0.35 lands on the head of a centred character (seen on all three Dec 6 previews). With one character on stage, put props at x 0.2 or 0.8 (or y 0.12-0.15 above the head); with two, put them between or beside them.
+- Props must not cover faces (since Dec 7 the 3D renderer also moves a prop off any face automatically: sideways, then above, and in tight close-ups it shrinks into the upper corner; still place them well): in the 3D renderer an emoji at x 0.5, y 0.25-0.35 lands on the head of a centred character (seen on all three Dec 6 previews). With one character on stage, put props at x 0.2 or 0.8 (or y 0.12-0.15 above the head); with two, put them between or beside them.
 - Dez in `chars` (`dez_*`) appears as a 3D raccoon on stage; the corner `dez` reaction stays for scenes without him.
 
 ## Writing rules
