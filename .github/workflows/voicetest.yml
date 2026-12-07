@@ -1,6 +1,10 @@
 name: Voice test
 on:
   workflow_dispatch:
+    inputs:
+      round:
+        description: "1 or 2"
+        default: "2"
 permissions:
   contents: write
 jobs:
@@ -17,11 +21,12 @@ jobs:
           pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install chatterbox-tts || true
           pip install kokoro misaki[en] soundfile || true
-      - run: python tools/voice_test.py
+      - run: if [ "${{ github.event.inputs.round }}" = "1" ]; then python tools/voice_test.py; else python tools/voice_test2.py; fi
       - name: Save samples as mp3 in the repo
         run: |
-          mkdir -p voicetest
-          for f in build/voicetest/*.wav; do ffmpeg -loglevel error -y -i "$f" -b:a 96k "voicetest/$(basename "${f%.wav}").mp3"; done
-          cp build/voicetest/timings.json voicetest/
+          D=voicetest; [ "${{ github.event.inputs.round }}" = "1" ] || D=voicetest2
+          mkdir -p $D
+          for f in build/$D/*.wav; do ffmpeg -loglevel error -y -i "$f" -b:a 96k "$D/$(basename "${f%.wav}").mp3"; done
+          cp build/$D/timings.json $D/
           git config user.name "nahbro-bot"; git config user.email "nahbro-bot@users.noreply.github.com"
-          git add voicetest && git commit -m "Voice samples [skip ci]" && git pull --rebase -q && git push
+          git add voicetest voicetest2 2>/dev/null; git commit -m "Voice samples [skip ci]" && git pull --rebase -q && git push
