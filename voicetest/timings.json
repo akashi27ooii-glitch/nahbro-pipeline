@@ -1,0 +1,22 @@
+{
+ "A_kokoro_current_puck_fast": {
+  "seconds_to_make": 9.4,
+  "audio_seconds": 16.0
+ },
+ "B_kokoro_storyteller_michael_slow": {
+  "seconds_to_make": 12.0,
+  "audio_seconds": 22.2
+ },
+ "C_chatterbox_natural": {
+  "seconds_to_make": 154.9,
+  "audio_seconds": 13.5
+ },
+ "D_chatterbox_dramatic": {
+  "seconds_to_make": 131.3,
+  "audio_seconds": 12.1
+ },
+ "E_chatterbox_turbo_reactions": {
+  "seconds_to_make": 56.6,
+  "audio_seconds": 18.0
+ }
+}
