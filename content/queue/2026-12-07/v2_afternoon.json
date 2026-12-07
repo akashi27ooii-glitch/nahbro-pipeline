@@ -1,0 +1,458 @@
+{
+ "concept": "saved-as-do-not-answer",
+ "viral_score": 82.4,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "structure": "question hook -> phone rings -> contact-name reveal -> her excuse wins -> second contact reveal -> she flips it on him -> his contact name for her is worse -> who's worse + what's yours?",
+ "hook_style": "question",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "My girlfriend saved me in her phone as DO NOT ANSWER",
+ "caption": "Then I found DO NOT ANSWER 2. Then she checked MY phone. Who's worse? (Fictional story)",
+ "hashtags": "#storytime #relationships #couples #plottwist #funny",
+ "sources": [],
+ "highlight": [
+  "DO",
+  "NOT",
+  "ANSWER",
+  "FOURTEEN",
+  "TWO",
+  "EX",
+  "MOM",
+  "WORSE"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "What would you do if your girlfriend saved you in her phone as... DO NOT ANSWER?",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Incoming call",
+     "text": "DO NOT ANSWER"
+    },
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "So Mia can't find her phone at dinner, and I call it.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "mia_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": null
+   }
+  },
+  {
+   "text": "Her bag lights up, and the screen says...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "DO NOT ANSWER.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.4
+    },
+    "big": "DO NOT ANSWER",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Babe. Why am I DO NOT ANSWER?",
+   "speaker": "kai",
+   "emotion": "confused",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "mia_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Why am I DO NOT ANSWER?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Because if I don't pick up, you call fourteen times.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "mia_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "You call fourteen times."
+    },
+    "big": "14 CALLS",
+    "dez": null
+   }
+  },
+  {
+   "text": "Okay... that's actually fair.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "Back at her place, I scroll her contacts, and right under me...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "DO NOT ANSWER... TWO.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_angry",
+     "at": 0.5
+    },
+    "big": "DO NOT ANSWER 2",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Who is number TWO?!",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Who is number TWO?!"
+    },
+    "camera": "punch",
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, my ex. Relax, you're number one.",
+   "speaker": "mia",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Relax, you're number one."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Number one. On the do not answer list.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "#1",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Then she grabs MY phone.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "whip",
+    "dez": null
+   }
+  },
+  {
+   "text": "Okay. How did YOU save ME?",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "How did YOU save ME?"
+    },
+    "dez": "shocked"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "And I forgot... she's saved as...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "shocked"
+   },
+   "pause_after": 0.6
+  },
+  {
+   "text": "MOM.",
+   "speaker": "narrator",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "mia_angry",
+     "at": 0.3
+    },
+    "phone": {
+     "from": "Contacts",
+     "text": "Mom"
+    },
+    "camera": "punch",
+    "big": "MOM?!",
+    "dez": null
+   }
+  },
+  {
+   "text": "You saved me as your MOM?!",
+   "speaker": "mia",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Your MOM?!"
+    },
+    "motion": "jump",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "So the boys stop asking who's texting me!",
+   "speaker": "kai",
+   "emotion": "scared",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "So the boys stop asking!"
+    },
+    "motion": "shiver",
+    "dez": null
+   }
+  },
+  {
+   "text": "So who's worse, me or her? And what's YOUR partner saved as?",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "WHO'S WORSE?",
+    "dez": null
+   }
+  }
+ ]
+}

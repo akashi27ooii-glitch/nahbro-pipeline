@@ -27,7 +27,14 @@
   ],
   "speed": 1.2,
   "sentence_pause": 0.16,
-  "active_experiment": null,
+  "active_experiment": {
+    "name": "hook-question-vs-statement",
+    "variable": "hook_style",
+    "control": "statement",
+    "variant": "question",
+    "started": "2026-12-07",
+    "note": "Alternate hook_style statement/question across the 3 daily videos (flip the order each day). Keep length, labels, dialogue share and ending style as usual. Winner when both arms have 6+ videos and gap >= 0.3 SD."
+  },
   "renderer": "3d",
   "voice_acting": true,
   "voice_profiles": {

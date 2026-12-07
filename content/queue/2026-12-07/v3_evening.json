@@ -1,0 +1,408 @@
+{
+ "concept": "rewind-on-a-sandwich",
+ "viral_score": 75.3,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "crazy relationship story",
+ "structure": "world rule + confession -> how the rule works -> wasted it in January -> December, the big ask -> she says yes -> time snaps back -> panic it's a no -> she asked first -> callback to the sandwich -> what would you rewind?",
+ "hook_style": "statement",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "Everyone here gets one rewind a year. I wasted mine on a sandwich",
+ "caption": "One rewind a year. I used mine on a sandwich. She used hers on me. (Fictional story)",
+ "hashtags": "#storytime #inthistown #plottwist #animation #crush",
+ "sources": [],
+ "highlight": [
+  "ONE",
+  "REWIND",
+  "SANDWICH",
+  "DECEMBER",
+  "YES",
+  "SNAP",
+  "FIRST"
+ ],
+ "roles": {
+  "tash": "female_2",
+  "gramps": "best_friend"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "In this town, everyone gets one rewind a year... and I wasted mine on a sandwich.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "emoji": [
+     [
+      "🥪",
+      0.8,
+      0.14,
+      240
+     ]
+    ],
+    "camera": "push",
+    "big": "1 REWIND / YEAR",
+    "dez": null
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "Snap your fingers, and the last ten seconds undo. Time goes back. Your memory doesn't.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "One snap a year. Use it wisely."
+    },
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "January first, I drop a perfect sandwich. Face down.",
+   "speaker": "narrator",
+   "emotion": "sad",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "emoji": [
+     [
+      "🥪",
+      0.2,
+      0.6,
+      220
+     ]
+    ],
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Snap. Sandwich saved. Zero regrets.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "dez_smug",
+     "at": 0.4
+    },
+    "camera": "punch",
+    "big": "SNAP",
+    "dez": null
+   }
+  },
+  {
+   "text": "Eleven months later, I finally ask Tash out.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "DECEMBER",
+    "dez": null
+   }
+  },
+  {
+   "text": "So... wanna get food... like, a date?",
+   "speaker": "narrator",
+   "emotion": "scared",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Like... a date?"
+    },
+    "motion": "shiver",
+    "dez": null
+   }
+  },
+  {
+   "text": "Yes!",
+   "speaker": "tash",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Yes!"
+    },
+    "swap": {
+     "index": 0,
+     "to": "dez_smug",
+     "at": 0.4
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Best moment of my life... and then she snaps.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.6
+  },
+  {
+   "text": "Ten seconds gone. I'm standing there, about to ask again.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "dez_shocked",
+     "at": 0.3
+    },
+    "camera": "whip",
+    "big": "REWOUND",
+    "dez": null
+   }
+  },
+  {
+   "text": "You REWOUND my question?! Is that a no?!",
+   "speaker": "narrator",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Is that a NO?!"
+    },
+    "motion": "jump",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Nah. I wanted to ask first.",
+   "speaker": "tash",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "dez_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I wanted to ask first."
+    },
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Dez. Wanna go on a date with me?",
+   "speaker": "tash",
+   "emotion": "excited",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Wanna go on a date?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So she spent her whole year's rewind... just to ask me first.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "WHOLE YEAR",
+    "dez": null
+   }
+  },
+  {
+   "text": "And I spent mine... on a sandwich.",
+   "speaker": "narrator",
+   "emotion": "sad",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "emoji": [
+     [
+      "🥪",
+      0.8,
+      0.14,
+      240
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "What would YOU spend your one rewind on?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "WHAT'S YOURS?",
+    "dez": null
+   }
+  }
+ ]
+}

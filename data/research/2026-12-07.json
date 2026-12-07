@@ -31,7 +31,12 @@
     "tags": [],
     "duration": "PT1M37S"
    },
-   "rank": 1
+   "rank": 1,
+   "hook_structure": "Topic + emotional label in title ('Psychological Horror Hidden Inside...'): promises a hidden dark side of a known thing",
+   "emotional_triggers": "dread, curiosity",
+   "retention_techniques": "metadata only: unknown",
+   "why_it_works": "Hypothesis: 'hidden horror inside an ordinary thing' framing; 2nd day at the top (526x)",
+   "adaptation_idea": "True/facts videos framed as 'the hidden side of X' (structure only)"
   },
   {
    "platform": "youtube",
@@ -70,7 +75,12 @@
     ],
     "duration": "PT40S"
    },
-   "rank": 2
+   "rank": 2,
+   "hook_structure": "'UNBELIEVABLE real life stories' over Roblox-style avatars",
+   "emotional_triggers": "shock, curiosity",
+   "retention_techniques": "metadata only; compilation",
+   "why_it_works": "Hypothesis: blocky-avatar storytime with true-story framing keeps outperforming (381x)",
+   "adaptation_idea": "Blocky 3D look for true stories: we already render in this style"
   },
   {
    "platform": "youtube",
@@ -172,7 +182,12 @@
     "tags": [],
     "duration": "PT1M31S"
    },
-   "rank": 6
+   "rank": 6,
+   "hook_structure": "Joke-claim title ('graduated in cheating'), stick-figure office skit",
+   "emotional_triggers": "cringe, laughter, betrayal",
+   "retention_techniques": "metadata only",
+   "why_it_works": "Hypothesis: comic exaggeration of a cheating partner; tiny channel at 430x",
+   "adaptation_idea": "Comedy escalation of a partner's sneaky habit, cartoon cast"
   },
   {
    "platform": "youtube",
@@ -201,7 +216,12 @@
     ],
     "duration": "PT19S"
    },
-   "rank": 7
+   "rank": 7,
+   "hook_structure": "Question-form fact ('...had its own theatrical troupe?') on a 3D channel",
+   "emotional_triggers": "surprise",
+   "retention_techniques": "metadata only",
+   "why_it_works": "Hypothesis: obscure-but-true fact posed as a question",
+   "adaptation_idea": "Question hook for a FACTS video (fits our hook-style test)"
   },
   {
    "platform": "youtube",
@@ -288,7 +308,12 @@
     "tags": [],
     "duration": "PT51S"
    },
-   "rank": 10
+   "rank": 10,
+   "hook_structure": "Dilemma title: 'The groom is cheating... do you tell her?'",
+   "emotional_triggers": "moral tension, gossip",
+   "retention_techniques": "metadata only",
+   "why_it_works": "Hypothesis: viewer is put in the decision seat from the title",
+   "adaptation_idea": "End on a 'what would you do' decision; second-person framing"
   },
   {
    "platform": "youtube",
@@ -430,7 +455,12 @@
     "tags": [],
     "duration": "PT52S"
    },
-   "rank": 15
+   "rank": 15,
+   "hook_structure": "Mystery object hook 'The winning ticket nobody dared to cash'",
+   "emotional_triggers": "curiosity, suspense",
+   "retention_techniques": "metadata only",
+   "why_it_works": "Hypothesis: withheld reason in the title creates the open loop",
+   "adaptation_idea": "Open-loop titles that withhold the 'why'"
   },
   {
    "platform": "youtube",
@@ -509,7 +539,12 @@
     "tags": [],
     "duration": "PT1M48S"
    },
-   "rank": 18
+   "rank": 18,
+   "hook_structure": "AITA money-in-relationship question",
+   "emotional_triggers": "judgment, outrage",
+   "retention_techniques": "metadata only",
+   "why_it_works": "Hypothesis: money + couple + AITA reliably drives side-taking",
+   "adaptation_idea": "Who's-right couple money dispute (future slot)"
   },
   {
    "platform": "youtube",
@@ -610,7 +645,12 @@
     "tags": [],
     "duration": "PT1M39S"
    },
-   "rank": 21
+   "rank": 21,
+   "hook_structure": "'In This Town, [rule]' world-rule hook, Roblox animation",
+   "emotional_triggers": "curiosity, wish-fulfilment",
+   "retention_techniques": "metadata only",
+   "why_it_works": "Hypothesis: impossible town rule format still producing 10x outliers this week",
+   "adaptation_idea": "Our own world rule (one rewind a year) - today's v3"
   },
   {
    "platform": "youtube",
@@ -708,7 +748,12 @@
     "tags": [],
     "duration": "PT1M2S"
    },
-   "rank": 24
+   "rank": 24,
+   "hook_structure": "Con-man claim 'sold a fake country twice and got away with it'",
+   "emotional_triggers": "awe at audacity",
+   "retention_techniques": "metadata only",
+   "why_it_works": "Hypothesis: audacious-scam true stories travel; matches the Lustig idea we parked",
+   "adaptation_idea": "Audacious true con stories, verified, as a 12:00 option"
   },
   {
    "platform": "youtube",
@@ -3242,7 +3287,12 @@
     ],
     "duration": "PT43S"
    },
-   "rank": 108
+   "rank": 108,
+   "hook_structure": "AITA question title with a petty-neighbour conflict",
+   "emotional_triggers": "indignation, judgment",
+   "retention_techniques": "metadata only",
+   "why_it_works": "Hypothesis: small everyday dispute + judge-me question; 299x on a small channel",
+   "adaptation_idea": "Who's-right ending on a tiny everyday dispute"
   },
   {
    "platform": "youtube",
@@ -4373,6 +4423,45 @@
     "duration": "PT1M1S"
    },
    "rank": 146
+  },
+  {
+   "platform": "web (secondhand)",
+   "url": "https://virlo.ai/agents/roblox-storytelling-cg2spb",
+   "creator": "Virlo (vendor analysis)",
+   "title": "Roblox storytelling: 2.6K videos, 'In This Town' top theme",
+   "views": null,
+   "evidence_level": "text read (secondhand article)",
+   "hook_structure": "'In this town...' impossible rule; conflict within five seconds",
+   "emotional_triggers": "curiosity",
+   "retention_techniques": "n/a",
+   "why_it_works": "Secondhand vendor sample; not all from this month",
+   "adaptation_idea": "World-rule hooks with conflict by second 5"
+  },
+  {
+   "platform": "web (secondhand)",
+   "url": "https://virlo.ai/blog/storytime-ideas-for-tiktok",
+   "creator": "Virlo (vendor analysis)",
+   "title": "Storytime TikTok sample Oct 1-Nov 19 2026: avatar/animation 2.08x, mystery setup and cliffhanger hit rates highest",
+   "views": null,
+   "evidence_level": "text read (secondhand article)",
+   "hook_structure": "Mystery setup / cliffhanger openings",
+   "emotional_triggers": "curiosity",
+   "retention_techniques": "n/a",
+   "why_it_works": "Secondhand keyword sample; under-15s did best there",
+   "adaptation_idea": "Open with the mystery, not the backstory"
+  },
+  {
+   "platform": "web (secondhand)",
+   "url": "https://www.socialpilot.co/blog/tiktok-trends",
+   "creator": "SocialPilot",
+   "title": "TikTok trends Dec 1-10 2026: 'In This Town' deadpan stories rising; Brr Basket gifting",
+   "views": null,
+   "evidence_level": "text read (secondhand article)",
+   "hook_structure": "Deadpan world-rule story",
+   "emotional_triggers": "curiosity",
+   "retention_techniques": "n/a",
+   "why_it_works": "Secondhand round-up",
+   "adaptation_idea": "Deadpan delivery for the rule line"
   }
  ]
 }

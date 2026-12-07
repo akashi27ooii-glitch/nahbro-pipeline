@@ -132,3 +132,12 @@ Videos render as a blocky 3D world (think the animated storytime reels Steven pi
 - The first sentence in each new location gets an automatic establishing crane shot, so start a new place with a sentence of at least ~1.5 s.
 - Captions are big single words (config `caption_words: 1`).
 - High-concept "world rules" hooks work well with this look ("In this town, every lie...", "When you fall asleep here, you wake up in the clouds"). Write our own; never reuse another creator's premise or lines.
+
+## Learned so far
+
+From the weekly review (`logs/weekly/`). Small samples: groups of 3-8 videos, one week of data. Treat as direction, not law.
+
+- 2026-12-07: FICTION with on-screen characters beat TRUE STORY (+0.46 over 6 videos vs -0.26 over 3). Next week: keep the 12:00 true slot, but tell true stories with a cast stand-in, escalation and a comment question; the 20:30 slot goes to FICTION/INTERNET STORY unless a true story clearly scores higher.
+- 2026-12-07: 35-50 s videos beat 50 s+ (+0.58 vs -0.21, 5 videos each). Aim for about 110-140 words (we run about 2.7 spoken words per second).
+- 2026-12-07: Videos with speech bubbles beat those without (+0.38 over 8 vs -0.95 over 3; the no-bubble ones were also our first-day videos, so this is partly confounded). Keep 3+ bubble lines per story.
+- Experiment running from 2026-12-07: hook_style statement vs question. Alternate the two across each day's videos (flip the order daily); keep everything else as usual until both arms have 6+ videos.

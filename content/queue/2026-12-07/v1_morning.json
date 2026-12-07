@@ -1,0 +1,392 @@
+{
+ "concept": "lawnchair-larry",
+ "viral_score": 75.0,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "unbelievable true story",
+ "structure": "cold-open altitude claim -> the chill plan -> absurd packing list -> rope snaps -> pilots spot him -> shoots his own balloons -> power lines -> arrest and fine -> his one-line reason -> where the chair is now -> would you go up?",
+ "hook_style": "statement",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "He tied 42 balloons to a lawn chair and hit 16,000 feet",
+ "caption": "July 2, 1982. A lawn chair, 42 helium weather balloons and a pellet gun. Would you have gone up?",
+ "hashtags": "#truestory #lawnchairlarry #history #crazystory #storytime",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lawnchair_Larry_flight",
+  "https://www.smithsonianmag.com/air-space-magazine/flying-lawn-chair-180972974/",
+  "https://guinnessworldrecords.com/news/2025/5/lawnchair-larry-the-man-who-ascended-16000-ft-in-a-chair-tied-to-helium-balloons",
+  "https://ripleys.com/stories/lawn-chair-larry"
+ ],
+ "highlight": [
+  "42",
+  "LAWN",
+  "CHAIR",
+  "SIXTEEN",
+  "THOUSAND",
+  "GUN",
+  "SNAPPED",
+  "PILOTS",
+  "POWER",
+  "SMITHSONIAN"
+ ],
+ "roles": {
+  "jay": "best_friend"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "In 1982, a guy tied 42 weather balloons to a lawn chair... and ended up at sixteen thousand feet.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "punch",
+    "big": "16,000 FT",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Larry Walters just wanted to float over the desert and chill.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🎈",
+      0.8,
+      0.14,
+      260
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "He packed a parachute, sandwiches, beer...",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_smug",
+      0.4,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🥪",
+      0.82,
+      0.4,
+      200
+     ]
+    ],
+    "big": "THE GEAR",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "and a pellet gun, to pop balloons when he wanted to land.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "big": "A GUN?",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "HAHA, bro brought a gun to land a chair.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "Then the rope holding him down...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "snapped.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.3
+    },
+    "camera": "shake",
+    "motion": "jump",
+    "big": "SNAPPED",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "He didn't float. He launched.",
+   "speaker": "narrator",
+   "emotion": "scared",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "shiver",
+    "big": "16,000 FT",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Airline pilots flew past and spotted a man... in a lawn chair.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "✈️",
+      0.8,
+      0.13,
+      240
+     ]
+    ],
+    "shot": "wide",
+    "dez": "smug"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "So Larry started shooting his own balloons.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "jay_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "punch",
+    "emoji": [
+     [
+      "🎈",
+      0.2,
+      0.14,
+      220
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Then he dropped the gun.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "smug"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Coming down, he hit power lines, and a whole neighborhood went dark.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "⚡",
+      0.8,
+      0.14,
+      240
+     ]
+    ],
+    "camera": "shake",
+    "big": "BLACKOUT",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "He got arrested, and fined fifteen hundred dollars.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "$1,500",
+    "dez": null
+   }
+  },
+  {
+   "text": "His explanation? A man can't just sit around.",
+   "speaker": "jay",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "A man can't just sit around."
+    },
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Bro said that... about a chair.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "And that lawn chair? It's in the Smithsonian now.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "big": "SMITHSONIAN",
+    "dez": null
+   }
+  },
+  {
+   "text": "Would you have gone up?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "stamp": "WOULD YOU GO UP?",
+    "dez": "smug"
+   }
+  }
+ ]
+}

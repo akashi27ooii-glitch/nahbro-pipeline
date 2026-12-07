@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-07",
+ "concepts": [
+  {
+   "slug": "lawnchair-larry",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "1982: a man tied 42 helium weather balloons to a lawn chair to float over the desert, the rope snapped and he ended up at 16,000 feet, seen by airline pilots, shot his own balloons with a pellet gun, landed in power lines and got fined.",
+   "hook": "In 1982, a guy tied 42 weather balloons to a lawn chair... and ended up at sixteen thousand feet.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/TH9y-71K75g: research 12-06 top outlier (958x) - true story told as a list of absurd gear and escalating problems (structure only)",
+    "https://virlo.ai/agents/roblox-storytelling-cg2spb: blocky-avatar stories put conflict inside the first five seconds (secondhand)"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 5,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 9,
+    "audience": 6
+   },
+   "why": "Absurd stakes in the first line, every beat escalates (gear, snap, altitude, pilots, gun, power lines, fine), and our new sky set fits; true stories have been below our average so audience is 6.",
+   "viral_score": 75.0,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?"
+   ],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "eiffel-tower-sold",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "1925: a con man posed as a French official, told scrap dealers the Eiffel Tower was being torn down, and sold it to one of them; the buyer was too embarrassed to report it.",
+   "hook": "A guy once sold the Eiffel Tower. And the buyer was too embarrassed to call the police.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/TH9y-71K75g: research 12-06 outlier - historic con/escape told step by step (structure only)"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 4,
+    "originality": 5,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 6,
+    "audience": 5
+   },
+   "why": "Famous hook but widely covered (originality 5); sources disagree on the second sale and the money, so it would have to stay thin.",
+   "viral_score": 65.4,
+   "weaknesses": [
+    "relatability 4/10: Has the viewer lived, feared or seen this situation?",
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research.",
+    "audience 5/10: Fit with our audience and what our own data says is working."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "lightning-ranger",
+   "label": "FACTS",
+   "category": "crazy facts",
+   "logline": "A US park ranger is listed by Guinness as struck by lightning seven times and survived all of them.",
+   "hook": "One man got struck by lightning seven times. And he survived every single one.",
+   "inspired_by": [
+    "research 12-06: facts shorts with a single impossible number (pattern)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 4,
+    "originality": 5,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 6,
+    "audience": 4
+   },
+   "why": "Strong number hook but well known; our FACTS videos are lowest (-0.87, small sample) so audience 4.",
+   "viral_score": 61.0,
+   "weaknesses": [
+    "relatability 4/10: Has the viewer lived, feared or seen this situation?",
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research.",
+    "audience 4/10: Fit with our audience and what our own data says is working."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "saved-as-do-not-answer",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "He finds out his girlfriend saved him in her phone as 'DO NOT ANSWER'; her excuse makes sense; then he sees her ex is 'DO NOT ANSWER 2'; then she checks how HE saved her.",
+   "hook": "What would you do if your girlfriend saved you in her phone as 'DO NOT ANSWER'?",
+   "inspired_by": [
+    "our data: FICTION relationship drama with character bubbles is our best group (+0.49, 3 videos; bubbles +0.38 vs -0.95)",
+    "https://virlo.ai/blog/storytime-ideas-for-tiktok: mystery-setup and cliffhanger openings had the highest hit rates in their storytime sample (secondhand)",
+    "https://www.youtube.com/shorts/PdiZj0VZVME: research 12-07 outlier (23x) - put the viewer in the decision seat from line one (structure only)"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 9,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 9,
+    "comments": 9,
+    "visual": 7,
+    "audience": 9
+   },
+   "why": "Everyone has seen contact names; double reversal; ends on 'what's yours saved as?' which invites comments.",
+   "viral_score": 82.4,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "rewind-on-a-sandwich",
+   "label": "FICTION",
+   "category": "crazy relationship story",
+   "logline": "In this town everyone gets one rewind a year; he wasted his on a dropped sandwich in January; in December he asks Mia out, and the next day she has no memory of saying yes, because she used her rewind on it.",
+   "hook": "In this town, everyone gets one rewind a year... and I wasted mine on a sandwich.",
+   "inspired_by": [
+    "https://www.socialpilot.co/blog/tiktok-trends: 'In this town' deadpan stories listed as rising for Dec 1-10 (secondhand)",
+    "https://virlo.ai/agents/roblox-storytelling-cg2spb: impossible town rule hooks, top theme in their sample (secondhand)",
+    "https://www.youtube.com/shorts/EnlO50f8Rj0: research 12-07 outlier (10x) - 'In This Town' rule hook still working this week (format only, our own rule)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 6,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 7,
+    "comments": 8,
+    "visual": 8,
+    "audience": 7
+   },
+   "why": "Our own world rule on a rising format; romantic twist plus second twist; our Dec 4 'in this town' video was near average (+0.09).",
+   "viral_score": 75.3,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "losing-at-bowling",
+   "label": "FICTION",
+   "category": "funny confession",
+   "logline": "For three years he's lost at bowling on purpose so his girlfriend's dad can win; at Christmas the dad confesses he's been losing on purpose too; then the girlfriend reveals she's the one who never needed to.",
+   "hook": "I've been losing at bowling on purpose for three years... for my girlfriend's dad.",
+   "inspired_by": [
+    "our data: confession hooks above average (+0.74, 3 videos, low confidence)",
+    "https://www.youtube.com/shorts/tT1INWLi8EU: research 12-06 outlier (22x) - family-member 'never until today' setup (structure only)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 7,
+    "audience": 8
+   },
+   "why": "Mirror twist (both pretending), new gramps character fits the dad, wholesome-funny for sharing with family.",
+   "viral_score": 75.1,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "gingerbread-roommate",
+   "label": "FICTION",
+   "category": "who's right",
+   "logline": "Her roommate ate the roof of her gingerbread house the night before the office contest, says it's food; then enters his own house made of her leftovers.",
+   "hook": "My roommate ate the roof off my gingerbread house... the night before the contest.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/7zP-QjfwCek: research 12-06 AITA outlier (21x) - judge-me ending (structure only)",
+    "our data: who's right Secret Santa video was our best (+1.32, 1 video)"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 7,
+    "curiosity": 7,
+    "relatability": 8,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 9,
+    "visual": 7,
+    "audience": 8
+   },
+   "why": "Seasonal, picks a side; but 'wants half of my prize' shape repeats Dec 5 too closely.",
+   "viral_score": 72.8,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.4,
+  "emotion": 1.1,
+  "curiosity": 1.2,
+  "relatability": 1.0,
+  "originality": 0.8,
+  "retention": 1.2,
+  "shareability": 1.0,
+  "comments": 1.0,
+  "visual": 0.7,
+  "audience": 0.6
+ }
+}
