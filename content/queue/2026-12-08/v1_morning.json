@@ -1,0 +1,383 @@
+{
+ "concept": "ghost-army-balloons",
+ "viral_score": 75.0,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "unbelievable true story",
+ "structure": "question hook -> who they were -> trick 1 balloons -> trick 2 speakers -> trick 3 fake radio -> biggest con at the Rhine -> it worked -> lives saved -> secret until 1996 -> genius or hilarious?",
+ "hook_style": "question",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "The US Army fooled the Nazis with inflatable tanks",
+ "caption": "The Ghost Army: about 1,100 soldiers, many of them artists, faked whole divisions in WWII. Kept secret until 1996. Genius or hilarious?",
+ "hashtags": "#truestory #history #ww2 #ghostarmy #didyouknow",
+ "sources": [
+  "https://www.smithsonianmag.com/history/how-the-ghost-army-of-wwii-used-art-to-deceive-the-nazis-180980336/",
+  "https://www.history.com/news/ghost-army-world-war-ii",
+  "https://www.nationalww2museum.org/war/articles/ghost-army-canvas-and-camouflage",
+  "https://www.militarytimes.com/news/your-army/2024/03/21/ghost-army-masters-of-wwii-deception-awarded-congressional-gold-medal/"
+ ],
+ "highlight": [
+  "BALLOONS",
+  "ARTISTS",
+  "FIFTEEN",
+  "FAKE",
+  "SIX",
+  "HUNDRED",
+  "1996",
+  "SECRET"
+ ],
+ "voice": "",
+ "roles": {},
+ "sentences": [
+  {
+   "text": "What if your whole army was... made of balloons?",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.55
+     ]
+    ],
+    "emoji": [
+     [
+      "🎈",
+      0.2,
+      0.18,
+      300
+     ]
+    ],
+    "camera": "punch",
+    "dez": null,
+    "big": "BALLOON ARMY?"
+   }
+  },
+  {
+   "text": "In World War Two, America built a secret unit of about eleven hundred men. Lots of them, artists.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral",
+    "big": "1,100 MEN"
+   }
+  },
+  {
+   "text": "Their job? Fake an entire army.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.55
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Fake a whole ARMY?"
+    },
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "They pumped up rubber tanks and parked them where enemy planes could see them.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🪖",
+      0.75,
+      0.5,
+      320
+     ]
+    ],
+    "camera": "whip",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Bro. Those are pool toys.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.55
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Those are pool toys."
+    },
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Speakers on trucks blasted recorded troop noises you could hear up to fifteen miles away.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🔊",
+      0.8,
+      0.3,
+      300
+     ]
+    ],
+    "camera": "shake",
+    "dez": "shocked",
+    "big": "15 MILES"
+   }
+  },
+  {
+   "text": "Radio guys faked messages, copying real operators' style...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "mia_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "so the enemy heard a division that wasn't there.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.55
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "dez_shocked",
+     "at": 0.5
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "The biggest? March 1945, the Rhine River.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Over six hundred fake vehicles, posing as two whole divisions, ten miles from the real crossing.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "whip",
+    "dez": "shocked",
+    "big": "600 FAKES"
+   }
+  },
+  {
+   "text": "And the real army crossed with little resistance.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.55
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "dez_shocked",
+     "at": 0.6
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, they won with balloons?",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.55
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "They won with BALLOONS?"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "Estimates say they saved fifteen to thirty thousand American lives.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral",
+    "big": "15,000-30,000 LIVES"
+   }
+  },
+  {
+   "text": "And the craziest part...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.55
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.6
+  },
+  {
+   "text": "it stayed secret until 1996.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.55
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "dez_shocked",
+     "at": 0.4
+    },
+    "camera": "punch",
+    "dez": null,
+    "big": "SECRET"
+   }
+  },
+  {
+   "text": "Genius, or the funniest way to fight a war?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.55
+     ]
+    ],
+    "camera": "punch",
+    "dez": null,
+    "stamp": "GENIUS OR GOOFY?"
+   }
+  }
+ ]
+}

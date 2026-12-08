@@ -1,0 +1,460 @@
+{
+ "concept": "price-tag-town",
+ "viral_score": 79.6,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "crazy relationship story",
+ "structure": "world-rule question hook -> rule shown on a friend -> his gift is $3.99 -> public shame -> her gift is $2,400 -> touched -> bank text: it was his card -> she throws his own line back -> who's worse?",
+ "hook_style": "question",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "In this town, every gift shows its real price over your head",
+ "caption": "Mine said $3.99. Hers said $2,400. Then my bank texted me. Who's worse? (Fictional story)",
+ "hashtags": "#inthistown #storytime #christmas #couples #plottwist",
+ "sources": [],
+ "highlight": [
+  "PRICE",
+  "THREE",
+  "NINETY-NINE",
+  "THOUSAND",
+  "CARD",
+  "THOUGHT"
+ ],
+ "voice": "",
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "tash": "female_2",
+  "jay": "best_friend"
+ },
+ "sentences": [
+  {
+   "text": "What if every gift you gave showed its real price... floating over your head?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.7
+    },
+    "camera": "punch",
+    "dez": "shocked",
+    "big": "$???"
+   }
+  },
+  {
+   "text": "In this town, that's just how Christmas works.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "My boy Jay hands Tash a necklace, and ding... two hundred dollars.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🎁",
+      0.5,
+      0.6,
+      220
+     ]
+    ],
+    "dez": "smug",
+    "big": "$200"
+   }
+  },
+  {
+   "text": "HAHA, babe, I love it!",
+   "speaker": "tash",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Babe, I LOVE it!"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then it's my turn.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "I hand Mia a little box, and over my head it says...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🎁",
+      0.5,
+      0.6,
+      200
+     ]
+    ],
+    "dez": null
+   },
+   "pause_after": 0.6
+  },
+  {
+   "text": "Three ninety-nine.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "mia_shocked",
+     "at": 0.3
+    },
+    "camera": "punch",
+    "dez": "shocked",
+    "big": "$3.99"
+   }
+  },
+  {
+   "text": "Three dollars and ninety-nine CENTS?",
+   "speaker": "mia",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Three NINETY-NINE?"
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "It's the thought that counts!",
+   "speaker": "kai",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "It's the THOUGHT that counts!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Then Mia hands me her gift, and over her head...",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "two thousand four hundred dollars.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "camera": "push",
+    "dez": null,
+    "big": "$2,400"
+   }
+  },
+  {
+   "text": "Babe... you spent that on me?",
+   "speaker": "kai",
+   "emotion": "sad",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "You spent that on ME?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "I'm almost crying. It's a whole new gaming setup.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🎮",
+      0.8,
+      0.3,
+      260
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Then my phone buzzes...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Bank",
+     "text": "Purchase approved: $2,400.00"
+    },
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.6
+  },
+  {
+   "text": "She put it on MY card.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_angry",
+     "at": 0.4
+    },
+    "camera": "shake",
+    "dez": "shocked",
+    "big": "MY CARD"
+   }
+  },
+  {
+   "text": "Relax. It's the thought that counts.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "It's the thought that counts."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So who's worse: three ninety-nine guy, or my-card girl?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "punch",
+    "dez": null,
+    "stamp": "WHO'S WORSE?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-08",
+ "concepts": [
+  {
+   "slug": "ghost-army-balloons",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "WWII: about 1,100 US soldiers, many of them artists, used inflatable tanks, 15-mile speakers and fake radio to impersonate whole divisions; at the Rhine in March 1945 600+ dummies drew the Germans away, and the unit stayed secret until 1996.",
+   "hook": "What if your whole army was... made of balloons?",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/RZ7juf4Ufe8: research 12-08 outlier (39.75x) - 'fake army beats real army' contradiction hook (topic family only, our own telling)",
+    "https://www.youtube.com/shorts/rMfTySX6rG8: research 12-08 (6.26x) - military trickery as a superlative claim",
+    "SPEC Learned so far 12-07: true stories told with a cast stand-in, escalation and a comment question"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 5,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 9,
+    "audience": 6
+   },
+   "why": "Contradiction hook backed by two same-day history outliers; every beat is a new trick (balloons, speakers, fake radio, fake generals); true stories have trailed our fiction so audience stays 6.",
+   "viral_score": 75.0,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?"
+   ],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "eiffel-tower-sold",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "1925: a con man posed as a French official and sold the Eiffel Tower to a scrap dealer, who was too embarrassed to report it.",
+   "hook": "A guy once sold the Eiffel Tower. And the buyer was too embarrassed to call the police.",
+   "inspired_by": [
+    "research 12-07 history outliers: con/heist stories told beat by beat"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 4,
+    "originality": 5,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 7,
+    "audience": 6
+   },
+   "why": "Strong claim but widely retold (lower originality); fewer visual turns than the Ghost Army.",
+   "viral_score": 64.1,
+   "weaknesses": [
+    "relatability 4/10: Has the viewer lived, feared or seen this situation?",
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "work-party-cousin",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "Kai's girlfriend introduces him at her office holiday party as her cousin; he learns she told coworkers her boyfriend is a pilot, then a man in a pilot uniform walks in asking for Mia.",
+   "hook": "My girlfriend brought me to her work Christmas party... and introduced me as her cousin.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/maRTibZvaUI: research 12-08 (22x) - public-party humiliation with a reversal (structure only)",
+    "https://www.youtube.com/shorts/PdiZj0VZVME: research 12-08 (25x) - end on a direct 'would you...?' choice"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 8,
+    "curiosity": 9,
+    "relatability": 7,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 8,
+    "audience": 9
+   },
+   "why": "Relationship drama is our best category; the cousin line is an instant contradiction, the pilot lie opens a second mystery and the uniform is a visual double twist.",
+   "viral_score": 82.4,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "price-tag-town",
+   "label": "FICTION",
+   "category": "crazy relationship story",
+   "logline": "In this town every gift shows its real price over the giver's head: Kai's present to Mia reads $3.99, hers to him reads $2,400... because she put it on his card.",
+   "hook": "What if every gift you gave showed its real price... floating over your head?",
+   "inspired_by": [
+    "https://www.socialpilot.co/blog/tiktok-trends: #inthistown world-rule stories marked Rising (secondhand)",
+    "https://www.youtube.com/shorts/ZRRuk9GWE1k: research 12-08 world-rule short (4.4x)",
+    "our 12-04 red-flag-town (world rule with visible counter)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 9,
+    "audience": 8
+   },
+   "why": "Holiday-timely world rule with a big on-screen number that escalates; double payoff ($3.99 shame, then her $2,400 was on his card). World-rule formats are maturing, so originality must carry it.",
+   "viral_score": 79.6,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "thermostat-ghost",
+   "label": "FICTION",
+   "category": "funny situation",
+   "logline": "Two roommates blame each other for the thermostat changing every night; a camera reveals a third person has secretly lived in their closet for three weeks, and she wants to split the heating bill.",
+   "hook": "Me and my roommate fought over the thermostat for three weeks. Turns out there were three of us.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/D8XmvBFGi30: research 12-08 thermostat-fight short (5.4x) - shared winter household conflict (premise family only, our own twist)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 7,
+    "visual": 7,
+    "audience": 7
+   },
+   "why": "Very relatable winter conflict with a creepy-funny reveal; the hook gives away part of the twist.",
+   "viral_score": 73.6,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "cookie-swap-heist",
+   "label": "FICTION",
+   "category": "who's right",
+   "logline": "At the office cookie swap a coworker brings one store pack and leaves with three dozen of mine; I take them back off her desk, she reports me to HR, and HR shows up with a container of his own.",
+   "hook": "Is it stealing if you steal back your own cookies?",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/tRxKqlwY9Mo: research 12-08 (152x tiny median) - petty office food dispute ending in a verdict (premise family only)",
+    "our 12-05 Secret Santa who's-right (best performer)"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 7,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 5,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 9,
+    "visual": 6,
+    "audience": 8
+   },
+   "why": "Who's-right office holiday drama won last week, but it sits too close to the research brownie short and our own Secret Santa video.",
+   "viral_score": 70.1,
+   "weaknesses": [
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "kfc-christmas-japan",
+   "label": "FACTS",
+   "category": "crazy facts",
+   "logline": "Christmas traditions that sound fake but are real (KFC Christmas dinner in Japan and others).",
+   "hook": "In Japan, millions of people eat KFC for Christmas dinner.",
+   "inspired_by": [
+    "seasonal; facts countdown format"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 5,
+    "curiosity": 6,
+    "relatability": 6,
+    "originality": 4,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 5,
+    "audience": 4
+   },
+   "why": "Timely, but list-of-facts videos are our worst performers and this one is heavily recycled.",
+   "viral_score": 57.8,
+   "weaknesses": [
+    "emotion 5/10: Strength of the feeling it triggers (outrage, cringe, awe, laughter, sympathy).",
+    "originality 4/10: Fresh angle vs the last 30 days of ours and what's saturated in research.",
+    "visual 5/10: Can our cast/props show it with movement, reactions, punchlines?",
+    "audience 4/10: Fit with our audience and what our own data says is working."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.4,
+  "emotion": 1.1,
+  "curiosity": 1.2,
+  "relatability": 1.0,
+  "originality": 0.8,
+  "retention": 1.2,
+  "shareability": 1.0,
+  "comments": 1.0,
+  "visual": 0.7,
+  "audience": 0.6
+ }
+}

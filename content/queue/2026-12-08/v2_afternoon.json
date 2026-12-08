@@ -1,0 +1,431 @@
+{
+ "concept": "work-party-cousin",
+ "viral_score": 82.4,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "structure": "statement hook -> she doubles down -> coworker reveals the pilot boyfriend -> uniform walks in -> she hired him -> boss hires the fake pilot -> play along or blow it up?",
+ "hook_style": "statement",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "My girlfriend introduced me at her work party as her cousin",
+ "caption": "Then her 'pilot boyfriend' walked in. Do I keep playing the cousin? (Fictional story)",
+ "hashtags": "#storytime #relationships #christmasparty #plottwist #funny",
+ "sources": [],
+ "highlight": [
+  "COUSIN",
+  "PILOT",
+  "HIRED",
+  "PROMOTION",
+  "BOSS"
+ ],
+ "voice": "",
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "tash": "female_2",
+  "jay": "bully"
+ },
+ "sentences": [
+  {
+   "text": "My girlfriend brought me to her work Christmas party... and introduced me as her cousin.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "mia_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "kai_shocked",
+     "at": 0.75
+    },
+    "camera": "punch",
+    "dez": "shocked",
+    "big": "COUSIN?!"
+   }
+  },
+  {
+   "text": "Everyone, this is my cousin, Kai!",
+   "speaker": "mia",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "mia_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "This is my cousin, Kai!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Cousin. We've been dating for two years.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Babe. Why am I your cousin?",
+   "speaker": "kai",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "mia_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Why am I your COUSIN?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Just go with it. Please.",
+   "speaker": "mia",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "mia_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Just go with it."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So I grab a drink, and her coworker Tash walks over.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Oh, the cousin! Mia's boyfriend is a pilot, right?",
+   "speaker": "tash",
+   "emotion": "excited",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "He's a PILOT!"
+    },
+    "dez": null,
+    "big": "PILOT?"
+   }
+  },
+  {
+   "text": "I am not a pilot. I sell phones at the mall.",
+   "speaker": "narrator",
+   "emotion": "sad",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "smug"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Then the door opens...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.6
+  },
+  {
+   "text": "and a guy in a full pilot uniform walks in.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Evening. I'm here for Mia.",
+   "speaker": "jay",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I'm here for Mia."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Babe. Explain. Now.",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "mia_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Explain. NOW."
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "He's fake! I hired him! My boss only promotes impressive people!",
+   "speaker": "mia",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "mia_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I HIRED him!"
+    },
+    "dez": null,
+    "big": "RENTED PILOT"
+   }
+  },
+  {
+   "text": "Okay. Weird, but I can live with that...",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "until her boss shakes the fake pilot's hand and offers HIM a job.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "jay_shocked",
+     "at": 0.7
+    },
+    "camera": "punch",
+    "dez": "shocked",
+    "big": "HE GOT HIRED"
+   }
+  },
+  {
+   "text": "Welcome aboard, Captain!",
+   "speaker": "gramps",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Welcome aboard, Captain!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Now the fake boyfriend works there, and I'm still the cousin. Play along, or blow it up?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": null,
+    "stamp": "COUSIN FOREVER?"
+   }
+  }
+ ]
+}

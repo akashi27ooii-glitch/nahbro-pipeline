@@ -126,7 +126,12 @@
     ],
     "duration": "PT1M1S"
    },
-   "rank": 4
+   "rank": 4,
+   "hook_structure": "Number + impossible outcome ('1000 dummies beat an army')",
+   "emotional_triggers": "awe, curiosity",
+   "retention_techniques": "metadata only: unknown",
+   "why_it_works": "Hypothesis: 'fake army wins' is a contradiction hook; war-strategy history is overperforming (39.75x)",
+   "adaptation_idea": "True story of WWII deception units told as escalating tricks (structure only)"
   },
   {
    "platform": "youtube",
@@ -149,7 +154,12 @@
     "tags": [],
     "duration": "PT1M31S"
    },
-   "rank": 5
+   "rank": 5,
+   "hook_structure": "Title states a punchline-label about a partner ('graduated in cheating'): the joke is the premise",
+   "emotional_triggers": "cringe, laughter, suspicion",
+   "retention_techniques": "metadata only: unknown",
+   "why_it_works": "Hypothesis: comedic exaggeration of a cheating partner; tiny channel at 819x its median, so sample is noisy",
+   "adaptation_idea": "Partner whose excuses are absurdly 'professional' - escalating excuse structure, our own premise"
   },
   {
    "platform": "youtube",
@@ -259,7 +269,12 @@
     "tags": [],
     "duration": "PT51S"
    },
-   "rank": 9
+   "rank": 9,
+   "hook_structure": "Second-person dilemma question ('Do you tell her?')",
+   "emotional_triggers": "moral tension",
+   "retention_techniques": "metadata only: unknown",
+   "why_it_works": "Hypothesis: direct question to viewer forces a comment (25x)",
+   "adaptation_idea": "End our relationship story on a direct 'would you tell?' choice"
   },
   {
    "platform": "youtube",
@@ -297,7 +312,12 @@
     ],
     "duration": "PT2M2S"
    },
-   "rank": 10
+   "rank": 10,
+   "hook_structure": "Public humiliation + 'Until...' cliffhanger in title",
+   "emotional_triggers": "outrage, schadenfreude",
+   "retention_techniques": "metadata only: unknown",
+   "why_it_works": "Hypothesis: public-setting betrayal with reversal promised (22x)",
+   "adaptation_idea": "Public reveal at a holiday party that flips on the person who set it up"
   },
   {
    "platform": "youtube",
@@ -485,7 +505,12 @@
     "tags": [],
     "duration": "PT1M"
    },
-   "rank": 17
+   "rank": 17,
+   "hook_structure": "Windfall premise ('accidentally received $10 million')",
+   "emotional_triggers": "greed, curiosity",
+   "retention_techniques": "metadata only: unknown",
+   "why_it_works": "Hypothesis: money-windfall + animation (11x)",
+   "adaptation_idea": "Windfall/what-would-you-do structure for a future fiction"
   },
   {
    "platform": "youtube",
@@ -587,7 +612,12 @@
     "tags": [],
     "duration": "PT1M8S"
    },
-   "rank": 21
+   "rank": 21,
+   "hook_structure": "Superlative claim ('greatest camouflage trick in history')",
+   "emotional_triggers": "awe, curiosity",
+   "retention_techniques": "metadata only: unknown",
+   "why_it_works": "Hypothesis: military trickery is a repeat winner on the same day as the dummy-army short (6.26x)",
+   "adaptation_idea": "Same: Ghost Army inflatable-tank story with our cast as stand-ins"
   },
   {
    "platform": "youtube",
@@ -656,7 +686,12 @@
     "tags": [],
     "duration": "PT44S"
    },
-   "rank": 24
+   "rank": 24,
+   "hook_structure": "Shared-domestic conflict ('fighting over a thermostat')",
+   "emotional_triggers": "relatability, laughter",
+   "retention_techniques": "metadata only: unknown",
+   "why_it_works": "Hypothesis: universal winter household conflict (5.4x)",
+   "adaptation_idea": "Thermostat war with a third-party twist - our own story"
   },
   {
    "platform": "youtube",
@@ -1193,7 +1228,12 @@
     "tags": [],
     "duration": "PT27S"
    },
-   "rank": 41
+   "rank": 41,
+   "hook_structure": "World-rule hook ('When you laugh, you float')",
+   "emotional_triggers": "whimsy, curiosity",
+   "retention_techniques": "metadata only: unknown",
+   "why_it_works": "Hypothesis: #inthistown world-rule format still pulling (4.4x); matches SocialPilot 'Rising' tag",
+   "adaptation_idea": "Our own world rule tied to the holiday season (gift prices visible)"
   },
   {
    "platform": "youtube",
@@ -3069,7 +3109,12 @@
     ],
     "duration": "PT1M1S"
    },
-   "rank": 105
+   "rank": 105,
+   "hook_structure": "AITA question in title about taking back food from the office",
+   "emotional_triggers": "righteous anger, pettiness",
+   "retention_techniques": "metadata only: unknown",
+   "why_it_works": "Hypothesis: small petty office dispute invites side-picking; 152x a tiny median",
+   "adaptation_idea": "Petty holiday-office dispute ending in 'who's wrong?' - our own premise, different object and twist"
   },
   {
    "platform": "youtube",
@@ -3099,7 +3144,12 @@
     ],
     "duration": "PT43S"
    },
-   "rank": 106
+   "rank": 106,
+   "hook_structure": "AITA question: neighbour petty revenge",
+   "emotional_triggers": "pettiness, justice",
+   "retention_techniques": "metadata only: unknown",
+   "why_it_works": "Hypothesis: neighbour feud with a petty retaliation; 238x a tiny median (noisy)",
+   "adaptation_idea": "Petty-retaliation escalation between neighbours/roommates, ends with a vote"
   },
   {
    "platform": "youtube",
@@ -4410,6 +4460,49 @@
     "duration": "PT11S"
    },
    "rank": 148
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.socialpilot.co/blog/tiktok-trends",
+   "creator": "SocialPilot (trend round-up)",
+   "title": "#inthistown deadpan Roblox stories marked Rising, Dec 1-10 2026; 'Numbers' by TEMPOREX sound 435.2K videos",
+   "views": null,
+   "evidence_level": "secondhand",
+   "category": "trend",
+   "hook_structure": "'In this town...' world rule, deadpan delivery",
+   "emotional_triggers": "whimsy, curiosity",
+   "retention_techniques": "secondhand: one rule, escalating consequences",
+   "why_it_works": "Hypothesis: a strange rule sets an open question in one line",
+   "adaptation_idea": "Our own holiday world rule (price tags over gifts)"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": "Virlo (trend tracker)",
+   "title": "'In this town everybody goes out partying except me' fading (1,730 videos); 'In This Town Everyone Gets a Sweater on December 3rd' listed; 'POV: You're the Villain But...' listed",
+   "views": null,
+   "evidence_level": "secondhand",
+   "category": "trend",
+   "hook_structure": "World rule / POV villain",
+   "emotional_triggers": "whimsy",
+   "retention_techniques": "secondhand: unknown",
+   "why_it_works": "Hypothesis: format is mature (some variants fading) so the rule itself must be fresh",
+   "adaptation_idea": "Keep world-rule hooks but with an original rule and a relationship twist"
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.socialpilot.co/blog/instagram-reels-trends",
+   "creator": "SocialPilot (trend round-up)",
+   "title": "Dec 2-10 2026: 'Give Me a Sign' template (89K Reels), 'Comment December to Manifest' (1.1M), holiday sounds",
+   "views": null,
+   "evidence_level": "secondhand",
+   "category": "trend",
+   "hook_structure": "Comment-prompt openers",
+   "emotional_triggers": "hope, participation",
+   "retention_techniques": "secondhand: comment prompt",
+   "why_it_works": "Hypothesis: explicit comment prompts drive engagement on Reels",
+   "adaptation_idea": "Keep ending on a concrete choice the viewer can type in one word"
   }
- ]
+ ],
+ "writer_notes": "Reddit failed (HTTP 403). TikTok/IG/X covered only by secondhand trend round-ups (SocialPilot, Virlo, BuzzFeed); Ranker AITA roundup fetch failed; Mary Sue/Daily Dot AITA tag pages were stale (newest items Feb 2026 / Sep 2025) and not used."
 }
