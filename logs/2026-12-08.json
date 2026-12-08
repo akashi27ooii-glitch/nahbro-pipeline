@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-08",
+  "started": "2026-12-08T05:41:18.029185-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "The US Army fooled the Nazis with inflatable tanks",
+      "voice": "cast: am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-08/2026-12-08_v1_morning.mp4",
+      "seconds": 57.8,
+      "preview": "logs/previews/2026-12-08_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-08/2026-12-08_v1_morning.mp4",
+      "scheduled_for": "2026-12-08T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b17e1408962363c2500bfdf",
+          "status": "scheduled",
+          "dueAt": "2026-12-08T17:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b17e14107c0aaa851d6b026",
+          "status": "scheduled",
+          "dueAt": "2026-12-08T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "My girlfriend introduced me at her work party as her cousin",
+      "voice": "cast: af_bella, af_heart, am_fenrir, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-08/2026-12-08_v2_afternoon.mp4",
+      "seconds": 52.1,
+      "preview": "logs/previews/2026-12-08_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-08/2026-12-08_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-08T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b17e3a38d4c04cb21ef35db",
+          "status": "scheduled",
+          "dueAt": "2026-12-08T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b17e3a48962363c25025e1f",
+          "status": "scheduled",
+          "dueAt": "2026-12-08T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "In this town, every gift shows its real price over your head",
+      "voice": "cast: af_bella, af_heart, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-08/2026-12-08_v3_evening.mp4",
+      "seconds": 45.6,
+      "preview": "logs/previews/2026-12-08_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-08/2026-12-08_v3_evening.mp4",
+      "scheduled_for": "2026-12-08T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b17e5d607c0aaa851d9f3fb",
+          "status": "scheduled",
+          "dueAt": "2026-12-09T01:30:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b17e5d7f8ddceb224c6c9c6",
+          "status": "scheduled",
+          "dueAt": "2026-12-09T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    }
+  ],
+  "errors": [],
+  "finished": "2026-12-08T06:11:19.646841-05:00"
+}
