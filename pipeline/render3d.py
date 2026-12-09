@@ -45,6 +45,16 @@ def _serve():
     return srv, port
 
 
+def _vignette():
+    """Soft dark edges + a faint warm wash: the cheap cinematic grade laid under the captions."""
+    import numpy as np
+    yy, xx = np.mgrid[0:H, 0:W]
+    r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H * .45) / (H * .62)) ** 2)
+    a = np.clip((r - .55) / .75, 0, 1) ** 1.6 * 150
+    img = np.zeros((H, W, 4), np.uint8); img[..., 0] = 18; img[..., 1] = 8; img[..., 2] = 4; img[..., 3] = a.astype(np.uint8)
+    return Image.fromarray(img, "RGBA")
+
+
 def render(spec, voice_audio, sr, spans, words, out_path):
     from playwright.sync_api import sync_playwright
 
@@ -71,6 +81,7 @@ def render(spec, voice_audio, sr, spans, words, out_path):
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
          "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(vid_tmp)],
         stdin=subprocess.PIPE)
+    vignette = _vignette()
     label = R2.pill(spec["label"], label_color, 40)
     brand = R2.text_img("NAH BRO FILES", 54, R2.ORANGE, stroke=6)
 
@@ -94,6 +105,7 @@ def render(spec, voice_audio, sr, spans, words, out_path):
                 faces = [(h[3] * W, h[4] * H, h[5] * H) for h in res["heads"] if len(h) > 5 and h[2]]
                 frame = Image.open(io.BytesIO(base64.b64decode(res["img"].split(",", 1)[1]))).convert("RGB")
                 frame = frame.resize((W, H), Image.LANCZOS).convert("RGBA")
+                frame.alpha_composite(vignette)
                 _overlays(frame, scenes, sstart, send, t, fi, heads, caps, label, brand, faces)
                 enc.stdin.write(frame.convert("RGB").tobytes())
             if errors:

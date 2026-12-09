@@ -20,7 +20,8 @@ sun.shadow.mapSize.set(+(Q.get('sm') || 2048), +(Q.get('sm') || 2048));
 Object.assign(sun.shadow.camera, { left: -30, right: 30, top: 30, bottom: -30, near: 1, far: 140 });
 sun.shadow.bias = -0.0005;
 scene.add(sun); scene.add(sun.target);
-const fill = new THREE.DirectionalLight('#ffffff', .55); scene.add(fill); scene.add(fill.target); // soft front light that follows the camera so faces read in every set
+const fill = new THREE.DirectionalLight('#ffffff', .55); scene.add(fill); scene.add(fill.target);
+const rim = new THREE.DirectionalLight('#cfe4ff', 1.6); scene.add(rim); scene.add(rim.target); // back light: bright edge that lifts characters off the set // soft front light that follows the camera so faces read in every set
 
 // ------------------------------------------------------------ helpers
 const mats = new Map();
@@ -342,7 +343,7 @@ function makePerson(id) {
   const sk = M(o.skin); const faceMat = new THREE.MeshStandardMaterial({ map: faces.neutral, roughness: .8 });
   const hip = new THREE.Group(); hip.position.y = 2; g.add(hip);
   box(1.7, 1.9, 1, o.shirt, 0, 1, 0, hip);
-  if (o.hood) { box(1.5, .5, .9, o.hoodC || '#d9731a', 0, 2.1, -.45, hip); box(.5, .4, .1, '#f5efe6', 0, 1.2, .52, hip, { cast: false }); }
+  if (o.hood) { box(1.5, .5, .9, o.hoodC || '#d9731a', 0, 2.1, -.45, hip); box(.09, .55, .06, '#f5efe6', -.25, 1.5, .52, hip, { cast: false }); box(.09, .55, .06, '#f5efe6', .25, 1.5, .52, hip, { cast: false }); }
   const headG = new THREE.Group(); headG.position.y = 2.05; hip.add(headG);
   box(1.55, 1.5, 1.5, [sk, sk, sk, sk, faceMat, sk], 0, .75, 0, headG);
   const hc = o.hairC;
@@ -376,21 +377,42 @@ function parseAsset(a) { const [id, e] = a.split('_'); return { id, expr: EXPR[e
 const POSES = {
   neutral: [0, .08, 0, -.08, 0, 0],
   talk: [0, .1, -.7, -.25, 0, .04],
-  shocked: [0, 2.55, 0, -2.55, -.1, 0],
+  shocked: [0, 2.55, 0, -2.55, -.12, 0],
   angry: [-.25, .7, -.25, -.7, .12, 0],
   smug: [-1.35, .95, -1.35, -.95, -.05, .14],
 };
+// talking and listening are not one frozen pose: each character cycles through gestures on a beat
+// (left arm z > 0 swings the hand inward, right arm z < 0 swings it inward)
+const GEST = {
+  talk: [[0, .1, -.75, -.25, .03, .04], [-.55, -.4, -.55, .4, .05, 0], [0, .08, -1.55, .05, .08, -.05], [-.35, -.75, -.35, .75, -.02, .16], [-.9, .3, -.2, -.15, .04, .06]],
+  angry: [[-.25, .7, -.25, -.7, .12, 0], [0, .08, -1.6, .1, .16, -.06], [-.2, -.2, -2.5, -.25, .1, .05], [-.25, .7, -.25, -.7, .14, -.08]],
+  shocked: [[0, 2.55, 0, -2.55, -.12, 0], [-.6, -.9, -.6, .9, -.18, .05], [0, 2.55, 0, -2.55, -.1, -.05]],
+  smug: [[-1.35, .95, -1.35, -.95, -.05, .14], [-1.35, .95, -1.35, -.95, -.05, -.06]],
+  neutral: [[0, .08, 0, -.08, 0, 0], [-.15, .15, -.15, -.15, 0, .08], [0, .06, 0, -.06, .02, -.05]],
+};
+const smooth = x => x * x * (3 - 2 * x);
+function gestureTarget(pose, t, phase) {
+  const G = GEST[pose]; if (!G) return POSES[pose];
+  const beat = pose === 'talk' ? 1.1 : pose === 'neutral' ? 2.6 : 1.6;
+  const u = (t + phase * .7) / beat, b = Math.floor(u), f = u - b;
+  const A = G[(b * 3 + Math.floor(phase)) % G.length], B = G[((b + 1) * 3 + Math.floor(phase)) % G.length];
+  const m = smooth(clamp((f - .7) / .3));
+  return A.map((v, k) => lerp(v, B[k], m));
+}
 function applyPose(p, pose, k, t, phase) {
-  const P = POSES[pose];
+  const P = gestureTarget(pose, t, phase);
   p.aL.rotation.x = lerp(p.aL.rotation.x, P[0], k); p.aL.rotation.z = lerp(p.aL.rotation.z, P[1], k);
   p.aR.rotation.x = lerp(p.aR.rotation.x, P[2], k); p.aR.rotation.z = lerp(p.aR.rotation.z, P[3], k);
   p.hip.rotation.x = lerp(p.hip.rotation.x, P[4], k); p.headG.rotation.z = lerp(p.headG.rotation.z, P[5], k);
-  // life: breathing, sway, gesture wobble
+  // life: breathing, weight shift, head look-around, nods while talking
   p.hip.position.y = 2 + Math.sin(t * 2.2 + phase) * .04;
+  p.hip.rotation.z = Math.sin(t * .7 + phase) * .03;
   p.headG.rotation.y = Math.sin(t * .9 + phase) * .12;
-  if (pose === 'talk') p.aR.rotation.x += Math.sin(t * 7 + phase) * .25;
-  if (pose === 'angry') p.headG.rotation.y += Math.sin(t * 9) * .08;
-  if (pose === 'shocked') { p.aL.rotation.z += Math.sin(t * 14) * .08; p.aR.rotation.z -= Math.sin(t * 14) * .08; }
+  p.headG.rotation.x = 0;
+  if (pose === 'talk') { p.aR.rotation.x += Math.sin(t * 7 + phase) * .18; p.aL.rotation.x += Math.sin(t * 5.3 + phase) * .08; p.headG.rotation.x = Math.sin(t * 6.5 + phase) * .07; p.hip.position.y += Math.abs(Math.sin(t * 6.5 + phase)) * .05; }
+  if (pose === 'angry') { p.headG.rotation.y += Math.sin(t * 9) * .08; p.aR.rotation.x += Math.sin(t * 11) * .1; }
+  if (pose === 'shocked') { p.aL.rotation.z += Math.sin(t * 14) * .06; p.aR.rotation.z -= Math.sin(t * 14) * .06; }
+  if (pose === 'neutral') p.headG.rotation.x = Math.max(0, Math.sin(t * 3 + phase)) * .1; // listening nods
   if (p.tail) p.tail.rotation.y = Math.sin(t * 3 + phase) * .4;
 }
 function walkCycle(p, t, amt) {
@@ -430,7 +452,7 @@ function animateCrowd(set, t) {
 
 // ------------------------------------------------------------ timeline + director
 let TL = null;
-const SHOTS = ['wide', 'medium', 'two', 'low', 'medium', 'high', 'close', 'two', 'medium', 'low'];
+const SHOTS = ['wide', 'medium', 'two', 'low', 'medium', 'high', 'two', 'medium', 'wide', 'low'];
 window.setup = function (timeline) {
   TL = timeline;
   for (const s of TL.scenes) {
@@ -442,6 +464,13 @@ window.setup = function (timeline) {
   for (const s of TL.scenes) { useSet(s.bg || 'studio'); crowdFor(s.bg || 'studio'); for (const c of s.cast) person(c.key, c.id); }
   // mark the first scene in each new location so the director opens it with an establishing shot
   TL.scenes.forEach((s, i) => { s.newPlace = i === 0 || (s.bg || 'studio') !== (TL.scenes[i - 1].bg || 'studio'); });
+  // no back-to-back close-ups: the second one becomes a slow push on a medium so bodies and sets stay visible
+  let prev = '';
+  TL.scenes.forEach((s, i) => {
+    let sh = shotFor(s, i);
+    if (sh === 'close' && prev === 'close') { if (s.camera === 'punch') s.camera = 'push'; s.shot = sh = 'medium'; }
+    prev = sh;
+  });
   return true;
 };
 
@@ -453,7 +482,7 @@ function shotFor(s, i) {
   if (n === 0) return i % 2 ? 'high' : 'wide';
   if (s.camera === 'punch') return 'close';
   if (i === 0 && n > 1) return TL.seed % 2 ? 'two' : 'medium';
-  if (n === 1) return ['medium', 'low', 'medium', 'close'][i % 4];
+  if (n === 1) return ['medium', 'low', 'medium', 'wide', 'medium', 'close'][i % 6];
   return SHOTS[(i * 3 + (TL.seed || 0)) % SHOTS.length];
 }
 const tmpV = new THREE.Vector3();
@@ -478,7 +507,7 @@ window.renderAt = function (t) {
     let x = (c.x - .5) * 8.5; let y = 0; const phase = ci * 1.7 + i;
     const n = s.cast.length;
     // turn toward the nearest other character, still open to camera
-    let ry = 0; if (n > 1) { const others = s.cast.filter((_, k) => k !== ci); const ox = (others[0].x - .5) * 8.5; ry = ox > x ? .55 : -.55; }
+    let ry = 0; if (n > 1) { const others = s.cast.filter((_, k) => k !== ci); const ox = (others[0].x - .5) * 8.5; const isSpk = ci === focus; ry = (ox > x ? 1 : -1) * (isSpk ? .45 : .8); }
     let expr = c.expr;
     if (sw && sw.index === ci && lt >= swapT) expr = parseAsset(sw.to).expr;
     const speaking = ((s.bubble && s.bubble.who === ci) || s.speaker === ci) && lt > .15;
@@ -488,6 +517,11 @@ window.renderAt = function (t) {
     applyPose(p, pose, i === 0 && lt < .02 ? 1 : clamp(.25 + since * 4), t, phase);
     resetLegs(p);
     // motions
+    // new location: the last character in the line-up walks into frame while the camera establishes
+    if (!s.motion && s.newPlace && i > 0 && ci === n - 1 && dur > 1.5 && lt < .9) {
+      const k = clamp(lt / .9); const side = x < 0 ? -1 : 1;
+      x += side * (1 - easeOut(k)) * 7; walkCycle(p, t, 1 - k * k); ry = lerp(-side * 1.4, ry, easeOut(k));
+    }
     if (s.motion === 'slide_in') {
       const k = clamp(lt / .6); const side = x < 0 ? -1 : 1;
       if (k < 1) { x += side * (1 - easeOut(k)) * 10; walkCycle(p, t, 1 - k); ry = -side * 1.2 * (1 - k) + ry * k; }
@@ -518,30 +552,35 @@ window.renderAt = function (t) {
   const side = (i % 2 ? 1 : -1);
   let pos, look, fov = 42;
   const spread = xs.length > 1 ? Math.max(...xs) - Math.min(...xs) : 0;
-  if (shot === 'establish') { const e = easeIO(clamp(lt / Math.min(dur, 2.2))); pos = [lerp(cx - side * 10, cx + side * 3, e), lerp(18, 6, e), lerp(38, 17 + spread * .6, e)]; look = [cx, lerp(6, 3.8, e), 0]; fov = 48; }
-  else if (shot === 'ots' && xs.length > 1) { const o2 = xs[(focus + 1) % xs.length]; pos = [o2 + (o2 > fx ? 1.6 : -1.6), 5.6, 5.5]; look = [fx, 4.4, 0]; fov = 40; }
-  else if (shot === 'wide') { pos = [cx + side * 3, 5.5, 17 + spread * .6]; look = [cx, 3.6, 0]; fov = 46; }
-  else if (shot === 'high') { pos = [cx + side * 2, 13, 13 + spread * .5]; look = [cx, 2.5, 0]; fov = 46; }
-  else if (shot === 'low') { pos = [fx + side * 2.5, 1.5, 11 + spread * .4]; look = [fx, 4.4, 0]; fov = 46; }
-  else if (shot === 'close') { pos = [fx + side * .6, 5.0, 8.2]; look = [fx, 4.6, 0]; fov = 36; }
-  else if (shot === 'two' && xs.length > 1) { const other = xs[(focus + 1) % xs.length]; pos = [other + (other - fx) * .2, 5.6, 10.5]; look = [fx, 4.2, 0]; fov = 44; }
-  else { pos = [fx + side * 1.2, 5.0, 12 + (xs.length > 1 ? 2.5 : 0)]; look = [xs.length > 1 ? (fx * 2 + cx) / 3 : fx, 4.0, 0]; fov = 40; }
+  // framing is computed from where heads actually are, so tall/scaled characters never get their heads cut off
+  const hT = heads.length ? heads[focus].y : 6, hMax = heads.length ? Math.max(...heads.map(v => v.y)) : 6;
+  const TAN = f => Math.tan(f * Math.PI / 360);
+  const frameV = (top, bot, f) => ({ cy: (top + bot) / 2, d: (top - bot) / 2 / TAN(f) });          // fit a vertical span
+  const fitW = (half, f) => half / (TAN(f) * W / H);                                                  // fit a horizontal half-width
+  if (shot === 'establish') { const e = easeIO(clamp(lt / Math.min(dur, 2.2))); const z = Math.max(17 + spread * .6, fitW(spread / 2 + 3, 48)); pos = [lerp(cx - side * 10, cx + side * 3, e), lerp(18, 6, e), lerp(38, z, e)]; look = [cx, lerp(6, 3.8, e), 0]; fov = 48; }
+  else if (shot === 'ots' && xs.length > 1) { const o2 = xs[(focus + 1) % xs.length]; fov = 40; const F = frameV(hT + 1.6, hT - 5.2, fov); pos = [o2 + (o2 > fx ? 1.8 : -1.8), F.cy + 1.0, Math.max(6.5, F.d * .85)]; look = [fx, F.cy, 0]; }
+  else if (shot === 'wide') { fov = 46; const F = frameV(hMax + 3.5, -1.2, fov); const z = Math.max(F.d, fitW(spread / 2 + 3.5, fov)); pos = [cx + side * 3, F.cy + 1.8, z]; look = [cx, F.cy, 0]; }
+  else if (shot === 'high') { fov = 46; const F = frameV(hMax + 2, -1, fov); pos = [cx + side * 2, F.cy + 8, Math.max(F.d, fitW(spread / 2 + 3, fov))]; look = [cx, 2.5, 0]; }
+  else if (shot === 'low') { fov = 46; const F = frameV(hT + 2.4, -.5, fov); pos = [fx + side * 2.5, 1.5, Math.max(F.d + 1, 11 + spread * .3)]; look = [fx, F.cy + .4, 0]; }
+  else if (shot === 'close') { fov = 36; const F = frameV(hT + 1.7, hT - 4.3, fov); pos = [fx + side * .8, F.cy + .5, F.d]; look = [fx, F.cy, 0]; }
+  else if (shot === 'two' && xs.length > 1) { const other = xs[(focus + 1) % xs.length]; fov = 44; const F = frameV(hMax + 1.8, hT - 5.6, fov); const z = Math.max(F.d, fitW(Math.abs(other - fx) / 2 + 2.2, fov)); pos = [other + (other - fx) * .25, F.cy + .8, z]; look = [(fx * 2 + other) / 3, F.cy, 0]; }
+  else { fov = 40; const F = frameV(hMax + 2.2, -.6, fov); const z = Math.max(F.d, xs.length > 1 ? fitW(spread / 2 + 2.6, fov) : 0); pos = [fx + side * 1.2, F.cy + .9, z]; look = [xs.length > 1 ? (fx * 2 + cx) / 3 : fx, F.cy, 0]; }
   // constant gentle drift so no frame is static
   const k = lt / dur;
   let dolly = .1 * k, truck = side * .5 * (k - .5);
-  if (s.camera === 'push') dolly = .38 * easeIO(k);
+  if (s.camera === 'push') dolly = .25 * easeIO(k);
   pos = [pos[0] + truck, pos[1], pos[2]];
   const P = new THREE.Vector3(...pos), L = new THREE.Vector3(...look);
   P.lerp(L, dolly);
   if (s.camera === 'punch') { // start a medium shot, slam into the close-up
-    const from = new THREE.Vector3(fx + side * 1.2, 5.0, 14); P.copy(from.lerp(P, easeBack(lt / .22))); }
+    const from = new THREE.Vector3(fx + side * 1.2, P.y, P.z + 7); P.copy(from.lerp(P, easeBack(lt / .22))); }
   if (s.camera === 'whip' && lt < .3) { const e = 1 - easeOut(lt / .3); L.x += side * 14 * e; }
   if (i === 0 && t < .5) fov /= 1.12 - .12 * (t / .5); // hook punch-in
   const shake = (s.camera === 'shake' || s.camera === 'punch') ? Math.max(0, 1 - lt / .45) * .22 : 0;
   const swShake = sw && lt >= swapT && lt - swapT < .3 ? (1 - (lt - swapT) / .3) * .12 : 0;
   const a = shake + swShake;
   if (a) { P.x += Math.sin(t * 90) * a; P.y += Math.cos(t * 77) * a; }
-  cam.position.copy(P); fill.position.copy(P).add(new THREE.Vector3(0, 3, 0)); fill.target.position.copy(L); cam.fov = fov; cam.lookAt(L); cam.updateProjectionMatrix();
+  cam.position.copy(P); rim.target.position.copy(L); rim.position.set(L.x - (P.x - L.x) * .6 - side * 4, L.y + 9, L.z - (P.z - L.z) * .9 - 6); fill.position.copy(P).add(new THREE.Vector3(0, 3, 0)); fill.target.position.copy(L); cam.fov = fov; cam.lookAt(L); cam.updateProjectionMatrix();
   renderer.render(scene, cam);
   // screen positions of each head top, for speech bubbles
   // plus each face centre and its half-height on screen, so overlays can keep props off faces
