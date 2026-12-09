@@ -47,7 +47,19 @@
     ],
     "duration": "PT1M1S"
    },
-   "rank": 1
+   "rank": 1,
+   "hook_structure": "contradiction: an army beaten by fakes (1000 dummies)",
+   "emotional_triggers": [
+    "awe",
+    "cleverness",
+    "underdog"
+   ],
+   "retention_techniques": [
+    "number in the hook",
+    "history told as a trick"
+   ],
+   "why_it_works": "Hypothesis: 'absurd thing beats a real army' is a self-contained contradiction; still climbing (205k, 62x) a day after we saw it at 40x.",
+   "adaptation_idea": "History where the official side loses or cheats absurdly (our 1904 marathon, Emu War backlog) told beat-by-beat."
   },
   {
    "platform": "youtube",
@@ -93,7 +105,19 @@
     "tags": [],
     "duration": "PT58S"
    },
-   "rank": 3
+   "rank": 3,
+   "hook_structure": "villain-type label in tags (HOA/karen) + 'instant karma' promise: viewer knows a comeuppance is coming and waits for it",
+   "emotional_triggers": [
+    "outrage",
+    "justice/revenge satisfaction"
+   ],
+   "retention_techniques": [
+    "animated stickman retelling",
+    "payoff promised in the tags/title",
+    "escalating antagonist"
+   ],
+   "why_it_works": "Hypothesis: a known villain archetype + guaranteed karma payoff lets viewers predict the shape but not the method; 367x the channel median on metadata only.",
+   "adaptation_idea": "Petty antagonist who escalates, then a karma twist that uses their own rule against them; our own characters and premise."
   },
   {
    "platform": "youtube",
@@ -200,7 +224,18 @@
     ],
     "duration": "PT9S"
    },
-   "rank": 6
+   "rank": 6,
+   "hook_structure": "numbered list of 'shocking' everyday-food facts",
+   "emotional_triggers": [
+    "surprise",
+    "self-relevance"
+   ],
+   "retention_techniques": [
+    "countdown",
+    "each item standalone"
+   ],
+   "why_it_works": "Hypothesis: everyday object + number promise; 113k at 25x.",
+   "adaptation_idea": "If we do FACTS again: everyday objects, one escalating list, worst last; our own fact-checked items."
   },
   {
    "platform": "youtube",
@@ -246,7 +281,19 @@
     "tags": [],
     "duration": "PT2M47S"
    },
-   "rank": 8
+   "rank": 8,
+   "hook_structure": "AITA for leaving a best friend's wedding halfway",
+   "emotional_triggers": [
+    "social obligation",
+    "betrayal",
+    "judgement"
+   ],
+   "retention_techniques": [
+    "reddit text read-out",
+    "question title"
+   ],
+   "why_it_works": "Hypothesis: big-life-event + broken etiquette = instant side-taking (35x, 26.8k).",
+   "adaptation_idea": "Public big-moment setting (wedding/proposal/party) where etiquette breaks; used in our proposal story."
   },
   {
    "platform": "youtube",
@@ -370,7 +417,18 @@
     "tags": [],
     "duration": "PT55S"
    },
-   "rank": 12
+   "rank": 12,
+   "hook_structure": "'10 weird things you didn't know about <famous subject>' series",
+   "emotional_triggers": [
+    "curiosity",
+    "morbid fascination"
+   ],
+   "retention_techniques": [
+    "series format",
+    "rapid-fire items"
+   ],
+   "why_it_works": "Hypothesis: a repeatable series title with a famous name; several of these outlying in two days of research.",
+   "adaptation_idea": "Rapid-fire 'weird details' payoff inside a single story (1904 marathon's apples/nap/dogs run)."
   },
   {
    "platform": "youtube",
@@ -393,7 +451,18 @@
     "tags": [],
     "duration": "PT1M27S"
    },
-   "rank": 13
+   "rank": 13,
+   "hook_structure": "workplace status reveal ('Jonas is the CEO?!')",
+   "emotional_triggers": [
+    "surprise",
+    "schadenfreude"
+   ],
+   "retention_techniques": [
+    "animated character comedy",
+    "reveal in title"
+   ],
+   "why_it_works": "Hypothesis: hidden-status reveal comedy travels across languages (134k, 8x).",
+   "adaptation_idea": "Status reveal as the second twist (e.g. the clerk/ex is the one with power)."
   },
   {
    "platform": "youtube",
@@ -524,7 +593,18 @@
     "tags": [],
     "duration": "PT1M"
    },
-   "rank": 18
+   "rank": 18,
+   "hook_structure": "accident + money amount ('accidentally received $10 million')",
+   "emotional_triggers": [
+    "envy",
+    "what-would-you-do"
+   ],
+   "retention_techniques": [
+    "animated retelling",
+    "money number"
+   ],
+   "why_it_works": "Hypothesis: windfall + mistake = moral dilemma viewers answer in comments (11x).",
+   "adaptation_idea": "Windfall/mistake premise with a 'keep it or give it back?' ending (backlog)."
   },
   {
    "platform": "youtube",
@@ -939,7 +1019,18 @@
     ],
     "duration": "PT40S"
    },
-   "rank": 34
+   "rank": 34,
+   "hook_structure": "loophole + institution regret ('unlimited flights, airline regretted it')",
+   "emotional_triggers": [
+    "underdog win",
+    "rule-bending glee"
+   ],
+   "retention_techniques": [
+    "animation",
+    "escalating abuse of the deal"
+   ],
+   "why_it_works": "Hypothesis: a rule taken literally until the institution breaks (4.8x) mirrors our 'world rule' fiction.",
+   "adaptation_idea": "World rule abused step by step until it backfires; used in the 30-day-return town."
   },
   {
    "platform": "youtube",
@@ -2916,7 +3007,17 @@
     ],
     "duration": "PT1M1S"
    },
-   "rank": 99
+   "rank": 99,
+   "hook_structure": "AITA question about a tiny, petty act (taking brownies back)",
+   "emotional_triggers": [
+    "pettiness",
+    "who's-right split"
+   ],
+   "retention_techniques": [
+    "question title invites judgement before watching"
+   ],
+   "why_it_works": "Hypothesis: low-stakes, highly relatable office/food pettiness makes everyone feel qualified to vote (182x median, small channel).",
+   "adaptation_idea": "Who's-right story about a small take-back (gift, food, favour) with a twist that flips sympathy; supports our birthday-gas-fee concept."
   },
   {
    "platform": "youtube",
@@ -2941,7 +3042,18 @@
     ],
     "duration": "PT30S"
    },
-   "rank": 100
+   "rank": 100,
+   "hook_structure": "eerie first-person action + impossible result (called a dead friend's voicemail, stranger answered)",
+   "emotional_triggers": [
+    "grief",
+    "mystery",
+    "unease"
+   ],
+   "retention_techniques": [
+    "unanswered question held to the end"
+   ],
+   "why_it_works": "Hypothesis: the title is the whole open loop; 42x on a tiny channel.",
+   "adaptation_idea": "One-line impossible-event hook in first person; keep the explanation until the final beat."
   },
   {
    "platform": "youtube",
@@ -4408,6 +4520,46 @@
     "duration": "PT46S"
    },
    "rank": 148
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.socialpilot.co/blog/tiktok-trends",
+   "creator": null,
+   "title": "Trend round-up Dec 1-10 2026: Roblox storytellers opening with 'In this town...' (#inthistown, Rising); 'deadpan story' pattern",
+   "views": null,
+   "category": "fiction story",
+   "evidence_level": "secondhand",
+   "hook_structure": "world-rule opener: 'In this town...'",
+   "emotional_triggers": [
+    "curiosity",
+    "absurdity"
+   ],
+   "retention_techniques": [
+    "one rule, escalating consequences",
+    "deadpan delivery"
+   ],
+   "why_it_works": "Hypothesis (secondhand round-up, no numbers for this format): a rule stated in line one creates an instant premise.",
+   "adaptation_idea": "Our own town rules (30-day return policy on boyfriends), never another creator's premise."
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": null,
+   "title": "'In this town everybody goes out partying except me' storytime hook: 1,748 videos / 1,514 creators since Oct 27, stage Fading; example video 4.8M views",
+   "views": null,
+   "category": "fiction story",
+   "evidence_level": "secondhand",
+   "hook_structure": "'In this town' + personal exception",
+   "emotional_triggers": [
+    "relatability",
+    "loneliness humour"
+   ],
+   "retention_techniques": [
+    "template hook"
+   ],
+   "why_it_works": "Hypothesis: secondhand trend tracker counts; the template is fading, the 'In this town' opener itself is still rising per SocialPilot.",
+   "adaptation_idea": "Use the opener sparingly with a fresh rule; don't depend on the template."
   }
- ]
+ ],
+ "writer_notes": " 2026-12-09 writer: research workflow did not fire on schedule by 11:03 UTC; dispatched manually. Reddit still 403. Web round-ups (SocialPilot, Virlo, Mean CEO, Que.es) read as secondhand; none covers who's-right/debate formats."
 }

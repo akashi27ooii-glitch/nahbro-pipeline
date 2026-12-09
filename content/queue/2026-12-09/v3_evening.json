@@ -1,0 +1,406 @@
+{
+ "concept": "returned-boyfriend",
+ "viral_score": 78.5,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "unexpected twist",
+ "structure": "world rule -> rule used on day 29 -> petty reasons -> clerk scans him: returned four times -> clearance rack -> someone buys him -> it's the ex who returned him first -> would you buy him?",
+ "hook_style": "statement",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "In this town, every boyfriend comes with a 30-day return policy",
+ "caption": "He's been returned four times. Then someone bought him on clearance. Would you? (Fictional story)",
+ "hashtags": "#storytime #inthistown #animation #plottwist #funny",
+ "sources": [],
+ "highlight": [
+  "RETURN",
+  "FOUR",
+  "CLEARANCE",
+  "SEVENTY",
+  "EX",
+  "WARRANTY"
+ ],
+ "voice": "",
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "tash": "female_2"
+ },
+ "sentences": [
+  {
+   "text": "In this town, every new boyfriend comes with a thirty-day return policy.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "smug",
+    "big": "30-DAY RETURNS"
+   }
+  },
+  {
+   "text": "So on day twenty-nine, Mia drags Kai to customer service.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "mia_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Hi. I'd like to return him.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "mia_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I'd like to return him."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Return me? What did I DO?",
+   "speaker": "kai",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.3
+    },
+    "bubble": {
+     "who": 0,
+     "text": "What did I DO?"
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "He chews loud. And he said my cat was mid.",
+   "speaker": "mia",
+   "emotion": "angry",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "mia_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "He said my cat was MID."
+    },
+    "emoji": [
+     [
+      "🐈",
+      0.5,
+      0.75,
+      240
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "Reason for return... cat was mid.",
+   "speaker": "gramps",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Reason: cat was mid."
+    },
+    "emoji": [
+     [
+      "🧾",
+      0.2,
+      0.4,
+      240
+     ]
+    ],
+    "dez": "smug"
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "Then the clerk scans the barcode on Kai's neck...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Sir, you've been returned... FOUR times.",
+   "speaker": "gramps",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "bubble": {
+     "who": 0,
+     "text": "Returned FOUR times."
+    },
+    "camera": "punch",
+    "dez": null,
+    "big": "RETURNED x4"
+   }
+  },
+  {
+   "text": "Kai is devastated. He thought it was three.",
+   "speaker": "narrator",
+   "emotion": "sad",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "By closing time, he's on the clearance rack. Seventy percent off.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🏷️",
+      0.8,
+      0.35,
+      280
+     ]
+    ],
+    "camera": "whip",
+    "dez": "shocked",
+    "big": "70% OFF"
+   }
+  },
+  {
+   "text": "Then someone walks up...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Seventy off? I'll take him.",
+   "speaker": "tash",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I'll take him."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "It's his ex. The FIRST girl who returned him.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.4
+    },
+    "camera": "punch",
+    "dez": null,
+    "big": "HIS EX"
+   }
+  },
+  {
+   "text": "Do I at least come with a warranty?",
+   "speaker": "kai",
+   "emotion": "confused",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Do I come with a WARRANTY?"
+    },
+    "dez": null
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "Would you buy him on clearance?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.55
+     ]
+    ],
+    "camera": "punch",
+    "dez": null,
+    "stamp": "FINAL SALE"
+   }
+  }
+ ]
+}

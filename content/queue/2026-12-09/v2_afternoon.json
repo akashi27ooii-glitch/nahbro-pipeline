@@ -1,0 +1,390 @@
+{
+ "concept": "ring-in-my-jewelry-box",
+ "viral_score": 80.8,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "structure": "question hook mid-proposal -> public stakes -> panic -> rewind to the hiding spot -> sister spots it -> she's been wearing it for months -> yes -> sister knew all along -> romantic or too slow?",
+ "hook_style": "question",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "I proposed on Christmas Eve and the ring box was empty",
+ "caption": "Turns out she'd been wearing it for six months. And her sister knew. Romantic or way too slow? (Fictional story)",
+ "hashtags": "#storytime #proposal #relationships #plottwist #funny",
+ "sources": [],
+ "highlight": [
+  "EMPTY",
+  "JUNE",
+  "WEARING",
+  "SIX",
+  "MONTHS",
+  "KNEW"
+ ],
+ "voice": "",
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "tash": "female_2"
+ },
+ "sentences": [
+  {
+   "text": "What do you say when you get down on one knee... and the ring box is empty?",
+   "speaker": "narrator",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "punch",
+    "dez": "shocked",
+    "big": "EMPTY?!"
+   }
+  },
+  {
+   "text": "Christmas Eve. Packed restaurant. Her whole family watching.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "gramps_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Nah. Nah, this is not happening.",
+   "speaker": "kai",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "This is NOT happening."
+    },
+    "motion": "shiver",
+    "dez": null
+   }
+  },
+  {
+   "text": "Babe... are you proposing with air?",
+   "speaker": "mia",
+   "emotion": "confused",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "mia_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Proposing with AIR?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Back in June, I hid the ring in the one place she'd never look...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "💍",
+      0.8,
+      0.45,
+      260
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "her own jewelry box. Then I chickened out for six months.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "dez": "smug",
+    "big": "6 MONTHS"
+   }
+  },
+  {
+   "text": "Wait. Mia. Look at your hand.",
+   "speaker": "tash",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "tash_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Look at your HAND."
+    },
+    "camera": "whip",
+    "dez": null
+   }
+  },
+  {
+   "text": "She's wearing it.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "mia_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "mia_shocked",
+     "at": 0.4
+    },
+    "camera": "punch",
+    "dez": "shocked",
+    "big": "SHE'S WEARING IT"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "THIS? I thought it was from the dollar store!",
+   "speaker": "mia",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "mia_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "From the DOLLAR STORE?"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "Six months. Every day. To the gym. On the right finger.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.55
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Bro. The RIGHT finger."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So... is that a yes?",
+   "speaker": "kai",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Is that a yes?"
+    },
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "She says yes, the whole place claps, and then her sister leans in...",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "mia_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Took you long enough. I put it on her finger in June.",
+   "speaker": "tash",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I put it on her in JUNE."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Her sister knew the WHOLE time.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "shake",
+    "dez": "shocked",
+    "big": "SHE KNEW"
+   }
+  },
+  {
+   "text": "Romantic, or way too slow?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "punch",
+    "dez": null,
+    "stamp": "ROMANTIC OR SLOW?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "concept": "1904-marathon",
+ "viral_score": 76.5,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "unbelievable true story",
+ "structure": "cold-open cheat -> brutal conditions -> cheater in the car -> crowd cheers -> busted -> real winner is worse (poison) -> carried over line -> rapid-fire chaos (apples, nap, dogs) -> who really won?",
+ "hook_style": "statement",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "The first man to finish the 1904 Olympic marathon rode in a car",
+ "caption": "St. Louis, 1904: one runner rode about ten miles in a car, the winner was fed strychnine and egg whites, and another got chased off course by dogs. Who really won?",
+ "hashtags": "#truestory #history #olympics #marathon #didyouknow",
+ "sources": [
+  "https://www.olympics.com/ioc/news/the-strange-case-of-the-st-louis-1904-marathon",
+  "https://www.smithsonianmag.com/history/how-the-1904-marathon-became-one-of-the-weirdest-olympic-events-of-all-time-14910747/",
+  "https://www.popsci.com/health/olympic-runner-rat-poison-thomas-hicks/",
+  "https://www.history.com/articles/the-olympic-marathons-outlandish-early-history"
+ ],
+ "highlight": [
+  "CAR",
+  "DISQUALIFIED",
+  "POISON",
+  "STRYCHNINE",
+  "APPLES",
+  "NAP",
+  "DOGS",
+  "EIGHTEEN"
+ ],
+ "voice": "",
+ "roles": {},
+ "sentences": [
+  {
+   "text": "The first man to finish the nineteen-oh-four Olympic marathon... rode about ten miles of it in a car.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🚗",
+      0.8,
+      0.55,
+      340
+     ]
+    ],
+    "camera": "punch",
+    "dez": "shocked",
+    "big": "IN A CAR?!"
+   }
+  },
+  {
+   "text": "St. Louis. Over ninety degrees, dusty roads, one water stop.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_boyfriend",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral",
+    "big": "1 WATER STOP"
+   }
+  },
+  {
+   "text": "Bro. ONE water stop?",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.55
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "ONE water stop?"
+    },
+    "dez": null
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "Fred Lorz quits around mile nine and hops in a car.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🚗",
+      0.8,
+      0.55,
+      320
+     ]
+    ],
+    "camera": "whip",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "The car breaks down, so he jogs back in...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "and the crowd cheers him as the winner.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_smug",
+     "at": 0.5
+    },
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Then they find out. Disqualified.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.6
+    },
+    "camera": "shake",
+    "dez": null,
+    "big": "DISQUALIFIED"
+   }
+  },
+  {
+   "text": "The real winner, Thomas Hicks? Somehow worse.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "His trainers fed him strychnine, basically rat poison, with egg whites and brandy.",
+   "speaker": "narrator",
+   "emotion": "disgusted",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "gramps_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🥚",
+      0.5,
+      0.2,
+      220
+     ]
+    ],
+    "camera": "push",
+    "dez": null,
+    "big": "RAT POISON"
+   }
+  },
+  {
+   "text": "HAHA, they drugged him with breakfast?",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.55
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Drugged him with BREAKFAST?"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "He had to be held up to cross the line.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "shiver",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "A runner from Cuba lost his money gambling, raced in street clothes, ate apples, and took a nap.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "marcus_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🍎",
+      0.2,
+      0.3,
+      260
+     ]
+    ],
+    "camera": "whip",
+    "dez": "smug",
+    "big": "A NAP?!"
+   }
+  },
+  {
+   "text": "Another got chased almost a mile off course...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "by dogs.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.3
+    },
+    "emoji": [
+     [
+      "🐕",
+      0.8,
+      0.6,
+      320
+     ]
+    ],
+    "camera": "punch",
+    "motion": "jump",
+    "dez": null,
+    "big": "DOGS"
+   }
+  },
+  {
+   "text": "Eighteen of thirty-two runners never finished.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.55
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Nah, that's crazy."
+    },
+    "dez": null,
+    "big": "18 OF 32 OUT"
+   }
+  },
+  {
+   "text": "So who won? The guy in the car, or the guy on rat poison?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.55
+     ]
+    ],
+    "camera": "punch",
+    "dez": null,
+    "stamp": "CAR OR POISON?"
+   }
+  }
+ ]
+}

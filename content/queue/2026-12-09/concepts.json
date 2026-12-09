@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-09",
+ "concepts": [
+  {
+   "slug": "emu-war",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "1932, Western Australia: about 20,000 emus wreck wheat farms, the army sends three soldiers with two machine guns, the birds scatter, a gun jams, a truck chase fails, the troops are pulled out after six days, sent back, and the emus still win.",
+   "hook": "In 1932, Australia sent soldiers with machine guns to fight a bunch of birds... and lost.",
+   "inspired_by": [
+    "research 12-08 outlier https://www.youtube.com/shorts/RZ7juf4Ufe8 (39.75x): 'army beaten by something absurd' contradiction premise (topic family only, our own telling)",
+    "our Dec 8 Ghost Army true story: true story told with a cast stand-in, escalating tricks and a comment question (SPEC Learned so far 12-07)"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 5,
+    "originality": 6,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 9,
+    "audience": 6
+   },
+   "why": "Contradiction hook (army loses to birds), every beat is a new failed tactic, desert set fits; very well known online so originality 6; true stories trail fiction for us so audience 6.",
+   "viral_score": 74.2,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "1904-marathon",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "1904 St. Louis Olympic marathon: the first man across the line rode in a car for miles, the real winner was dosed with strychnine and egg whites and practically carried over the line, a runner napped in an orchard, and one was chased off course by dogs.",
+   "hook": "The first guy to finish the 1904 Olympic marathon... rode most of it in a car.",
+   "inspired_by": [
+    "research 12-08 '10 weird things' history outliers (16-67x): list-of-absurd-details payoff, rebuilt as one escalating story",
+    "research 12-09 https://www.youtube.com/shorts/RZ7juf4Ufe8 (now 62x, 205k): official side beaten/fooled absurdly"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 6,
+    "originality": 7,
+    "retention": 9,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 8,
+    "audience": 6
+   },
+   "why": "Each runner is a new absurd turn (car, poison, apples, dogs); cheater-then-worse-winner gives a double payoff; sports + cheating is relatable.",
+   "viral_score": 76.5,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "eiffel-tower-sold",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "A con man posed as a French official and sold the Eiffel Tower for scrap to a dealer too embarrassed to report it, then tried it again.",
+   "hook": "A guy sold the Eiffel Tower. Then he came back and tried to sell it again.",
+   "inspired_by": [
+    "con-artist true-story outliers in research (heist/cheating titles), structure only"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 4,
+    "originality": 5,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 6,
+    "audience": 6
+   },
+   "why": "Great hook but heavily retold and several details rest on Lustig's own legend; not verified today, so only usable if the others fail.",
+   "viral_score": 66.0,
+   "weaknesses": [
+    "relatability 4/10: Has the viewer lived, feared or seen this situation?",
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "returned-boyfriend",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "In a town where every new boyfriend comes with a 30-day return policy, Mia returns Kai on day 29, the clerk finds he's been returned four times, and he's bought on clearance by the ex who returned him first.",
+   "hook": "In this town, every new boyfriend comes with a thirty-day return policy.",
+   "inspired_by": [
+    "SocialPilot TikTok Trends Dec 1-10 2026 (secondhand): Roblox storytellers opening with 'In this town...' (#inthistown, Rising)",
+    "Virlo Dec 2026 (secondhand): 'In this town everybody goes out partying except me' storytime hook, 1,748 videos",
+    "our own world-rule fiction (Dec 4 red-flag town +0.09, Dec 7 rewind town): rule -> rule abused -> backfire",
+    "research 12-09 https://www.youtube.com/shorts/bVrT6itnLVA (4.8x): a deal/rule taken literally until it backfires"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 7,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 8,
+    "audience": 8
+   },
+   "why": "Trending opener with a fresh rule tied to holiday returns season; receipt, store credit and clearance give escalating gags; 'would you buy him on clearance?' invites tags.",
+   "viral_score": 78.5,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "ring-in-my-jewelry-box",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "He proposes on Christmas Eve, opens the box and it's empty; she realises the 'cheap' ring she found in her jewelry box in June and has worn every day is the engagement ring he hid there six months ago.",
+   "hook": "What do you say when he proposes... and the ring box is empty?",
+   "inspired_by": [
+    "research 12-08 relationship outliers ('Divorce Papers At His Own Surprise Party' 22x, 'The Groom Is CHEATING... Do You Tell Her?' 25x): big-moment-in-public setup, flipped to a wholesome-chaos twist",
+    "SPEC Learned so far: FICTION relationship drama with on-screen characters is our best label",
+    "research 12-09 https://www.youtube.com/shorts/ZnKrl478_sY (34.6x): broken etiquette at a big life event, structure only"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 8,
+    "curiosity": 9,
+    "relatability": 7,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 8,
+    "audience": 9
+   },
+   "why": "Open question held until the reveal (where is the ring?), double payoff (she's been wearing it for months / he waited six months for the 'right moment'); proposal season; romantic-or-slow debate ending.",
+   "viral_score": 80.8,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "birthday-gas-fee",
+   "label": "FICTION",
+   "category": "who's right",
+   "logline": "My best friend drove me to my own birthday dinner and then sent me a payment request for gas; I refuse, then find out she charged everyone and spent it on my gift, which is a gas card.",
+   "hook": "My best friend charged me for gas... to drive me to my own birthday.",
+   "inspired_by": [
+    "research 12-08 'Why we were fighting over a thermostat' (5.4x) and AITA titles (7.3x): petty money dispute + who's-right question",
+    "our Dec 5 Secret Santa scratcher (+1.32, best video): petty money -> twist -> pick a side",
+    "research 12-09 https://www.youtube.com/shorts/tRxKqlwY9Mo (182x): petty take-back AITA"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 7,
+    "relatability": 9,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 6,
+    "audience": 8
+   },
+   "why": "Very relatable money pettiness with a who's-right split; the gas-card twist is funny but a little predictable; visually it's mostly cars and a restaurant.",
+   "viral_score": 75.5,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "office-elf-confession",
+   "label": "FICTION",
+   "category": "funny confession",
+   "logline": "I've been the anonymous 'office elf' leaving gifts for three years without being in Secret Santa; this year HR launched an investigation and asked me to help find the elf.",
+   "hook": "For three years, I've been leaving secret gifts at work. Nobody knows it's me. Until today.",
+   "inspired_by": [
+    "our Dec 5 fake-accent confession (-0.13) and confession hooks (+0.74 over 3): confession that gets worse"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 6,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 6,
+    "comments": 6,
+    "visual": 6,
+    "audience": 6
+   },
+   "why": "Sweet premise but the stakes are low and the hook is slower than the others.",
+   "viral_score": 64.6,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.4,
+  "emotion": 1.1,
+  "curiosity": 1.2,
+  "relatability": 1.0,
+  "originality": 0.8,
+  "retention": 1.2,
+  "shareability": 1.0,
+  "comments": 1.0,
+  "visual": 0.7,
+  "audience": 0.6
+ }
+}
