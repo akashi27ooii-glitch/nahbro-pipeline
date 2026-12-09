@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-09",
+  "started": "2026-12-09T06:06:36.578233-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "The first man to finish the 1904 Olympic marathon rode in a car",
+      "voice": "cast: am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-09/2026-12-09_v1_morning.mp4",
+      "seconds": 53.0,
+      "preview": "logs/previews/2026-12-09_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-09/2026-12-09_v1_morning.mp4",
+      "scheduled_for": "2026-12-09T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b19384b0c15b93086674c81",
+          "status": "scheduled",
+          "dueAt": "2026-12-09T17:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b19384c0c15b93086674d72",
+          "status": "scheduled",
+          "dueAt": "2026-12-09T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "I proposed on Christmas Eve and the ring box was empty",
+      "voice": "cast: af_bella, af_heart, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-09/2026-12-09_v2_afternoon.mp4",
+      "seconds": 45.2,
+      "preview": "logs/previews/2026-12-09_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-09/2026-12-09_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-09T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b193a628518de05f27fee9d",
+          "status": "scheduled",
+          "dueAt": "2026-12-09T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b193a620c15b9308668918a",
+          "status": "scheduled",
+          "dueAt": "2026-12-09T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "In this town, every boyfriend comes with a 30-day return policy",
+      "voice": "cast: af_bella, af_heart, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-09/2026-12-09_v3_evening.mp4",
+      "seconds": 43.8,
+      "preview": "logs/previews/2026-12-09_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-09/2026-12-09_v3_evening.mp4",
+      "scheduled_for": "2026-12-09T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b193c536143ac6c0cc37f9f",
+          "status": "scheduled",
+          "dueAt": "2026-12-10T01:30:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b193c54db85ce51880f8586",
+          "status": "scheduled",
+          "dueAt": "2026-12-10T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    }
+  ],
+  "errors": [],
+  "finished": "2026-12-09T06:32:36.730755-05:00"
+}
