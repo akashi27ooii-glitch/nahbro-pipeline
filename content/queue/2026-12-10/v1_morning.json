@@ -1,0 +1,369 @@
+{
+ "concept": "rudolph-store-giveaway",
+ "viral_score": 74.9,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "unbelievable true story",
+ "voice": "",
+ "structure": "question hook -> 1939 setup -> personal stakes -> outcast origin -> rejected -> keeps going -> giveaway explodes -> rights twist -> song twist -> comment question",
+ "hook_style": "question",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "Rudolph was invented by a department store to give away",
+ "caption": "A copywriter, a sick wife, a store giveaway, and a reindeer nobody believed in. Best Christmas glow-up ever?",
+ "hashtags": "#rudolph #christmas #truestory #history #storytime",
+ "sources": [
+  "https://www.si.edu/stories/where-did-rudolph-get-his-shiny-nose",
+  "https://www.npr.org/2013/12/25/256579598/writing-rudolph-the-original-red-nosed-manuscript",
+  "https://blogs.library.duke.edu/rubenstein/2017/12/18/new-acquisition-famous-reindeer/",
+  "https://newsdesk.si.edu/snapshot/rudolph-red-nosed-reindeer",
+  "https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer",
+  "https://www.npr.org/2015/12/25/461005670/the-history-of-rudolph-the-red-nosed-reindeer"
+ ],
+ "highlight": [
+  "RUDOLPH",
+  "FREE",
+  "1939",
+  "OUTCAST",
+  "REGINALD",
+  "ROMEO",
+  "TWO",
+  "MILLION",
+  "RIGHTS",
+  "TWENTY-FIVE"
+ ],
+ "roles": {
+  "kai": "main",
+  "gramps": "bully"
+ },
+ "sentences": [
+  {
+   "text": "What if I told you Rudolph was invented by a department store... as a free giveaway?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "punch",
+    "dez": "shocked",
+    "big": "FREE?!",
+    "emoji": [
+     [
+      "🦌",
+      0.8,
+      0.4,
+      300
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Chicago, 1939. Copywriter Robert May gets one job: a Christmas story for shoppers.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "At home, his wife was sick with cancer. The bills kept piling up.",
+   "speaker": "narrator",
+   "emotion": "sad",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "So he wrote about the outcast nobody picks...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🔴",
+      0.8,
+      0.3,
+      200
+     ]
+    ],
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "because as a kid, that was him.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_smug",
+     "at": 0.5
+    },
+    "dez": null,
+    "big": "OUTCAST"
+   }
+  },
+  {
+   "text": "He almost named him Reginald. Or Romeo.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.55
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "ROMEO?! Bro."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "And his boss? Not sold.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Can't you come up with anything better?",
+   "speaker": "gramps",
+   "emotion": "disgusted",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Anything better?"
+    },
+    "swap": {
+     "index": 1,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Months in, his wife passed away. He refused to quit.",
+   "speaker": "narrator",
+   "emotion": "sad",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "I needed Rudolph now more than ever.",
+   "speaker": "kai",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Now more than ever."
+    },
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "The store prints it... and gives away over two million copies.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "whip",
+    "dez": "shocked",
+    "big": "2,000,000"
+   }
+  },
+  {
+   "text": "Then, for reasons nobody fully knows, the store hands HIM the rights.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "camera": "punch",
+    "dez": null,
+    "big": "HIS NOW"
+   }
+  },
+  {
+   "text": "His brother-in-law turns it into a song.",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🎵",
+      0.2,
+      0.35,
+      260
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Gene Autry records it in 1949. Twenty-five million copies.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "jump",
+    "camera": "shake",
+    "dez": "shocked",
+    "big": "25 MILLION"
+   }
+  },
+  {
+   "text": "Best Christmas glow-up ever, or do you know a better one?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.55
+     ]
+    ],
+    "camera": "punch",
+    "dez": null,
+    "stamp": "MISFIT WINS"
+   }
+  }
+ ]
+}

@@ -31,7 +31,12 @@
     "tags": [],
     "duration": "PT58S"
    },
-   "rank": 1
+   "rank": 1,
+   "hook_structure": "Animated reddit-story stickman HOA karen + instant karma",
+   "emotional_triggers": "anger, justice, satisfaction",
+   "retention_techniques": "villain set up fast, karma payoff",
+   "why_it_works": "Hypothesis: 166x; justice/karma payoff format reliably travels in animated storytime.",
+   "adaptation_idea": "Bully set up early (roles bully), clear karma payoff in last beat."
   },
   {
    "platform": "youtube",
@@ -70,7 +75,12 @@
     ],
     "duration": "PT50S"
    },
-   "rank": 2
+   "rank": 2,
+   "hook_structure": "Title states an absurd hidden-human reveal ('automatic' door = guy hiding)",
+   "emotional_triggers": "absurdity, gotcha, schadenfreude",
+   "retention_techniques": "promise of a reveal in title; viewer waits to see the guy",
+   "why_it_works": "Hypothesis: 57x its creator's median because the premise is fully understood from the title and pays off visually.",
+   "adaptation_idea": "Hidden-human / fake-tech reveal structure: something 'smart' turns out to be a person doing it by hand; our own premise and characters."
   },
   {
    "platform": "youtube",
@@ -203,7 +213,12 @@
     "tags": [],
     "duration": "PT44S"
    },
-   "rank": 7
+   "rank": 7,
+   "hook_structure": "'In my world, X' alternate-rules premise",
+   "emotional_triggers": "curiosity, nostalgia, fandom",
+   "retention_techniques": "world rule stated in first line, consequences escalate",
+   "why_it_works": "Hypothesis: 22.2x; world-rule hooks continue to work for animated channels, piggybacks a hot topic (GTA 6).",
+   "adaptation_idea": "World-rule hook phrased differently from 'In this town' (which Virlo marks fading): 'Imagine...' second-person rule."
   },
   {
    "platform": "youtube",
@@ -288,7 +303,12 @@
     ],
     "duration": "PT26S"
    },
-   "rank": 10
+   "rank": 10,
+   "hook_structure": "'My mom learned X' family-tech comedy",
+   "emotional_triggers": "cringe, affection, laughter",
+   "retention_techniques": "rapid gag-per-beat escalation",
+   "why_it_works": "Hypothesis: 20.2x; relatable parent-tech gap, short gag stack.",
+   "adaptation_idea": "Same family-tech gap theme; gag per sentence with phone cards."
   },
   {
    "platform": "youtube",
@@ -378,7 +398,12 @@
     "tags": [],
     "duration": "PT1M"
    },
-   "rank": 13
+   "rank": 13,
+   "hook_structure": "Title = family-tech chaos setup (old relative joins group chat)",
+   "emotional_triggers": "cringe, family nostalgia, secondhand embarrassment",
+   "retention_techniques": "each message escalates; relatable family roles",
+   "why_it_works": "Hypothesis: 16.9x; universal family group chat experience makes it shareable to family members.",
+   "adaptation_idea": "Old relative + tech power misunderstanding, escalating messages on phone cards; our own premise (gramps gets admin powers)."
   },
   {
    "platform": "youtube",
@@ -401,7 +426,12 @@
     "tags": [],
     "duration": "PT2M47S"
    },
-   "rank": 14
+   "rank": 14,
+   "hook_structure": "AITA question title about leaving a wedding halfway",
+   "emotional_triggers": "judgment, debate",
+   "retention_techniques": "viewer has to pick a side, comment bait",
+   "why_it_works": "Hypothesis: 12.4x; AITA framing invites verdict comments.",
+   "adaptation_idea": "Who's-right framing with genuine split; ending asks for a verdict."
   },
   {
    "platform": "youtube",
@@ -453,7 +483,12 @@
     "tags": [],
     "duration": "PT7S"
    },
-   "rank": 16
+   "rank": 16,
+   "hook_structure": "True survival superlative ('craziest survival story')",
+   "emotional_triggers": "awe, tension",
+   "retention_techniques": "chase escalation",
+   "why_it_works": "Hypothesis: 12x; escalating true chase.",
+   "adaptation_idea": "True-story escalation beat by beat with a cast stand-in."
   },
   {
    "platform": "youtube",
@@ -476,7 +511,12 @@
     "tags": [],
     "duration": "PT41S"
    },
-   "rank": 17
+   "rank": 17,
+   "hook_structure": "Second-person POV trap: 'You got trapped inside an ATM...'",
+   "emotional_triggers": "claustrophobia, injustice (nobody believes you)",
+   "retention_techniques": "viewer is the protagonist; escalating disbelief",
+   "why_it_works": "Hypothesis: 10.6x; second-person puts the viewer in it.",
+   "adaptation_idea": "Second-person 'Imagine you...' hook with an escalating nobody-believes-you beat."
   },
   {
    "platform": "youtube",
@@ -626,7 +666,12 @@
     ],
     "duration": "PT41S"
    },
-   "rank": 22
+   "rank": 22,
+   "hook_structure": "Accidental-invention true story (ice pop by forgetting drink)",
+   "emotional_triggers": "surprise, delight",
+   "retention_techniques": "small mistake -> huge outcome",
+   "why_it_works": "Hypothesis: 13.1x; 'accident became famous thing' structure.",
+   "adaptation_idea": "Underdog origin story: tiny/side project becomes a giant thing (Rudolph from a store giveaway)."
   },
   {
    "platform": "youtube",
@@ -3742,7 +3787,12 @@
     ],
     "duration": "PT1M34S"
    },
-   "rank": 124
+   "rank": 124,
+   "hook_structure": "Survival superlative in title (fell 10,000 ft without parachute)",
+   "emotional_triggers": "awe, fear, disbelief",
+   "retention_techniques": "true story with impossible-sounding claim answered in video",
+   "why_it_works": "Hypothesis: 73x on a small channel; impossible-sounding true claim drives curiosity.",
+   "adaptation_idea": "True story with an impossible-sounding first line, then the verified how."
   },
   {
    "platform": "youtube",
@@ -4236,6 +4286,54 @@
     "duration": "PT46S"
    },
    "rank": 142
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": null,
+   "title": "'In this town everybody goes out partying except me' story/meme format",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "creator_followers": null,
+   "creator_median_views": null,
+   "outlier_ratio": null,
+   "views_per_hour": null,
+   "engagement_rate": null,
+   "category": "internet story",
+   "evidence_level": "secondhand (trend round-up)",
+   "raw": {
+    "note": "Virlo Dec 10: 1,760 videos all-time, first seen Oct 27, stage Fading; SocialPilot Dec 1-10 lists 'In This Town' deadpan Roblox storytelling with sound 'Numbers' as Rising."
+   },
+   "hook_structure": "'In this town...' world rule",
+   "emotional_triggers": "absurdity, FOMO",
+   "retention_techniques": "rule then consequences",
+   "why_it_works": "Hypothesis: sources disagree on stage (Fading vs Rising); we've used it 4 times, so rest it and vary the phrasing.",
+   "adaptation_idea": "Use 'Imagine...' second-person world rules instead of 'In this town'."
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.socialpilot.co/blog/tiktok-trends&",
+   "creator": null,
+   "title": "December holiday formats: Brr Basket gifting, Christmas reveals, holiday-chaos memes",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "creator_followers": null,
+   "creator_median_views": null,
+   "outlier_ratio": null,
+   "views_per_hour": null,
+   "engagement_rate": null,
+   "category": "seasonal",
+   "evidence_level": "secondhand (trend round-up)",
+   "raw": {
+    "note": "#burrbasket 39.5K videos; Jingle Bell Rock Brazil one video 6.1M views; Hanukkah Dec 4-12."
+   },
+   "hook_structure": "seasonal",
+   "emotional_triggers": "holiday nostalgia",
+   "retention_techniques": "n/a",
+   "why_it_works": "Hypothesis: holiday framing is in-season through Dec 25.",
+   "adaptation_idea": "Christmas-season true stories (Rudolph origin, 1914 truce) and holiday family settings."
   }
  ]
 }

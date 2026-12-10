@@ -1,0 +1,375 @@
+{
+ "concept": "gramps-group-chat-admin",
+ "viral_score": 80.1,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "funny situation",
+ "voice": "",
+ "structure": "cold open on the damage -> how he got power -> motive reveal (birthday) -> kick counter escalates -> family reacts -> why I survived -> he kicks himself -> power flips -> what would you do?",
+ "hook_style": "statement",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "My grandpa got admin in the family chat and kicked everyone",
+ "caption": "Forgot his birthday? Removed. Then he hit the wrong button. Do I let him back in? (Fictional story)",
+ "hashtags": "#storytime #family #groupchat #grandpa #funny #plottwist",
+ "sources": [],
+ "highlight": [
+  "ADMIN",
+  "KICKED",
+  "BIRTHDAY",
+  "DOG",
+  "HIMSELF"
+ ],
+ "roles": {
+  "gramps": "bully"
+ },
+ "sentences": [
+  {
+   "text": "My grandpa became admin of the family group chat... and kicked out half the family.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Family Chat",
+     "text": "Grandpa removed 6 people"
+    },
+    "camera": "punch",
+    "dez": "shocked",
+    "big": "KICKED: 6"
+   }
+  },
+  {
+   "text": "My mom made him admin so he'd stop asking how to send pictures.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kayla_main",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Admin. So I'm the boss now.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I'm the BOSS now."
+    },
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "Nobody checked what day it was...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "His birthday. Noon. Zero messages.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "gramps_angry",
+     "at": 0.6
+    },
+    "camera": "push",
+    "dez": null,
+    "big": "0 MESSAGES"
+   }
+  },
+  {
+   "text": "First to go? Uncle Marcus.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "marcus_boyfriend",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Family Chat",
+     "text": "Grandpa removed Uncle Marcus"
+    },
+    "dez": "smug",
+    "big": "KICKED: 1"
+   }
+  },
+  {
+   "text": "Wait, why am I out?!",
+   "speaker": "marcus",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "marcus_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Why am I OUT?!"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then my aunt. Then both cousins. Then the dog's account.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "whip",
+    "dez": "shocked",
+    "big": "KICKED: 5"
+   }
+  },
+  {
+   "text": "The DOG had an account?",
+   "speaker": "tash",
+   "emotion": "confused",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "tash_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "The DOG had an account?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Dad, you can't just delete your family!",
+   "speaker": "kayla",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kayla_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "You can't DELETE us!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Happy birthday to me.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kayla_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Happy birthday to ME."
+    },
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "I only survived because I sent him a cake emoji at six AM...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.55
+     ]
+    ],
+    "emoji": [
+     [
+      "🎂",
+      0.2,
+      0.35,
+      260
+     ]
+    ],
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "then he tried to kick me too, and hit the wrong button.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Family Chat",
+     "text": "Grandpa left the group"
+    },
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "He kicked himself.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "gramps_shocked",
+     "at": 0.4
+    },
+    "camera": "punch",
+    "dez": "shocked",
+    "big": "KICKED: HIMSELF"
+   }
+  },
+  {
+   "text": "How do I get back in?",
+   "speaker": "gramps",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "How do I get back IN?"
+    },
+    "motion": "shiver",
+    "dez": null
+   }
+  },
+  {
+   "text": "Now I'm the admin. Do I let him back in... or wait till next birthday?",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.55
+     ]
+    ],
+    "camera": "push",
+    "dez": null,
+    "stamp": "WHO'S ADMIN NOW?"
+   }
+  }
+ ]
+}

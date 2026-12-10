@@ -1,0 +1,219 @@
+{
+ "date": "2026-12-10",
+ "concepts": [
+  {
+   "slug": "rudolph-store-giveaway",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "1939: a Montgomery Ward copywriter whose wife is dying of cancer writes a free giveaway booklet about an outcast reindeer; bosses doubt the red nose, over two million copies go out, the store later hands him the rights, and his brother-in-law's song (Gene Autry, 1949) sells 25 million.",
+   "hook": "What if I told you Rudolph was invented by a department store... as a free giveaway?",
+   "inspired_by": [
+    "research 12-10 https://www.youtube.com/shorts/jxyH4_SJRgg (13.1x): 'small accident/side project becomes a famous thing' origin structure (structure only)",
+    "SPEC Learned so far 12-07: true story with cast stand-in, escalation and a comment question",
+    "secondhand: December holiday framing (SocialPilot Dec 1-10)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 8,
+    "curiosity": 8,
+    "relatability": 7,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 6,
+    "visual": 7,
+    "audience": 7
+   },
+   "why": "In-season, contradiction hook (beloved icon = store promo), underdog emotion, escalating numbers; less widely known than the song itself.",
+   "viral_score": 74.9,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "christmas-truce-1914",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "Christmas 1914: British and German soldiers sing carols across the trenches, meet in no-man's land, swap cigarettes and chocolate, bury their dead, kick a ball around; officers order it stopped and make sure it never happens on that scale again.",
+   "hook": "What happens when two armies at war... stop for Christmas?",
+   "inspired_by": [
+    "research 12-10 https://www.youtube.com/shorts/EjGiiaXhoDw (12.0x): true story told beat by beat (structure only)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 9,
+    "curiosity": 7,
+    "relatability": 5,
+    "originality": 5,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 6,
+    "visual": 7,
+    "audience": 6
+   },
+   "why": "Strong emotion and in-season, but very well known and our sets don't have trenches (street_night stand-in).",
+   "viral_score": 69.4,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?",
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "emu-war",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "1932 Western Australia: soldiers with machine guns vs emus; the emus win.",
+   "hook": "In 1932, Australia sent soldiers with machine guns to fight birds... and lost.",
+   "inspired_by": [
+    "research 12-08 outlier https://www.youtube.com/shorts/RZ7juf4Ufe8: army vs absurd opponent (topic family only)"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 5,
+    "originality": 5,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 8,
+    "audience": 6
+   },
+   "why": "Great contradiction hook but heavily covered online; not re-verified today.",
+   "viral_score": 71.6,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?",
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "gramps-group-chat-admin",
+   "label": "FICTION",
+   "category": "funny situation",
+   "logline": "Gramps gets made admin of the family group chat and starts kicking out everyone who forgot his birthday; the family begs; twist: he kicks himself by accident and has to text the grandson for help.",
+   "hook": "My grandpa became admin of the family group chat and kicked out half the family.",
+   "inspired_by": [
+    "research 12-10 https://www.youtube.com/shorts/z17m9OBnfKs (16.9x) and https://www.youtube.com/shorts/yjwL-rfFrWk (20.2x): old relative + tech-power gap, message-by-message escalation (structure only; our own premise)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 9,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 9,
+    "comments": 8,
+    "visual": 8,
+    "audience": 8
+   },
+   "why": "Everyone has a family group chat; phone cards + gramps character; escalating kick counter; share-to-family bait.",
+   "viral_score": 80.1,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "gas-money-own-party",
+   "label": "FICTION",
+   "category": "who's right",
+   "logline": "Jay drives his friend to Jay's OWN birthday party, then requests eleven dollars gas money; twist: he requested it from all six guests and made a profit.",
+   "hook": "My friend charged me gas money to drive me to HIS birthday party.",
+   "inspired_by": [
+    "research 12-10 https://www.youtube.com/shorts/ZnKrl478_sY (12.4x): AITA verdict framing (structure only)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 7,
+    "relatability": 9,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 6,
+    "audience": 8
+   },
+   "why": "Strong debate, but small stakes and visually static.",
+   "viral_score": 75.5,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "fake-vegan-three-years",
+   "label": "FICTION",
+   "category": "funny confession",
+   "logline": "He said he was vegan on a first date to impress her and kept it up three years; caught with a burger at Christmas; twist: she was never vegan either, she only said it because he did.",
+   "hook": "I've been pretending to be vegan for three years because of one lie on a first date.",
+   "inspired_by": [
+    "our confession hooks: +0.74 over 3 videos (weekly 12-07)",
+    "research 12-10 https://www.youtube.com/shorts/7irwC2OsC7w: confession framing (structure only)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 7,
+    "audience": 8
+   },
+   "why": "Confession hook style has worked for us; double-reveal ending; restaurant/room sets.",
+   "viral_score": 77.4,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "deleted-texts-out-loud",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "Imagine your phone reads every text you typed and deleted out loud; at Christmas dinner everyone's phones start talking; the last one is Gramps's.",
+   "hook": "Imagine if your phone read out loud every text you typed... and deleted.",
+   "inspired_by": [
+    "research 12-10 https://www.youtube.com/shorts/vnHXHjLujZU (22.2x) and secondhand Virlo 'In this town' (marked Fading): world-rule premise, rephrased as second person (structure only)",
+    "research 12-10 https://www.youtube.com/shorts/JU31JwV-vPA (10.6x): second-person 'you' hook"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 9,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 7,
+    "audience": 8
+   },
+   "why": "High-concept rule everyone instantly gets; chain of reveals; holiday setting.",
+   "viral_score": 79.0,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  }
+ ],
+ "weights_used": {
+  "hook": 1.4,
+  "emotion": 1.1,
+  "curiosity": 1.2,
+  "relatability": 1.0,
+  "originality": 0.8,
+  "retention": 1.2,
+  "shareability": 1.0,
+  "comments": 1.0,
+  "visual": 0.7,
+  "audience": 0.6
+ }
+}

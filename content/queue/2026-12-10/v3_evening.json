@@ -1,0 +1,374 @@
+{
+ "concept": "deleted-texts-out-loud",
+ "viral_score": 79.0,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "unexpected twist",
+ "voice": "",
+ "structure": "second-person world-rule question -> rule + holiday dinner -> phones go off one by one, each worse -> my own phone -> dad reacts -> dad's twist -> girlfriend's second twist -> whose phone?",
+ "hook_style": "question",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "What if your phone read your deleted texts out loud?",
+ "caption": "Christmas dinner. Every phone starts reading the texts people deleted. Whose phone would you NOT want going off? (Fictional story)",
+ "hashtags": "#storytime #whatif #christmas #plottwist #funny",
+ "sources": [],
+ "highlight": [
+  "DELETED",
+  "OUT",
+  "LOUD",
+  "TURKEY",
+  "SCARF",
+  "TWICE"
+ ],
+ "roles": {
+  "gramps": "bully",
+  "mia": "female_2",
+  "kayla": "female"
+ },
+ "sentences": [
+  {
+   "text": "What if your phone read out loud every text you typed... and then deleted?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "punch",
+    "dez": "shocked",
+    "big": "DELETED TEXTS"
+   }
+  },
+  {
+   "text": "Here, that's just how phones work. And tonight is Christmas dinner with my girlfriend's family.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "First phone goes off. Her brother's.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "marcus_boyfriend",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Marcus's phone",
+     "text": "this turkey tastes like a shoe"
+    },
+    "dez": "smug",
+    "big": "PHONE 1"
+   }
+  },
+  {
+   "text": "Excuse me?!",
+   "speaker": "kayla",
+   "emotion": "angry",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Excuse me?!"
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then her mom's phone: I regift every scarf Grandma knits me.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kayla_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Mom's phone",
+     "text": "I regift every scarf Grandma knits me"
+    },
+    "swap": {
+     "index": 0,
+     "to": "kayla_shocked",
+     "at": 0.6
+    },
+    "dez": null,
+    "big": "PHONE 2"
+   }
+  },
+  {
+   "text": "HAHA, the scarf! I knew it!",
+   "speaker": "marcus",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "marcus_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "The SCARF! I knew it!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "And then... my pocket buzzes.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.6
+  },
+  {
+   "text": "Your dad scares me so much I fake laugh at all his jokes.",
+   "speaker": "narrator",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "My phone",
+     "text": "I fake laugh at all your dad's jokes"
+    },
+    "motion": "shiver",
+    "dez": null,
+    "big": "MY PHONE"
+   }
+  },
+  {
+   "text": "Oh, I know.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "gramps_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Oh, I KNOW."
+    },
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Then HIS phone goes off.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "whip",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "I deleted this guy's number from her phone. Twice.",
+   "speaker": "gramps",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Dad's phone",
+     "text": "I deleted his number from her phone. Twice."
+    },
+    "dez": null,
+    "big": "TWICE"
+   }
+  },
+  {
+   "text": "DAD?!",
+   "speaker": "mia",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "mia_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "DAD?!"
+    },
+    "motion": "jump",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then her phone goes off last...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "mia_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "And I put it back. Twice.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "mia_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "phone": {
+     "from": "Mia's phone",
+     "text": "And I put it back. Twice."
+    },
+    "swap": {
+     "index": 1,
+     "to": "jay_smug",
+     "at": 0.6
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Whose phone would you NOT want going off at that table?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "punch",
+    "dez": null,
+    "stamp": "WHOSE PHONE?"
+   }
+  }
+ ]
+}
