@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-10",
+  "started": "2026-12-10T05:47:43.834027-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "Rudolph was invented by a department store to give away",
+      "voice": "cast: am_fenrir, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-10/2026-12-10_v1_morning.mp4",
+      "seconds": 55.1,
+      "preview": "logs/previews/2026-12-10_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-10/2026-12-10_v1_morning.mp4",
+      "scheduled_for": "2026-12-10T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b1a865cb6e3612f6d1b50d3",
+          "status": "scheduled",
+          "dueAt": "2026-12-10T17:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1a866a84e843f9ac9c8319",
+          "status": "scheduled",
+          "dueAt": "2026-12-10T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "My grandpa got admin in the family chat and kicked everyone",
+      "voice": "cast: af_bella, af_heart, am_fenrir, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-10/2026-12-10_v2_afternoon.mp4",
+      "seconds": 47.6,
+      "preview": "logs/previews/2026-12-10_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-10/2026-12-10_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-10T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b1a88de4e941470c133d6c0",
+          "status": "scheduled",
+          "dueAt": "2026-12-10T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1a88de188e09a40a2119a3",
+          "status": "scheduled",
+          "dueAt": "2026-12-10T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "What if your phone read your deleted texts out loud?",
+      "voice": "cast: af_bella, af_heart, am_fenrir, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-10/2026-12-10_v3_evening.mp4",
+      "seconds": 44.4,
+      "preview": "logs/previews/2026-12-10_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-10/2026-12-10_v3_evening.mp4",
+      "scheduled_for": "2026-12-10T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b1a8b49fefc5be05b5ab244",
+          "status": "scheduled",
+          "dueAt": "2026-12-11T01:30:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1a8b4a188e09a40a222074",
+          "status": "scheduled",
+          "dueAt": "2026-12-11T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    }
+  ],
+  "errors": [],
+  "finished": "2026-12-10T06:21:46.150155-05:00"
+}
