@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-11",
+  "started": "2026-12-11T05:44:28.029409-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "In 1925, a con man sold the Eiffel Tower. Then tried again.",
+      "voice": "cast: am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-11/2026-12-11_v1_morning.mp4",
+      "seconds": 53.8,
+      "preview": "logs/previews/2026-12-11_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-11/2026-12-11_v1_morning.mp4",
+      "scheduled_for": "2026-12-11T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b1bd5977b7f7683b5f669f5",
+          "status": "scheduled",
+          "dueAt": "2026-12-11T17:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1bd5981a689bed661194ba",
+          "status": "scheduled",
+          "dueAt": "2026-12-11T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "Would you split a wedding gift for your girlfriend's ex?",
+      "voice": "cast: af_bella, af_heart, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-11/2026-12-11_v2_afternoon.mp4",
+      "seconds": 48.8,
+      "preview": "logs/previews/2026-12-11_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-11/2026-12-11_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-11T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b1bd70de028284d3995d72d",
+          "status": "scheduled",
+          "dueAt": "2026-12-11T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1bd70d7b7f7683b5f6fb18",
+          "status": "scheduled",
+          "dueAt": "2026-12-11T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "For a year, my girlfriend thought I cooked every dinner",
+      "voice": "cast: af_heart, am_fenrir, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-11/2026-12-11_v3_evening.mp4",
+      "seconds": 46.2,
+      "preview": "logs/previews/2026-12-11_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-11/2026-12-11_v3_evening.mp4",
+      "scheduled_for": "2026-12-11T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "error": "You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1bd869baead1aa1bfe1c8c",
+          "status": "scheduled",
+          "dueAt": "2026-12-12T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "partly failed"
+    }
+  ],
+  "errors": [
+    "v3_evening.json -> StoryTime Vault: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
+  ],
+  "finished": "2026-12-11T06:03:05.799058-05:00"
+}
