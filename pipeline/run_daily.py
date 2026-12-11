@@ -53,6 +53,11 @@ def check_spec(spec):
     return problems
 
 
+def is_daily_limit(err):
+    e = (err or "").lower()
+    return "maximum number of posts" in e or "daily posting limit" in e
+
+
 def due_time(date, hhmm, index):
     h, m = map(int, hhmm.split(":"))
     local = dt.datetime.combine(date, dt.time(h, m), TZ)
@@ -147,9 +152,20 @@ def main():
                 res["channel"] = ch["name"]
                 res["service"] = ch["service"]
                 entry["posts"].append(res)
-                if not res["ok"]:
+                if not res["ok"] and is_daily_limit(res.get("error")):
+                    # Platform cap (YouTube via Buffer allows 2 a day). Not a build failure: the other
+                    # channels are scheduled, and treating it as an error left the day in the queue,
+                    # so the 8:15 backup run would schedule everything a second time.
+                    res["skipped"] = "daily limit"
+                    log.setdefault("warnings", []).append(f"{path.name} -> {ch['name']}: daily post limit, not posted there")
+                elif not res["ok"]:
                     log["errors"].append(f"{path.name} -> {ch['name']}: {res['error']}")
-            entry["status"] = "scheduled" if all(p["ok"] for p in entry["posts"]) else "partly failed"
+            if all(p["ok"] for p in entry["posts"]):
+                entry["status"] = "scheduled"
+            elif all(p["ok"] or p.get("skipped") for p in entry["posts"]):
+                entry["status"] = "scheduled (some channels at daily limit)"
+            else:
+                entry["status"] = "partly failed"
             if not draft:
                 db.record_video(con, date.isoformat(), path.name, spec, entry)
         except Exception as e:  # keep going with the other videos
