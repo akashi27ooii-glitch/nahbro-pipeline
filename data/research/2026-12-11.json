@@ -86,7 +86,12 @@
     ],
     "duration": "PT1M5S"
    },
-   "rank": 2
+   "rank": 2,
+   "hook_structure": "Title states an impossible contradiction (robbed a bank FROM his cell)",
+   "emotional_triggers": "disbelief, curiosity, admiration for audacity",
+   "retention_techniques": "impossible claim up front, 'how?' answered step by step",
+   "why_it_works": "Hypothesis (metadata only, 69x median): 'impossible crime' contradiction titles pull curiosity; animated true crime-lite travels",
+   "adaptation_idea": "True con/heist story where the title is a contradiction; explain the 'how' one step per sentence"
   },
   {
    "platform": "youtube",
@@ -132,7 +137,12 @@
     "tags": [],
     "duration": "PT7S"
    },
-   "rank": 4
+   "rank": 4,
+   "hook_structure": "Superlative survival claim with a hard number (200 miles, barefoot)",
+   "emotional_triggers": "awe, tension",
+   "retention_techniques": "number in title, single escape arc",
+   "why_it_works": "Hypothesis (31x): concrete number + extreme hardship in title; very short (7s) so it is likely a loop/teaser",
+   "adaptation_idea": "Put a hard number in the first line of true stories"
   },
   {
    "platform": "youtube",
@@ -155,7 +165,12 @@
     "tags": [],
     "duration": "PT2M6S"
    },
-   "rank": 5
+   "rank": 5,
+   "hook_structure": "AITA family-betrayal reveal in title",
+   "emotional_triggers": "outrage, schadenfreude, judgement",
+   "retention_techniques": "title is the twist, video explains it",
+   "why_it_works": "Hypothesis (36x): judgement-bait family drama; comments argue who's wrong",
+   "adaptation_idea": "Who's-right ending: let viewers vote; keep the betrayal reveal in the first line"
   },
   {
    "platform": "youtube",
@@ -178,7 +193,12 @@
     "tags": [],
     "duration": "PT44S"
    },
-   "rank": 6
+   "rank": 6,
+   "hook_structure": "'In my world, X never happened' alternate-world rule tied to a current event",
+   "emotional_triggers": "nostalgia, frustration, humour",
+   "retention_techniques": "world rule -> consequences escalate",
+   "why_it_works": "Hypothesis (23x): world-rule format pinned to a topical frustration (GTA 6 wait)",
+   "adaptation_idea": "World-rule hook anchored to something everyone currently feels"
   },
   {
    "platform": "youtube",
@@ -240,7 +260,12 @@
     ],
     "duration": "PT50S"
    },
-   "rank": 8
+   "rank": 8,
+   "hook_structure": "Mundane object secretly run by a hidden person",
+   "emotional_triggers": "surprise, absurd humour",
+   "retention_techniques": "reveal the fake, then escalate the cover-up",
+   "why_it_works": "Hypothesis (26x): 'the thing was fake all along' reveal",
+   "adaptation_idea": "Funny situation where something everyone trusted is secretly faked by one person"
   },
   {
    "platform": "youtube",
@@ -279,7 +304,12 @@
     ],
     "duration": "PT26S"
    },
-   "rank": 9
+   "rank": 9,
+   "hook_structure": "Older relative misusing tech",
+   "emotional_triggers": "relatability, cringe-laugh",
+   "retention_techniques": "escalating misuse, punchline per beat",
+   "why_it_works": "Hypothesis (21x): family-tech comedy is very relatable; short (26s)",
+   "adaptation_idea": "Older-relative tech chaos (we did gramps admin Dec 10; space it out)"
   },
   {
    "platform": "youtube",
@@ -341,7 +371,12 @@
     ],
     "duration": "PT56S"
    },
-   "rank": 11
+   "rank": 11,
+   "hook_structure": "Con man beats a feared gangster, money figure in title",
+   "emotional_triggers": "awe at audacity, curiosity",
+   "retention_techniques": "famous name + dollar amount + 'how'",
+   "why_it_works": "Hypothesis (24x): Victor Lustig con stories already outperform for this channel; the audacity of the con is the hook",
+   "adaptation_idea": "Tell a different Lustig chapter (Eiffel Tower sale) with our own structure: con -> embarrassed victim -> he comes back for a second sale"
   },
   {
    "platform": "youtube",
@@ -426,7 +461,12 @@
     "tags": [],
     "duration": "PT41S"
    },
-   "rank": 14
+   "rank": 14,
+   "hook_structure": "Second-person true story ('You got trapped inside an ATM')",
+   "emotional_triggers": "claustrophobia, disbelief, humour",
+   "retention_techniques": "second person puts viewer inside; nobody-believes-you tension",
+   "why_it_works": "Hypothesis (12x): second-person framing of a real oddity",
+   "adaptation_idea": "Use a second-person 'imagine' hook for a true story"
   },
   {
    "platform": "youtube",
@@ -680,7 +720,12 @@
     "tags": [],
     "duration": "PT51S"
    },
-   "rank": 22
+   "rank": 22,
+   "hook_structure": "Town-wide mystery question in title",
+   "emotional_triggers": "curiosity, guilt-humour",
+   "retention_techniques": "question -> rule reveal -> escalation",
+   "why_it_works": "Hypothesis (6.6x): 'why did everyone in town...' question version of the In This Town format",
+   "adaptation_idea": "Question hook for a world-rule story"
   },
   {
    "platform": "youtube",
@@ -765,7 +810,12 @@
     "tags": [],
     "duration": "PT32S"
    },
-   "rank": 25
+   "rank": 25,
+   "hook_structure": "'In my house, saying X does Y' household rule",
+   "emotional_triggers": "absurd humour",
+   "retention_techniques": "rule -> someone breaks it -> consequence",
+   "why_it_works": "Hypothesis (4x): smaller-scale world rule at home",
+   "adaptation_idea": "World rule shrunk to a date or a house"
   },
   {
    "platform": "youtube",
@@ -4237,6 +4287,58 @@
     "duration": "PT42S"
    },
    "rank": 143
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.socialpilot.co/blog/tiktok-trends",
+   "creator": "SocialPilot (trend round-up)",
+   "title": "TikTok trends Dec 1-10 2026: 'In this town' Roblox stories with the 'Numbers' sound rising (435.2K videos); deadpan story pattern",
+   "evidence_level": "secondhand",
+   "category": "world rule",
+   "hook_structure": "'In this town...' impossible rule, deadpan delivery",
+   "emotional_triggers": "curiosity, absurd humour",
+   "retention_techniques": "rule -> consequence -> twist",
+   "why_it_works": "Hypothesis (secondhand): format and sound still rising per round-up",
+   "adaptation_idea": "Our own world rule, scaled down to one date, deadpan narrator"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": "Virlo (trend tracker)",
+   "title": "Dec 2026 trend list: several 'In This Town' variants; couple montages fading",
+   "evidence_level": "secondhand",
+   "category": "world rule",
+   "hook_structure": "'In this town everybody X except me'",
+   "emotional_triggers": "FOMO, humour",
+   "retention_techniques": "outsider protagonist",
+   "why_it_works": "Hypothesis (secondhand): many creators reuse the template; 'In this town everybody goes out except me' now marked fading",
+   "adaptation_idea": "Use world rule sparingly; twist the rule rather than the outsider template"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/blog/storytime-ideas-for-tiktok",
+   "creator": "Virlo (study of 16,266 storytimes Oct 1-Nov 19)",
+   "title": "Storytime study: cliffhanger and mystery-setup openers beat bold claims; animation 2.08x views vs talking head",
+   "evidence_level": "secondhand",
+   "category": "storytime",
+   "hook_structure": "cliffhanger 33.5% / mystery setup 31.9% hit rate vs bold claim 22.0%",
+   "emotional_triggers": "curiosity",
+   "retention_techniques": "open on an unresolved situation",
+   "why_it_works": "Hypothesis (secondhand, keyword sample): mystery/cliffhanger openers outperform plain claims",
+   "adaptation_idea": "Open with an unresolved situation, not just a claim"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/agents/roblox-storytelling-cg2spb",
+   "creator": "Virlo (Roblox storytelling agent, Dec 3)",
+   "title": "Roblox storytelling: In-this-town narratives largest theme; conflict within 5 seconds",
+   "evidence_level": "secondhand",
+   "category": "world rule",
+   "hook_structure": "impossible town rule + early betrayal/conflict",
+   "emotional_triggers": "curiosity, betrayal",
+   "retention_techniques": "conflict in first 5 s, series hooks",
+   "why_it_works": "Hypothesis (secondhand, AI-generated summary)",
+   "adaptation_idea": "Introduce the conflict inside 5 seconds"
   }
  ]
 }

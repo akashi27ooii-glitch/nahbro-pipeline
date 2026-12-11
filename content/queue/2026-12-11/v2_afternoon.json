@@ -1,0 +1,404 @@
+{
+ "concept": "ex-wedding-gift-split",
+ "viral_score": 77.8,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "voice": "",
+ "structure": "question cold open -> girlfriend's ask -> argument escalates -> planted clue (sister's fiance 'J') -> invitation reveal: ex is marrying my sister -> sister laughs -> second twist: girlfriend set them up -> pay or not?",
+ "hook_style": "question",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "Would you split a wedding gift for your girlfriend's ex?",
+ "caption": "Then I read the bride's name. Do I pay half or not? (Fictional story)",
+ "hashtags": "#storytime #relationships #wedding #plottwist #whosright #fyp",
+ "sources": [],
+ "highlight": [
+  "HALF",
+  "EX",
+  "SISTER",
+  "J",
+  "SET",
+  "UP"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "tash": "female_2"
+ },
+ "sentences": [
+  {
+   "text": "Would you pay half of a wedding gift... for your girlfriend's EX?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Mia",
+     "text": "we're splitting the wedding gift btw"
+    },
+    "camera": "punch",
+    "dez": "shocked",
+    "big": "HALF?"
+   }
+  },
+  {
+   "text": "Mia drops this on me at breakfast like it's nothing.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "It's ninety dollars. Each.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Ninety. Each."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "For JAY? You dated him for three years!",
+   "speaker": "kai",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.3
+    },
+    "camera": "punch",
+    "bubble": {
+     "who": 0,
+     "text": "For JAY?!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Babe, it's the mature thing to do.",
+   "speaker": "mia",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "It's MATURE."
+    },
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "Meanwhile, my sister's been engaged for months to some guy she only calls J.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "tash_bestie",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "phone": {
+     "from": "Tash",
+     "text": "dinner with J tonight"
+    },
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Then Mia slides the invitation across the table...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "And the bride's name is my SISTER.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "camera": "punch",
+    "big": "MY SISTER?!",
+    "dez": null
+   }
+  },
+  {
+   "text": "Wait. JAY is J?!",
+   "speaker": "kai",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "jump",
+    "bubble": {
+     "who": 0,
+     "text": "JAY is J?!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "I call my sister. She picks up laughing.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "tash_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "whip",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "HAHA, we're gonna be family!",
+   "speaker": "tash",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "tash_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "We're FAMILY now!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Fine. It's my sister. I'll pay.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Then she says one more thing...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "tash_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Mia set us up. On purpose.",
+   "speaker": "tash",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "tash_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Mia set us up."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "My girlfriend gave my sister her ex... and wants ME to pay for the gift?",
+   "speaker": "narrator",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "shake",
+    "big": "SET UP",
+    "dez": null
+   }
+  },
+  {
+   "text": "You're welcome.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "You're welcome."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So... do I pay half, or is this all her fault?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "PAY HALF?",
+    "dez": "smug"
+   }
+  }
+ ]
+}

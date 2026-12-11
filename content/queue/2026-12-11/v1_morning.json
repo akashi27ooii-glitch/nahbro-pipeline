@@ -1,0 +1,309 @@
+{
+ "concept": "lustig-eiffel-tower",
+ "viral_score": 74.1,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "unbelievable true story",
+ "voice": "",
+ "structure": "contradiction cold open -> the con man's idea -> fake official + secret hotel pitch -> bribe -> victim too embarrassed -> he comes back for a second sale -> police, flees -> where he ended up -> would you report it?",
+ "hook_style": "statement",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "In 1925, a con man sold the Eiffel Tower. Then tried again.",
+ "caption": "Victor Lustig really did this. Would you have reported it? (True story; characters are stand-ins)",
+ "hashtags": "#truestory #history #conman #eiffeltower #paris #storytime",
+ "sources": [
+  "https://www.smithsonianmag.com/history/man-who-sold-eiffel-tower-twice-180958370/",
+  "https://www.mentalfloss.com/crime/smooth-operator-how-victor-lustig-sold-eiffel-tower",
+  "https://www.ripleys.com/stories/sold-eiffel-tower",
+  "https://www.amusingplanet.com/2022/06/the-man-who-sold-eiffel-towertwice.html"
+ ],
+ "highlight": [
+  "EIFFEL",
+  "TOWER",
+  "SOLD",
+  "BRIBE",
+  "EMBARRASSED",
+  "AGAIN",
+  "ALCATRAZ"
+ ],
+ "roles": {},
+ "sentences": [
+  {
+   "text": "In 1925, a man sold the Eiffel Tower... and the buyer was too embarrassed to tell the police.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "punch",
+    "dez": "shocked",
+    "big": "SOLD",
+    "emoji": [
+     [
+      "🗼",
+      0.18,
+      0.2,
+      300
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Con man Victor Lustig had read that the tower was costing Paris a fortune in repairs.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral",
+    "big": "1925"
+   }
+  },
+  {
+   "text": "So he forged government stationery and posed as an official.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "📜",
+      0.8,
+      0.3,
+      220
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "He invited scrap dealers to a fancy Paris hotel. The pitch: the tower's coming down, seven thousand tons of iron, up for grabs.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral",
+    "big": "7,000 TONS",
+    "camera": "push"
+   }
+  },
+  {
+   "text": "Bro... it's the Eiffel Tower.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "punch",
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "One dealer, André Poisson, wanted it so badly he even paid a bribe.",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "+ BRIBE",
+    "emoji": [
+     [
+      "💰",
+      0.5,
+      0.15,
+      200
+     ]
+    ],
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Lustig skipped town with the money.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "And Poisson? Too embarrassed to admit he got scammed.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "gramps_shocked",
+     "at": 0.6
+    },
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "So Lustig did something insane...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "He came BACK to Paris to sell it AGAIN!",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "punch",
+    "motion": "jump",
+    "big": "AGAIN?!",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "This time, the dealer went to the police, and Lustig ran.",
+   "speaker": "narrator",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "He later conned Al Capone... and ended up on Alcatraz.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "ALCATRAZ",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Be honest... would you have called the police, or kept quiet too?",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "gramps_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "SOLD TWICE",
+    "dez": "smug"
+   }
+  }
+ ]
+}

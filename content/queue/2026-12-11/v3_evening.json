@@ -1,0 +1,387 @@
+{
+ "concept": "fake-chef-boyfriend",
+ "viral_score": 77.4,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "funny confession",
+ "voice": "",
+ "structure": "confession cold open -> the routine -> girlfriend praises him -> parents' visit announced -> restaurant closed for a 'family event' -> panic + frozen backup -> dad owns the restaurant -> girlfriend knew -> she closed it -> who's worse?",
+ "hook_style": "statement",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "For a year, my girlfriend thought I cooked every dinner",
+ "caption": "Then her dad tasted my 'lasagna'. Who's the bigger liar? (Fictional story)",
+ "hashtags": "#storytime #confession #relationships #plottwist #funny #fyp",
+ "sources": [],
+ "highlight": [
+  "EVERY",
+  "DINNER",
+  "CLOSED",
+  "OWN",
+  "KNEW"
+ ],
+ "roles": {
+  "jay": "main",
+  "gramps": "bully"
+ },
+ "sentences": [
+  {
+   "text": "For a whole year, my girlfriend thought I cooked every single dinner.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "punch",
+    "big": "365 DINNERS",
+    "emoji": [
+     [
+      "🍝",
+      0.8,
+      0.2,
+      260
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Every night, same move: order from Rosa's, dump it in my pans, mess up the kitchen.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Babe, you're literally a chef.",
+   "speaker": "kayla",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "You're a CHEF."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Then she tells me her parents are coming Saturday...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Dad wants your famous lasagna.",
+   "speaker": "kayla",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kayla_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "The FAMOUS lasagna."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Saturday, five p.m., I open the app.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Rosa's",
+     "text": "Closed tonight for a family event"
+    },
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Closed. For a family event.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.5
+    },
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "Nah. Nah nah nah nah.",
+   "speaker": "jay",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "shiver",
+    "bubble": {
+     "who": 0,
+     "text": "Nah nah nah."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So I buy a frozen lasagna and pray.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🙏",
+      0.8,
+      0.2,
+      220
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Her dad takes one bite... and puts the fork down.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Three hundred orders to this address. I own Rosa's.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "gramps_smug",
+     "at": 0.4
+    },
+    "camera": "punch",
+    "bubble": {
+     "who": 0,
+     "text": "I OWN Rosa's."
+    },
+    "big": "300 ORDERS",
+    "dez": null
+   }
+  },
+  {
+   "text": "Sir, I can explain!",
+   "speaker": "jay",
+   "emotion": "scared",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "jump",
+    "bubble": {
+     "who": 0,
+     "text": "I can EXPLAIN!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "And Kayla? Not even mad.",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kayla_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "HAHA, babe, I always knew.",
+   "speaker": "kayla",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kayla_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I always KNEW."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Who do you think closed the restaurant tonight?",
+   "speaker": "kayla",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.6
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "So who's the bigger liar here... me, or her?",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "WHO'S WORSE?",
+    "dez": "smug"
+   }
+  }
+ ]
+}
