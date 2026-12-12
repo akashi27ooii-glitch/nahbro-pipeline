@@ -1,0 +1,371 @@
+{
+ "concept": "christmas-list-item-41",
+ "viral_score": 77.4,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "structure": "statement cold open (item 41) -> reading the list with an escalating counter -> hidden line -> confrontation -> it's her mom's writing -> 'you're a phase' -> call my mom -> second twist: my mom wants us apart too -> break up or stay out of spite?",
+ "hook_style": "statement",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "Her Christmas list had 41 items. Number 41 was a new boyfriend.",
+ "caption": "Then I called my mom. Break up, or stay together out of spite? (Fictional story)",
+ "hashtags": "#storytime #relationships #christmas #plottwist #girlfriend #fyp",
+ "sources": [],
+ "highlight": [
+  "FORTY-ONE",
+  "BOYFRIEND",
+  "PUPPY",
+  "MOM",
+  "PHASE",
+  "GIRLFRIEND",
+  "SPITE"
+ ],
+ "voice": "",
+ "roles": {
+  "kai": "main",
+  "mia": "female"
+ },
+ "sentences": [
+  {
+   "text": "My girlfriend's Christmas list had forty things on it... and number forty-one was a new boyfriend.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Mia",
+     "text": "41. a new boyfriend"
+    },
+    "camera": "punch",
+    "big": "#41",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "She leaves it on the fridge, so I start reading.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "📝",
+      0.8,
+      0.3,
+      260
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "AirPods. A trip to Paris. A puppy.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "40 ITEMS",
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Babe... a whole puppy?",
+   "speaker": "kai",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "A whole PUPPY?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Then, at the very bottom, in tiny letters...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "A new boyfriend.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.3
+    },
+    "camera": "punch",
+    "big": "NEW BF?!",
+    "dez": null
+   }
+  },
+  {
+   "text": "Mia. What is THIS?",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "bubble": {
+     "who": 0,
+     "text": "What is THIS?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "That's not my handwriting!",
+   "speaker": "mia",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Not my handwriting!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "And she's right. Her mom wrote that part.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "HER MOM",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "She still thinks you're a phase.",
+   "speaker": "mia",
+   "emotion": "sad",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "You're a PHASE."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_angry",
+     "at": 0.6
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Two years together, and I'm a phase.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "So I call my own mom to complain... and she goes quiet.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Because the list SHE wrote for me says... new girlfriend.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Mom",
+     "text": "41. a new girlfriend"
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "camera": "punch",
+    "big": "BOTH MOMS",
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, they're on the same team!",
+   "speaker": "mia",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Same TEAM!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So... do we break up for the moms, or stay together out of spite?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "OUT OF SPITE?",
+    "dez": "smug"
+   }
+  }
+ ]
+}

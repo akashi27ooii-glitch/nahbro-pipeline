@@ -47,7 +47,12 @@
     ],
     "duration": "PT1M35S"
    },
-   "rank": 1
+   "rank": 1,
+   "hook_structure": "Outrageous premise in the title: a billionaire runs a real battle royale",
+   "emotional_triggers": "awe, disbelief",
+   "retention_techniques": "premise promises escalation; viewers stay to see who wins",
+   "why_it_works": "Hypothesis: a game-world premise (battle royale) made 'real' reads instantly to a gaming-literate audience; title alone is the hook",
+   "adaptation_idea": "Turn a familiar game rule into a real-life stake (e.g. 'first to react loses' with real consequences)"
   },
   {
    "platform": "youtube",
@@ -70,7 +75,12 @@
     "tags": [],
     "duration": "PT2M50S"
    },
-   "rank": 2
+   "rank": 2,
+   "hook_structure": "'In this town...' world-rule opener (Indonesian version)",
+   "emotional_triggers": "recognition, laughter",
+   "retention_techniques": "deadpan escalation of one rule",
+   "why_it_works": "Hypothesis: the 'In this town' format is now global and saturating; 863k views at 17.8x creator median",
+   "adaptation_idea": "We've used it 4 times in 9 days; rest the format this week to avoid sameness"
   },
   {
    "platform": "youtube",
@@ -155,7 +165,12 @@
     "tags": [],
     "duration": "PT7S"
    },
-   "rank": 5
+   "rank": 5,
+   "hook_structure": "Superlative claim ('craziest survival story') + concrete number (200 miles)",
+   "emotional_triggers": "awe, tension",
+   "retention_techniques": "escape-chase structure, each beat raises danger",
+   "why_it_works": "Hypothesis: concrete numbers make a historical claim feel real and shareable",
+   "adaptation_idea": "Underdog history told as a chase with a running number on screen (emus vs army counter)"
   },
   {
    "platform": "youtube",
@@ -217,7 +232,12 @@
     "tags": [],
     "duration": "PT25S"
    },
-   "rank": 7
+   "rank": 7,
+   "hook_structure": "Reversal in the title: thought he passed, then the decimal",
+   "emotional_triggers": "cringe, laughter",
+   "retention_techniques": "single punchline reveal",
+   "why_it_works": "Hypothesis: one tiny detail flipping the outcome is a strong comedy reveal",
+   "adaptation_idea": "Small-detail reversal as a second twist (tiny letters at the bottom of a list)"
   },
   {
    "platform": "youtube",
@@ -279,7 +299,12 @@
     "tags": [],
     "duration": "PT1M47S"
    },
-   "rank": 9
+   "rank": 9,
+   "hook_structure": "Seasonal who's-right question in the title",
+   "emotional_triggers": "indignation, family loyalty",
+   "retention_techniques": "debate framing invites viewers to judge",
+   "why_it_works": "Hypothesis: holiday family conflicts are timely in December and everyone has an opinion",
+   "adaptation_idea": "Christmas-family situation with a clear comment question at the end"
   },
   {
    "platform": "youtube",
@@ -327,7 +352,12 @@
     ],
     "duration": "PT56S"
    },
-   "rank": 11
+   "rank": 11,
+   "hook_structure": "Absurd true animal fact as a question ('He put RED GLASSES on 8,000 CHICKENS?!')",
+   "emotional_triggers": "disbelief, laughter",
+   "retention_techniques": "why-would-anyone curiosity resolved at the end",
+   "why_it_works": "Hypothesis: absurd animal history with a big number gets 'wait, what?' shares",
+   "adaptation_idea": "Absurd animal-vs-humans history with a big number in the hook (Great Emu War, 20,000 emus)"
   },
   {
    "platform": "youtube",
@@ -366,7 +396,12 @@
     ],
     "duration": "PT56S"
    },
-   "rank": 12
+   "rank": 12,
+   "hook_structure": "Con-man vs famous name ('He Conned Al Capone')",
+   "emotional_triggers": "admiration, disbelief",
+   "retention_techniques": "each con bigger than the last",
+   "why_it_works": "Hypothesis: famous-name targets add stakes to con stories; we already covered Lustig on Dec 11",
+   "adaptation_idea": "Skip topic (used Dec 11); keep the 'bigger each time' escalation"
   },
   {
    "platform": "youtube",
@@ -451,7 +486,12 @@
     "tags": [],
     "duration": "PT1M"
    },
-   "rank": 15
+   "rank": 15,
+   "hook_structure": "Contradiction: a bank robber who only wanted $1",
+   "emotional_triggers": "curiosity",
+   "retention_techniques": "the 'why' is held to the end",
+   "why_it_works": "Hypothesis: a contradiction in the premise creates an open question",
+   "adaptation_idea": "Contradiction hooks: 'an army lost a war to birds'"
   },
   {
    "platform": "youtube",
@@ -505,7 +545,12 @@
     "tags": [],
     "duration": "PT41S"
    },
-   "rank": 17
+   "rank": 17,
+   "hook_structure": "Second-person trapped premise ('You got trapped inside an ATM')",
+   "emotional_triggers": "claustrophobia, frustration",
+   "retention_techniques": "nobody-believes-you escalation",
+   "why_it_works": "Hypothesis: second-person POV puts the viewer inside the story",
+   "adaptation_idea": "Use 'you' hooks in some fiction later this week"
   },
   {
    "platform": "youtube",
@@ -3407,7 +3452,12 @@
     "tags": [],
     "duration": "PT1M14S"
    },
-   "rank": 115
+   "rank": 115,
+   "hook_structure": "Sudden change + mystery: 'She suddenly HATED my cooking... Reddit knew why'",
+   "emotional_triggers": "curiosity, mild dread",
+   "retention_techniques": "withheld reason held to the end; crowd-verdict framing",
+   "why_it_works": "Hypothesis: a domestic mystery with a promised outside verdict keeps people watching for the reveal",
+   "adaptation_idea": "Relationship story where a small household oddity hides a bigger reveal; we used the hidden-line-on-a-list version"
   },
   {
    "platform": "youtube",
@@ -4082,6 +4132,66 @@
     "duration": "PT17S"
    },
    "rank": 139
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.socialpilot.co/blog/tiktok-trends",
+   "creator": "SocialPilot round-up",
+   "title": "Deadpan 'In This Town...' openers with the sound 'Numbers' (TEMPOREX), 435.2K videos, Rising (Dec 1-10)",
+   "evidence_level": "secondhand",
+   "hook_structure": "world-rule opener",
+   "emotional_triggers": "recognition, absurdity",
+   "retention_techniques": "one rule escalates",
+   "why_it_works": "Hypothesis: instantly recognisable template, easy to remix",
+   "adaptation_idea": "Format is saturated for us (used 4x in 9 days); hold it this week"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": "Virlo trend scan",
+   "title": "'First to React Loses Challenge' in December trend list (38,091 TikTok/IG videos scanned)",
+   "evidence_level": "secondhand",
+   "hook_structure": "game rules set up stakes",
+   "emotional_triggers": "tension, laughter",
+   "retention_techniques": "rounds escalate until someone cracks",
+   "why_it_works": "Hypothesis: built-in escalation and a clear loser",
+   "adaptation_idea": "Fictional family Christmas game with escalating deadpan reveals (today's v3)"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": "Virlo trend scan",
+   "title": "'POV: You're the Villain But...' trend",
+   "evidence_level": "secondhand",
+   "hook_structure": "villain-side confession",
+   "emotional_triggers": "guilty laughter",
+   "retention_techniques": "justification that gets worse",
+   "why_it_works": "Hypothesis: flipping perspective is fresh",
+   "adaptation_idea": "Confession from the villain's side (concept villain-office-bonus, not picked today)"
+  },
+  {
+   "platform": "instagram",
+   "url": "https://blog.mean.ceo/instagram-reels-trends-december-2026/",
+   "creator": "Mean CEO round-up",
+   "title": "Reels formats Dec 2026: 'Christmas list' format; 'Pretty Little Liars -A messages' hidden-message reveals",
+   "evidence_level": "secondhand",
+   "hook_structure": "list / hidden message reveal",
+   "emotional_triggers": "curiosity",
+   "retention_techniques": "reveal at the bottom",
+   "why_it_works": "Hypothesis: seasonal and easy to read on screen",
+   "adaptation_idea": "Christmas list with a hidden item 41 (today's v2)"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tubefilter.com/2026/12/10/tiktok-next-2027-predictions-discovery-lore-drops/",
+   "creator": "Tubefilter (TikTok Next 2027)",
+   "title": "TikTok predicts serialized microdramas / 'lore drops'; 68% of users want brands to engage in comments",
+   "evidence_level": "secondhand",
+   "hook_structure": "serial story",
+   "emotional_triggers": "attachment to recurring characters",
+   "retention_techniques": "cliffhangers across videos",
+   "why_it_works": "Platform prediction, not measured performance",
+   "adaptation_idea": "Consider a recurring cast arc (e.g. Grandpa) as a future experiment"
   }
  ]
 }

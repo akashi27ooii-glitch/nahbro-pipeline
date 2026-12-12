@@ -1,0 +1,379 @@
+{
+ "concept": "emu-war",
+ "viral_score": 74.2,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "unbelievable true story",
+ "structure": "what-if question cold open -> setup with a number -> army arrives -> plan fails -> retreat -> round two -> the major's own quote -> verdict -> second turn (the birds never knew) -> pick-a-side",
+ "hook_style": "question",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "In 1932, Australia went to war with emus. The emus won.",
+ "caption": "Machine guns vs 20,000 emus. This really happened (Australia, 1932). Who are you betting on?",
+ "hashtags": "#history #truestory #emuwar #australia #crazyhistory #shorts",
+ "sources": [
+  "https://www.nationalgeographic.com/history/article/australian-emu-war-history",
+  "https://www.historyhit.com/the-great-emu-war/"
+ ],
+ "highlight": [
+  "WAR",
+  "BIRDS",
+  "TWENTY",
+  "THOUSAND",
+  "TANKS",
+  "EMUS",
+  "WON"
+ ],
+ "voice": "",
+ "roles": {},
+ "sentences": [
+  {
+   "text": "What if you went to war... against birds?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🐦",
+      0.78,
+      0.3,
+      300
+     ]
+    ],
+    "camera": "punch",
+    "big": "WAR?",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Australia, nineteen thirty-two. About twenty thousand emus are eating the farmers' crops.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "gramps_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "20,000 EMUS",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "So the army sends in... three soldiers and two machine guns.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "2 GUNS",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Bro. Against twenty THOUSAND?",
+   "speaker": "dez",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Against 20,000?!"
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "They line up. They aim. And the emus...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Just scatter. Everywhere.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.4
+    },
+    "emoji": [
+     [
+      "🐦",
+      0.5,
+      0.14,
+      220
+     ]
+    ],
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Nah, they're splitting up!",
+   "speaker": "dez",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "They're SPLITTING up!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Within days, the soldiers get pulled out. Emus, one. Army, zero.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "EMUS 1 - ARMY 0",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Then... the major comes back.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Round two. Weeks of shooting.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "shake",
+    "big": "ROUND 2",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "And the birds are still everywhere.",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🐦",
+      0.2,
+      0.3,
+      260
+     ],
+     [
+      "🐦",
+      0.82,
+      0.3,
+      260
+     ]
+    ],
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "The major himself said these birds could face machine guns...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Like tanks.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Like TANKS."
+    },
+    "camera": "punch",
+    "big": "TANKS",
+    "dez": null
+   }
+  },
+  {
+   "text": "The government calls it off. The emus win the Great Emu War.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "EMUS WIN",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Which means an army lost a war... to birds who never knew there was one.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "Two machine guns or twenty thousand emus: who are you betting on?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "EMUS WIN",
+    "dez": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "date": "2026-12-12",
+ "concepts": [
+  {
+   "slug": "emu-war",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "In 1932 Australia sent soldiers with machine guns against about 20,000 emus, pulled out within days, came back, and the emus still won.",
+   "hook": "What if you went to war... against birds?",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/GeW_cIoHuGw (Zoniqq, 69x creator median, 127k views): animated true story with an absurd one-line premise; we borrow 'absurd premise + escalation' only",
+    "https://www.youtube.com/shorts/EjGiiaXhoDw (True Sparks, 31x): history told as a survival underdog story",
+    "https://www.youtube.com/shorts/BSzX6Oy6pLA (StoriGo!, 21x): absurd animal history with a big number in the hook"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 5,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 9,
+    "audience": 7
+   },
+   "why": "Absurd, well-sourced, very visual (soldiers vs birds, escalating headline counter); not personal so relatability is low.",
+   "viral_score": 74.2,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?"
+   ],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "mechanical-turk",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "A 1770 chess 'robot' beat famous players for decades; inside was a hidden human chess master.",
+   "hook": "This robot beat Napoleon at chess... and it wasn't a robot.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/IvMjf4gIw3A (Plotato, 26x): fake-automation-with-a-hidden-human reveal structure"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 4,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 7,
+    "audience": 6
+   },
+   "why": "Strong reveal but the Napoleon details are contradictory in sources, so the best beat would need hedging.",
+   "viral_score": 66.1,
+   "weaknesses": [
+    "relatability 4/10: Has the viewer lived, feared or seen this situation?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "titanic-baker",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "Titanic's chief baker had a drink, rode the stern down and said he floated for hours.",
+   "hook": "The Titanic's baker survived... after a drink.",
+   "inspired_by": [
+    "pattern: survival-against-odds history shorts (True Sparks / TheUntold outliers in research)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 7,
+    "relatability": 5,
+    "originality": 5,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 7,
+    "audience": 6
+   },
+   "why": "Fun, but his own timeline is called physically unlikely by sources; too many claims would need 'he said'.",
+   "viral_score": 66.2,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?",
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "christmas-list-item-41",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "My girlfriend's Christmas list has 40 items; item 41, hidden at the bottom, says 'a new boyfriend', and the truth behind it is worse.",
+   "hook": "My girlfriend's Christmas list had forty things on it... and number forty-one was a new boyfriend.",
+   "inspired_by": [
+    "Instagram Reels 'Christmas list' format (blog.mean.ceo Dec 9 round-up, secondhand)",
+    "'Pretty Little Liars -A messages' hidden-message reveal format (same round-up): reveal hidden in plain sight"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 7,
+    "audience": 8
+   },
+   "why": "Seasonal, relationship drama is our best category (+0.49), escalating list counter, two twists.",
+   "viral_score": 77.4,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "first-to-react-loses",
+   "label": "FICTION",
+   "category": "funny situation",
+   "logline": "My family plays 'first to react loses' at Christmas dinner, the loser washes every dish, and Grandma drops bigger and bigger bombs to win.",
+   "hook": "What happens when your family plays first to react loses... and Grandma wants to win?",
+   "inspired_by": [
+    "Virlo Dec 2026 trend list: 'First to React Loses Challenge' (secondhand); we borrow the game premise only",
+    "https://www.youtube.com/shorts/uxSJ_KP-6bc (Hardly Grown, 61x): Christmas family who's-right framing"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 7,
+    "comments": 7,
+    "visual": 8,
+    "audience": 7
+   },
+   "why": "Escalation built in (each reveal bigger), lots of reaction faces, holiday relatable, comment bait: who would crack first.",
+   "viral_score": 75.5,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "villain-office-bonus",
+   "label": "FICTION",
+   "category": "funny confession",
+   "logline": "I'm the reason the whole office lost the Christmas party, and it gets worse each sentence.",
+   "hook": "I'm the reason my whole office lost the Christmas party.",
+   "inspired_by": [
+    "Virlo Dec 2026: 'POV: You're the Villain But...' (secondhand): confession from the villain's side"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 7,
+    "visual": 6,
+    "audience": 7
+   },
+   "why": "Relatable office setting, confession that escalates; weaker visual punchline.",
+   "viral_score": 69.2,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "venmo-gum",
+   "label": "FICTION",
+   "category": "who's right",
+   "logline": "My friend Venmo-requested me three dollars fifty for a piece of gum at my own birthday, so I requested him back for the cake.",
+   "hook": "My friend charged me three dollars fifty... for one piece of gum.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/T6H5stjhIDw (Reddit With Ari, 124x): AITA petty-revenge question; structure only"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 7,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 6,
+    "audience": 7
+   },
+   "why": "Big comment potential (pick a side), but low stakes and small visual.",
+   "viral_score": 71.3,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "in-this-town-sweater",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "In this town your ugly Christmas sweater shows your secrets.",
+   "hook": "In this town, your Christmas sweater knits your secrets.",
+   "inspired_by": [
+    "SocialPilot Dec 1-10: deadpan 'In This Town...' openers, 435k videos, Rising (secondhand)"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 6,
+    "originality": 4,
+    "retention": 7,
+    "shareability": 6,
+    "comments": 6,
+    "visual": 8,
+    "audience": 7
+   },
+   "why": "Trend is hot but we've used the 'In this town' format 4 times in 9 days; originality low.",
+   "viral_score": 64.2,
+   "weaknesses": [
+    "originality 4/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.4,
+  "emotion": 1.1,
+  "curiosity": 1.2,
+  "relatability": 1.0,
+  "originality": 0.8,
+  "retention": 1.2,
+  "shareability": 1.0,
+  "comments": 1.0,
+  "visual": 0.7,
+  "audience": 0.6
+ }
+}

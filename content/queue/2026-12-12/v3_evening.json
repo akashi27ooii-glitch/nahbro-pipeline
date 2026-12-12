@@ -1,0 +1,372 @@
+{
+ "concept": "first-to-react-loses",
+ "viral_score": 75.5,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "funny situation",
+ "structure": "question cold open -> rules and stakes -> rounds escalate with a counter -> grandpa's deadpan bombs -> quiet beat -> boat reveal -> cousin cracks -> second twist: all made up except the boat -> who really lost?",
+ "hook_style": "question",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "We played 'first to react loses' at Christmas. Grandpa won.",
+ "caption": "Forty dishes on the line. Grandpa had no mercy. (Fictional story)",
+ "hashtags": "#storytime #christmas #family #funny #plottwist #fyp",
+ "sources": [],
+ "highlight": [
+  "REACT",
+  "LOSES",
+  "DISHES",
+  "HOUSE",
+  "BOAT",
+  "COLLEGE",
+  "FUND"
+ ],
+ "voice": "",
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "jay": "best_friend",
+  "gramps": "bully"
+ },
+ "sentences": [
+  {
+   "text": "What happens when your family plays first to react loses... and Grandpa wants to win?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "punch",
+    "big": "DON'T REACT",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Christmas dinner. Whoever reacts first washes every single dish.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🍗",
+      0.5,
+      0.14,
+      240
+     ]
+    ],
+    "big": "40 DISHES",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "My cousin goes first.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "ROUND 1",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "I failed my driving test. Six times.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "SIX times."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Nobody blinks. Then my brother.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "ROUND 2",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "I'm getting a face tattoo. Of Grandpa.",
+   "speaker": "jay",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Of GRANDPA."
+    },
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "I'm biting my cheek so hard it hurts. Then Grandpa puts his fork down...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "FINAL ROUND",
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "I sold the house.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I sold the house."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Nobody moves. My brother's eye is twitching.",
+   "speaker": "narrator",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "shiver",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "And I bought a boat. I named it...",
+   "speaker": "gramps",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Mia's College Fund.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Mia's College Fund."
+    },
+    "swap": {
+     "index": 1,
+     "to": "mia_shocked",
+     "at": 0.7
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "WHAT?!",
+   "speaker": "mia",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "jump",
+    "camera": "punch",
+    "big": "MIA LOSES",
+    "dez": null
+   }
+  },
+  {
+   "text": "Forty dishes later, Grandpa admits he made it all up...",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🧽",
+      0.5,
+      0.14,
+      220
+     ]
+    ],
+    "dez": "smug"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Except the boat.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "gramps_smug",
+      0.35,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "⛵",
+      0.8,
+      0.3,
+      380
+     ]
+    ],
+    "camera": "punch",
+    "big": "THE BOAT",
+    "dez": null
+   }
+  },
+  {
+   "text": "So who really lost here: Mia, or Mia's college fund?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "mia_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "EXCEPT THE BOAT",
+    "dez": "smug"
+   }
+  }
+ ]
+}
