@@ -167,5 +167,8 @@
     "mia",
     "gramps",
     "jay"
-  ]
+  ],
+  "max_per_24h": {
+    "youtube": 2
+  }
 }

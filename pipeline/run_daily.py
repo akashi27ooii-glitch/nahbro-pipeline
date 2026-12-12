@@ -58,6 +58,51 @@ def is_daily_limit(err):
     return "maximum number of posts" in e or "daily posting limit" in e
 
 
+def _parse_utc(s):
+    return dt.datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(dt.timezone.utc)
+
+
+def recent_channel_times(date, service, log):
+    """UTC times of our posts on one service that Buffer accepted, from the last 2 days' logs and this run."""
+    times = []
+    logs = []
+    for back in (2, 1):
+        f = REPO / "logs" / f"{(date - dt.timedelta(days=back)).isoformat()}.json"
+        if f.exists():
+            try:
+                logs.append(json.loads(f.read_text()))
+            except ValueError:
+                pass
+    logs.append(log)
+    for lg in logs:
+        for v in lg.get("videos", []):
+            for p in v.get("posts", []) or []:
+                if p.get("service") == service and p.get("ok") and p.get("dueAt"):
+                    times.append(_parse_utc(p["dueAt"]))
+    return sorted(set(times))
+
+
+def spaced_due(due_utc, prior, max_per_24h=2, margin_min=20, max_shift_h=4, min_gap_min=30):
+    """YouTube (via Buffer) refuses at SEND time when the channel already sent max_per_24h posts in the
+    last rolling 24 hours (seen Dec 10-11: posts scheduled fine, then errored "daily posting limit").
+    Return the earliest UTC time >= due_utc (within max_shift_h) at which adding a post keeps every
+    rolling 24h (+margin for Buffer's send delay) at or under the cap, or None."""
+    want = _parse_utc(due_utc)
+    span = dt.timedelta(hours=24, minutes=margin_min)
+    gap = dt.timedelta(minutes=min_gap_min)
+    limit = want + dt.timedelta(hours=max_shift_h)
+    cands = sorted({want} | {p + span for p in prior if want < p + span <= limit} | {p + gap for p in prior if want < p + gap <= limit})
+    for t in cands:
+        if any(abs(t - p) < gap for p in prior):
+            continue
+        times = sorted(prior + [t])
+        k = times.index(t)  # only windows that include the new post matter (old history may already break the cap)
+        if all(times[i + max_per_24h] - times[i] > span - dt.timedelta(seconds=1)
+               for i in range(max(0, k - max_per_24h), min(k, len(times) - max_per_24h - 1) + 1)):
+            return t.strftime("%Y-%m-%dT%H:%M:%SZ")
+    return None
+
+
 def due_time(date, hhmm, index):
     h, m = map(int, hhmm.split(":"))
     local = dt.datetime.combine(date, dt.time(h, m), TZ)
@@ -148,7 +193,19 @@ def main():
                 text += "\n\nSources: " + " | ".join(spec["sources"])
             entry["posts"] = []
             for ch in CFG["channels"]:
-                res = schedule_post(ch, url, cover, text, due_utc, youtube_title=spec["title"], draft=draft)
+                ch_due = due_utc
+                cap = (CFG.get("max_per_24h") or {}).get(ch["service"])
+                if cap and not draft:
+                    ch_due = spaced_due(due_utc, recent_channel_times(date, ch["service"], log), max_per_24h=cap)
+                    if ch_due is None:
+                        res = {"ok": False, "skipped": "rolling 24h limit", "channel": ch["name"], "service": ch["service"],
+                               "error": f"not scheduled: {ch['service']} allows {cap} posts per rolling 24h and moving it would be more than 4h late"}
+                        entry["posts"].append(res)
+                        log.setdefault("warnings", []).append(f"{path.name} -> {ch['name']}: rolling 24h limit, not posted there")
+                        continue
+                    if ch_due != due_utc:
+                        entry.setdefault("moved", {})[ch["name"]] = _parse_utc(ch_due).astimezone(TZ).isoformat()
+                res = schedule_post(ch, url, cover, text, ch_due, youtube_title=spec["title"], draft=draft)
                 res["channel"] = ch["name"]
                 res["service"] = ch["service"]
                 entry["posts"].append(res)
