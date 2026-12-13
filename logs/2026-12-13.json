@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-13",
+  "started": "2026-12-13T06:02:40.070727-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "A 14-inch drill hole made an entire lake disappear",
+      "voice": "cast: am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-13/2026-12-13_v1_morning.mp4",
+      "seconds": 53.9,
+      "preview": "logs/previews/2026-12-13_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-13/2026-12-13_v1_morning.mp4",
+      "scheduled_for": "2026-12-13T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b1e7dfc74fb13340949698c",
+          "status": "scheduled",
+          "dueAt": "2026-12-13T17:20:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1e7dfd576400542871d256",
+          "status": "scheduled",
+          "dueAt": "2026-12-13T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "moved": {
+        "StoryTime Vault": "2026-12-13T12:20:00-05:00"
+      },
+      "status": "scheduled"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "My neighbor's Christmas lights spelled out my girlfriend's name",
+      "voice": "cast: af_heart, am_fenrir, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-13/2026-12-13_v2_afternoon.mp4",
+      "seconds": 50.6,
+      "preview": "logs/previews/2026-12-13_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-13/2026-12-13_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-13T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b1e80a2cc218f1d979e40e4",
+          "status": "scheduled",
+          "dueAt": "2026-12-13T22:20:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1e80a2bee0e9daaed7dbbd",
+          "status": "scheduled",
+          "dueAt": "2026-12-13T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "moved": {
+        "StoryTime Vault": "2026-12-13T17:20:00-05:00"
+      },
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "In this town, your ears ring every time someone talks about you",
+      "voice": "cast: af_heart, am_fenrir, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-13/2026-12-13_v3_evening.mp4",
+      "seconds": 49.4,
+      "preview": "logs/previews/2026-12-13_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-13/2026-12-13_v3_evening.mp4",
+      "scheduled_for": "2026-12-13T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "skipped": "rolling 24h limit",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "error": "not scheduled: youtube allows 2 posts per rolling 24h and moving it would be more than 4h late"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1e83874e5641fbccbab861",
+          "status": "scheduled",
+          "dueAt": "2026-12-14T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "v3_evening.json -> StoryTime Vault: rolling 24h limit, not posted there"
+  ],
+  "finished": "2026-12-13T06:37:43.941458-05:00"
+}
