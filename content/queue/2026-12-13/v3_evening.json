@@ -1,0 +1,419 @@
+{
+ "concept": "ears-ring-town",
+ "viral_score": 77.3,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "unexpected twist",
+ "structure": "world-rule statement -> rule explained -> ringing at Christmas dinner -> search the house (hot/cold) -> loudest at girlfriend -> surprise: she's proposing -> second twist: still ringing because Grandpa is against it -> loop back to the rule",
+ "hook_style": "statement",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "In this town, your ears ring every time someone talks about you",
+ "caption": "They're still ringing. Do I say yes? (Fictional story)",
+ "hashtags": "#storytime #inthistown #plottwist #proposal #christmas #animation",
+ "sources": [],
+ "highlight": [
+  "EARS",
+  "RING",
+  "CHRISTMAS",
+  "MIA",
+  "EXPLODE",
+  "PROPOSING",
+  "STILL",
+  "GRANDPA",
+  "YES"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "gramps": "bully"
+ },
+ "sentences": [
+  {
+   "text": "In this town, your ears ring every time someone talks about you.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "school_ext",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🔔",
+      0.8,
+      0.15,
+      260
+     ]
+    ],
+    "camera": "push",
+    "big": "RING = GOSSIP",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "A little ring, someone said your name. A loud one, they're roasting you.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "school_ext",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🔔",
+      0.2,
+      0.3,
+      220
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "And at Christmas dinner, my ears will NOT stop.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "shiver",
+    "camera": "shake",
+    "big": "NONSTOP",
+    "dez": null
+   }
+  },
+  {
+   "text": "Okay, who's talking about me?",
+   "speaker": "kai",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Who's talking about ME?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Everyone just keeps chewing. Smiling. Silent.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "So I walk the house to find where it's loudest.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "The garage? Quiet. The backyard? Quiet.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "big": "QUIET...",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Then I pass Mia, whispering on the phone...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "...and my ears basically explode.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.3
+    },
+    "camera": "punch",
+    "big": "LOUDEST",
+    "dez": null
+   }
+  },
+  {
+   "text": "Who are you talking to?",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Who is THAT?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Nobody! It's a surprise!",
+   "speaker": "mia",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "It's a SURPRISE!"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "The surprise? She's planning to propose. To me.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "💍",
+      0.5,
+      0.12,
+      240
+     ]
+    ],
+    "big": "SHE'S PROPOSING",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Wait. YOU'RE proposing?",
+   "speaker": "kai",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "YOU'RE proposing?"
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "But she hangs up... and my ears are still ringing.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Because Grandpa's in the kitchen telling everyone I don't deserve her.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "whip",
+    "big": "GRANDPA",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Boy can't even carve a turkey.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Can't even carve a TURKEY."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So... do I say yes, or wait until my ears stop ringing?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "SAY YES?",
+    "dez": "smug"
+   }
+  }
+ ],
+ "voice": ""
+}

@@ -1,0 +1,450 @@
+{
+ "concept": "neighbor-lights-her-name",
+ "viral_score": 84.3,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "structure": "question cold open (her name in lights) -> jealousy -> confront the neighbour -> 'she paid me' -> her reason -> it worked -> second twist: new word on the roof is MOM -> red flag or genius?",
+ "hook_style": "question",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "My neighbor's Christmas lights spelled out my girlfriend's name",
+ "caption": "Then the lights changed again. Red flag or genius girlfriend? (Fictional story)",
+ "hashtags": "#storytime #relationships #christmas #christmaslights #plottwist #girlfriend",
+ "sources": [],
+ "highlight": [
+  "NEIGHBOR",
+  "GIRLFRIEND",
+  "MIA",
+  "PAID",
+  "JEALOUS",
+  "THREE",
+  "THOUSAND",
+  "MOM",
+  "GENIUS"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "jay": "bully"
+ },
+ "sentences": [
+  {
+   "text": "What would you do if your neighbor's Christmas lights spelled out your girlfriend's name... with a heart?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "❤️",
+      0.8,
+      0.15,
+      300
+     ]
+    ],
+    "camera": "punch",
+    "big": "M-I-A",
+    "dez": null
+   }
+  },
+  {
+   "text": "I pull in, and it's across his whole roof.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Big red letters. M. I. A.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🎄",
+      0.2,
+      0.3,
+      260
+     ]
+    ],
+    "dez": "shocked"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Bro. That's MY girlfriend.",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "That's MY girlfriend."
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "And the neighbor? Jay. Single, gym twice a day.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "JAY",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "So I march over and bang on his door.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "whip",
+    "dez": null
+   }
+  },
+  {
+   "text": "Why is her name on your house?",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Why is her NAME up there?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Ask her. She paid me.",
+   "speaker": "jay",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "She PAID me."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "I walk home... and Mia is waiting, very calm.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Every year you say you'll decorate. Every year, nothing.",
+   "speaker": "mia",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Every year, NOTHING."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "She hired him to make me jealous enough to finally decorate.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "big": "SHE HIRED HIM",
+    "dez": null
+   }
+  },
+  {
+   "text": "And bro... it worked.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "smug"
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "Three thousand lights. Two days. One scary ladder.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🎄",
+      0.2,
+      0.3,
+      300
+     ],
+     [
+      "💡",
+      0.8,
+      0.3,
+      240
+     ]
+    ],
+    "big": "3,000 LIGHTS",
+    "motion": "shiver",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then last night, Jay's roof shows a new word...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "MOM.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.3
+    },
+    "camera": "punch",
+    "big": "MOM?!",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then my mom texts me.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Mom",
+     "text": "So when are you doing MY roof?"
+    },
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Wait. She paid him TOO?",
+   "speaker": "kai",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "She paid him TOO?"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "So be honest: is my girlfriend a red flag, or a genius?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "RED FLAG OR GENIUS?",
+    "dez": "smug"
+   }
+  }
+ ],
+ "voice": ""
+}

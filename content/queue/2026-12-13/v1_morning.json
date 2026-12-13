@@ -1,0 +1,422 @@
+{
+ "concept": "lake-peigneur-drill",
+ "viral_score": 74.9,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "unbelievable true story",
+ "structure": "impossible statement -> tiny shallow lake -> drill sticks -> reveal: salt mine -> miners escape -> whirlpool eats rig and barges -> lake empties -> canal flows backwards into a waterfall -> everyone lives -> who's to blame?",
+ "hook_style": "statement",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "A 14-inch drill hole made an entire lake disappear",
+ "caption": "Lake Peigneur, Louisiana, November 20, 1980. Who's to blame: the drillers or the map? (True story, characters are illustrations)",
+ "hashtags": "#truestory #history #louisiana #lakepeigneur #crazyfacts #storytime",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lake_Peigneur",
+  "https://www.iflscience.com/in-1980-lake-peigneur-disappeared-swallowing-most-of-an-island-and-reversing-a-canal-75737",
+  "https://gizmodo.com/how-a-14-inch-hole-created-a-1-300-foot-deep-saltwater-1586701787",
+  "https://64parishes.org/entry/lake-peigneur-drilling-accident"
+ ],
+ "highlight": [
+  "FOURTEEN-INCH",
+  "DISAPPEAR",
+  "SALT",
+  "MINE",
+  "FIFTY-FIVE",
+  "WHIRLPOOL",
+  "ELEVEN",
+  "BACKWARDS",
+  "WATERFALL",
+  "ALIVE",
+  "BLAME"
+ ],
+ "roles": {
+  "jay": "best_friend",
+  "gramps": "best_friend"
+ },
+ "sentences": [
+  {
+   "text": "In nineteen-eighty, a fourteen-inch drill hole made an entire lake disappear.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "punch",
+    "big": "LAKE: GONE",
+    "dez": null
+   }
+  },
+  {
+   "text": "Lake Peigneur, in Louisiana, was only about ten feet deep.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🌊",
+      0.8,
+      0.3,
+      300
+     ]
+    ],
+    "big": "10 FT DEEP",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "A Texaco oil rig was drilling right in the middle.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🛢️",
+      0.2,
+      0.3,
+      280
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Then the drill gets stuck... and the rig starts tilting.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Uh... that's not normal.",
+   "speaker": "jay",
+   "emotion": "confused",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "That's not normal..."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "They'd hit a salt mine under the lake.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.5
+    },
+    "camera": "punch",
+    "big": "SALT MINE",
+    "dez": null
+   }
+  },
+  {
+   "text": "With fifty-five miners inside.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "⛏️",
+      0.2,
+      0.3,
+      260
+     ]
+    ],
+    "big": "55 MINERS",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Water's coming in! RUN!",
+   "speaker": "kai",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "jump",
+    "camera": "shake",
+    "bubble": {
+     "who": 0,
+     "text": "RUN!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Up top, the lake turns into a giant whirlpool.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🌀",
+      0.8,
+      0.3,
+      380
+     ]
+    ],
+    "camera": "whip",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "The rig goes under. Then eleven barges.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "shake",
+    "big": "11 BARGES",
+    "dez": null
+   }
+  },
+  {
+   "text": "A fisherman floors it back to shore.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "gramps_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Nope. Nope. NOPE.",
+   "speaker": "gramps",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "gramps_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "shiver",
+    "bubble": {
+     "who": 0,
+     "text": "NOPE. NOPE."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Within hours, the whole lake drains into the mine.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "big": "LAKE: EMPTY",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then the canal flows backwards...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "...into a waterfall about a hundred and sixty feet tall.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "dez_shocked",
+     "at": 0.4
+    },
+    "camera": "punch",
+    "big": "160 FT WATERFALL",
+    "dez": null
+   }
+  },
+  {
+   "text": "And somehow, every miner, the rig crew and the fisherman got out alive.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "ZERO PEOPLE LOST",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Today it's a salt lake about two hundred feet deep.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "emoji": [
+     [
+      "🌊",
+      0.8,
+      0.3,
+      300
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "So who do you blame: the drillers, or whoever drew the mine map?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO'S TO BLAME?",
+    "dez": null
+   }
+  }
+ ],
+ "voice": ""
+}

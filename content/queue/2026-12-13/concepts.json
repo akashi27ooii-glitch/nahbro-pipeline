@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-13",
+ "concepts": [
+  {
+   "slug": "lake-peigneur-drill",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "In 1980 an oil rig drilled a 14-inch hole into a salt mine under a 10-foot-deep Louisiana lake; the whole lake drained into the mine in a few hours, the canal ran backwards into a giant waterfall, and all 55 miners got out.",
+   "hook": "In 1980, a fourteen-inch drill hole made an entire lake disappear.",
+   "inspired_by": [
+    "https://www.youtube.com/shorts/GeW_cIoHuGw (Zoniqq, 69x creator median, from 2026-12-12 research): absurd one-line true premise + escalation; structure only",
+    "https://virlo.ai/blog/storytime-ideas-for-tiktok (secondhand, Nov 19 2026): 'mystery setup' hooks had the highest median views in their storytime sample; we open on the mystery of a vanishing lake",
+    "https://www.youtube.com/shorts/pAor9qZosUc (PixaForge Studio, 73x creator median, 2026-12-13 research): survival-against-odds true story with a big number; we borrow 'number in hook + got out alive payoff'"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 9,
+    "relatability": 4,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 6,
+    "visual": 8,
+    "audience": 7
+   },
+   "why": "Hard-to-believe but well documented, escalates every beat (rig sinks, barges vanish, waterfall), happy ending + one more turn; low relatability, comments rely on 'who was to blame'.",
+   "viral_score": 74.9,
+   "weaknesses": [
+    "relatability 4/10: Has the viewer lived, feared or seen this situation?"
+   ],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "tanganyika-laughter",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "In 1962 a laughing fit that started at a school in Tanganyika spread to nearby villages and closed schools for months.",
+   "hook": "In 1962, laughing became so contagious that schools had to close.",
+   "inspired_by": [
+    "2026-12-12 research: true-story outliers with a single absurd premise; structure only"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 6,
+    "originality": 6,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 5,
+    "audience": 6
+   },
+   "why": "Strong premise but widely covered by other channels, involves schoolchildren (keep it vague) and the middle is thin on hard verified detail.",
+   "viral_score": 65.5,
+   "weaknesses": [
+    "visual 5/10: Can our cast/props show it with movement, reactions, punchlines?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "neighbor-lights-her-name",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "The neighbour's Christmas lights spell out my girlfriend's name with a heart; I go over to fight him, and it turns out she paid him to do it so I'd finally decorate; then his lights change to a new name.",
+   "hook": "What would you do if your neighbor's Christmas lights spelled out your girlfriend's name?",
+   "inspired_by": [
+    "https://virlo.ai/tiktok-ideas/relationships/storytime (secondhand, Oct-Nov 2026 data): relationship storytime is the top breakout format there; faceless voiceover had the best hit rate",
+    "https://blog.mean.ceo/instagram-reels-trends-december-2026/ (secondhand): hidden-message reveal trend; we use a message spelled in lights, our own premise"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 8,
+    "curiosity": 9,
+    "relatability": 8,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 9,
+    "audience": 8
+   },
+   "why": "Seasonal, very visual on street_night, jealousy -> fight -> reversal -> second twist; ends on a pick-a-side question. Question hook = today's experiment arm for slot 2.",
+   "viral_score": 84.3,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "ears-ring-town",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "In this town your ears ring whenever someone talks about you; at Christmas dinner mine never stop, I trace it to my girlfriend, find out she's planning to propose to me, and the ringing that won't stop is Grandma, who's against it.",
+   "hook": "In this town, your ears ring every time someone talks about you.",
+   "inspired_by": [
+    "https://virlo.ai/agents/roblox-storytelling-cg2spb (secondhand, Dec 3 2026): 'In this town' world-rule narratives were the biggest winning theme in Roblox-style story outliers; our own rule and story",
+    "our 2026-12-04 and 2026-12-09 world-rule videos (format, not premise)",
+    "https://www.youtube.com/shorts/zni8nbF3v7g (Blocky Tales, 11x, 2026-12-13 research): rule-as-premise in blocky animation; format only"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 9,
+    "relatability": 7,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 7,
+    "comments": 8,
+    "visual": 8,
+    "audience": 8
+   },
+   "why": "World-rule hook still strong in the niche (though one virlo trend list marks a different 'in this town' meme as fading); a mystery of who's talking keeps retention; double twist.",
+   "viral_score": 77.3,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "3am-is-he-asleep",
+   "label": "FICTION",
+   "category": "funny situation",
+   "logline": "Every night at 3 AM my phone shows my roommate getting a text 'is he asleep?'; I stay up to catch who it is; it's my own mom, using my Netflix profile from her account.",
+   "hook": "Every night at three AM, someone texts my roommate: is he asleep?",
+   "inspired_by": [
+    "https://blog.mean.ceo/instagram-reels-trends-december-2026/ (secondhand): anonymous hidden-message reveal trend; our own story"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 9,
+    "relatability": 7,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 6,
+    "audience": 7
+   },
+   "why": "Creepy-to-funny reversal, but the payoff is softer and mostly phone cards (less 3D acting).",
+   "viral_score": 71.0,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "returned-sweater-loop",
+   "label": "FICTION",
+   "category": "funny confession",
+   "logline": "For six Christmases I've regifted my mom the ugly sweater she gave me, and she keeps giving it back; this year she wraps it with a note.",
+   "hook": "I've given my mom the same ugly sweater for six Christmases in a row.",
+   "inspired_by": [
+    "confession hooks did well in our 2026-12-07 weekly review (+0.74, 3 videos, low confidence)"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 8,
+    "originality": 6,
+    "retention": 6,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 6,
+    "audience": 7
+   },
+   "why": "Relatable and shareable to family, but the twist is guessable and we've done several Christmas-gift stories this week.",
+   "viral_score": 68.2,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "egg-initials-roommate",
+   "label": "FICTION",
+   "category": "who's right",
+   "logline": "My roommate writes his initials on every egg and charges me for the ones I moved; who's wrong?",
+   "hook": "My roommate charged me four dollars for touching his eggs.",
+   "inspired_by": [
+    "who's-right debate format; comment-driven"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 5,
+    "retention": 6,
+    "shareability": 6,
+    "comments": 8,
+    "visual": 5,
+    "audience": 6
+   },
+   "why": "Easy debate bait but low stakes and small visual range.",
+   "viral_score": 63.9,
+   "weaknesses": [
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research.",
+    "visual 5/10: Can our cast/props show it with movement, reactions, punchlines?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.4,
+  "emotion": 1.1,
+  "curiosity": 1.2,
+  "relatability": 1.0,
+  "originality": 0.8,
+  "retention": 1.2,
+  "shareability": 1.0,
+  "comments": 1.0,
+  "visual": 0.7,
+  "audience": 0.6
+ }
+}

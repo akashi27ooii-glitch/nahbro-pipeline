@@ -31,7 +31,19 @@
     "tags": [],
     "duration": "PT1M"
    },
-   "rank": 1
+   "rank": 1,
+   "hook_structure": "Public accusation stated in title; implied instant conflict in front of a crowd",
+   "emotional_triggers": [
+    "injustice",
+    "vindication",
+    "public humiliation reversed"
+   ],
+   "retention_techniques": [
+    "accused-then-exposed arc",
+    "audience (class) as witnesses raises stakes"
+   ],
+   "why_it_works": "Hypothesis: viewers stay to see the false accuser exposed; vindication payoff is reliable. Metadata only.",
+   "adaptation_idea": "Use a crowd/witness scene and a 'whole room finds out' reversal in our own fiction; adults only, never their characters."
   },
   {
    "platform": "youtube",
@@ -70,7 +82,19 @@
     ],
     "duration": "PT2M"
    },
-   "rank": 2
+   "rank": 2,
+   "hook_structure": "Superlative survival claim with a big number (33,000 ft) in the title",
+   "emotional_triggers": [
+    "awe",
+    "disbelief",
+    "relief"
+   ],
+   "retention_techniques": [
+    "number in hook",
+    "survival-against-odds question held to the end"
+   ],
+   "why_it_works": "Hypothesis: 'only person to survive' plus a huge number creates an open question (how?). Metadata only.",
+   "adaptation_idea": "True disaster stories where everyone/one person survives; put the big number in the hook and a 'got out alive' payoff (used for Lake Peigneur)."
   },
   {
    "platform": "youtube",
@@ -109,7 +133,18 @@
     ],
     "duration": "PT1M35S"
    },
-   "rank": 3
+   "rank": 3,
+   "hook_structure": "Billionaire + game-reference premise (modern analogy for an old event)",
+   "emotional_triggers": [
+    "curiosity",
+    "envy",
+    "mystery"
+   ],
+   "retention_techniques": [
+    "modern pop-culture framing of a historical story"
+   ],
+   "why_it_works": "Hypothesis: mapping an old story onto a familiar game makes it instantly legible; its own description says the comparison is an analogy and asks to verify. Metadata only; story accuracy unverified.",
+   "adaptation_idea": "Frame verified history through a familiar modern lens in the hook, without implying the analogy is literal."
   },
   {
    "platform": "youtube",
@@ -315,7 +350,17 @@
     "tags": [],
     "duration": "PT25S"
    },
-   "rank": 9
+   "rank": 9,
+   "hook_structure": "Relief then reversal ('thought he passed... then he saw the decimal')",
+   "emotional_triggers": [
+    "cringe",
+    "laughter"
+   ],
+   "retention_techniques": [
+    "ellipsis setup, tiny-detail punchline"
+   ],
+   "why_it_works": "Hypothesis: the small-detail reversal is a quick, relatable punchline. Animated. Metadata only.",
+   "adaptation_idea": "Use a 'tiny detail flips everything' punchline beat with an ellipsis pause before it."
   },
   {
    "platform": "youtube",
@@ -558,7 +603,17 @@
     ],
     "duration": "PT19S"
    },
-   "rank": 17
+   "rank": 17,
+   "hook_structure": "Parent rule quoted as the title (rule-based premise)",
+   "emotional_triggers": [
+    "nostalgia",
+    "humor"
+   ],
+   "retention_techniques": [
+    "rule-as-premise, blocky animated style"
+   ],
+   "why_it_works": "Hypothesis: rule-based premises in blocky animation match the 'in this town' world-rule pattern. Metadata only.",
+   "adaptation_idea": "Supports our world-rule hooks (v3 'in this town' today); write our own rules."
   },
   {
    "platform": "youtube",
@@ -3292,7 +3347,17 @@
     "tags": [],
     "duration": "PT1M7S"
    },
-   "rank": 109
+   "rank": 109,
+   "hook_structure": "AITA question with an odd specific object (sister-in-law's wallet)",
+   "emotional_triggers": [
+    "judgment",
+    "family conflict"
+   ],
+   "retention_techniques": [
+    "debate framing invites a verdict"
+   ],
+   "why_it_works": "Hypothesis: very high ratio (620x) on a tiny base (1,240 views), so weak signal; the oddly specific object creates curiosity. Metadata only.",
+   "adaptation_idea": "Who's-right stories built around one odd, specific object; end with a verdict question."
   },
   {
    "platform": "youtube",
@@ -3891,7 +3956,18 @@
     "tags": [],
     "duration": "PT38S"
    },
-   "rank": 129
+   "rank": 129,
+   "hook_structure": "Rule-breaking act + unexpected institutional reaction ('and the city kept it')",
+   "emotional_triggers": [
+    "amusement",
+    "admiration",
+    "disbelief"
+   ],
+   "retention_techniques": [
+    "two-part title: act -> twist consequence"
+   ],
+   "why_it_works": "Hypothesis: the 'and then they kept it' second beat promises a twist before the video starts. Small channel (103x its median). Metadata only.",
+   "adaptation_idea": "Title pattern 'X happened... and then Y' with the second turn in the title; true stories with an ironic aftermath."
   },
   {
    "platform": "youtube",
@@ -3930,7 +4006,17 @@
     ],
     "duration": "PT1M16S"
    },
-   "rank": 130
+   "rank": 130,
+   "hook_structure": "Absurd belief behind a real crime ('lemon made him invisible')",
+   "emotional_triggers": [
+    "disbelief",
+    "laughter"
+   ],
+   "retention_techniques": [
+    "absurd premise stated up front, explanation after"
+   ],
+   "why_it_works": "Hypothesis: the absurd specific object makes the premise shareable. Small base (1,337 views). Metadata only.",
+   "adaptation_idea": "True stories whose hook is one absurd object or belief; verify before use."
   },
   {
    "platform": "youtube",
@@ -4069,6 +4155,46 @@
     "duration": "PT10S"
    },
    "rank": 136
+  },
+  {
+   "platform": "multi (TikTok, Reels, Shorts)",
+   "url": "https://virlo.ai/agents/roblox-storytelling-cg2spb",
+   "creator": "virlo.ai analysis (secondhand)",
+   "title": "Roblox storytelling niche analysis, updated 2026-12-03",
+   "evidence_level": "secondhand",
+   "category": "fiction",
+   "hook_structure": "'In this town...' impossible rule in the first line; conflict within 5 seconds",
+   "emotional_triggers": [
+    "curiosity",
+    "betrayal"
+   ],
+   "retention_techniques": [
+    "world rule",
+    "multi-part series",
+    "dark atmospheric audio"
+   ],
+   "why_it_works": "Vendor reports 'In This/Town World' rule narratives as the largest winning theme (82 videos) among 217 outliers; their numbers, not verified by us.",
+   "adaptation_idea": "Keep one world-rule FICTION story in rotation with our own rules (today v3)."
+  },
+  {
+   "platform": "TikTok + Instagram",
+   "url": "https://virlo.ai/tiktok-ideas/relationships/storytime",
+   "creator": "virlo.ai data study (secondhand)",
+   "title": "Relationship storytime study, Oct 6 - Nov 16 2026",
+   "evidence_level": "secondhand",
+   "category": "relationship drama",
+   "hook_structure": "Story tease most common (55.8%); shock statement best 2x hit rate (35.4%); question 22.2%",
+   "emotional_triggers": [
+    "jealousy",
+    "betrayal",
+    "cringe"
+   ],
+   "retention_techniques": [
+    "faceless voiceover had 40% hit rate in their sample",
+    "text on first frame"
+   ],
+   "why_it_works": "Vendor sample of 2,897 videos; correlational, not causal; numbers are theirs.",
+   "adaptation_idea": "Keep text headline ('big') on the first frame; our hook-style experiment tests statement vs question directly on our own channel."
   }
  ]
 }
