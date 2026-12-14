@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-14",
+  "started": "2026-12-14T05:45:24.155087-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "He raised $700,000 to claim the fighter jet from a Pepsi ad",
+      "voice": "cast: am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-14/2026-12-14_v1_morning.mp4",
+      "seconds": 54.6,
+      "preview": "logs/previews/2026-12-14_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-14/2026-12-14_v1_morning.mp4",
+      "scheduled_for": "2026-12-14T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b1fcbe90b459dc07ee98d35",
+          "status": "scheduled",
+          "dueAt": "2026-12-14T17:40:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1fcbea87cff5d00270f3fd",
+          "status": "scheduled",
+          "dueAt": "2026-12-14T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "moved": {
+        "StoryTime Vault": "2026-12-14T12:40:00-05:00"
+      },
+      "status": "scheduled"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "My girlfriend posted her year in 12 photos. I'm in none of them.",
+      "voice": "cast: af_heart, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-14/2026-12-14_v2_afternoon.mp4",
+      "seconds": 48.7,
+      "preview": "logs/previews/2026-12-14_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-14/2026-12-14_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-14T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b1fceac0b459dc07eeace45",
+          "status": "scheduled",
+          "dueAt": "2026-12-14T22:40:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1fceace6111571e423b585",
+          "status": "scheduled",
+          "dueAt": "2026-12-14T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "moved": {
+        "StoryTime Vault": "2026-12-14T17:40:00-05:00"
+      },
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "In this town, your screen time floats over your head at Christmas",
+      "voice": "cast: af_heart, am_fenrir, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-14/2026-12-14_v3_evening.mp4",
+      "seconds": 44.9,
+      "preview": "logs/previews/2026-12-14_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-14/2026-12-14_v3_evening.mp4",
+      "scheduled_for": "2026-12-14T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "skipped": "rolling 24h limit",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "error": "not scheduled: youtube allows 2 posts per rolling 24h and moving it would be more than 4h late"
+        },
+        {
+          "ok": true,
+          "post_id": "6b1fd136e345135a9e3139ea",
+          "status": "scheduled",
+          "dueAt": "2026-12-15T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "v3_evening.json -> StoryTime Vault: rolling 24h limit, not posted there"
+  ],
+  "finished": "2026-12-14T06:21:26.263557-05:00"
+}
