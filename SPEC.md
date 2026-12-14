@@ -141,3 +141,4 @@ From the weekly review (`logs/weekly/`). Small samples: groups of 3-8 videos, on
 - 2026-12-07: 35-50 s videos beat 50 s+ (+0.58 vs -0.21, 5 videos each). Aim for about 110-140 words (we run about 2.7 spoken words per second).
 - 2026-12-07: Videos with speech bubbles beat those without (+0.38 over 8 vs -0.95 over 3; the no-bubble ones were also our first-day videos, so this is partly confounded). Keep 3+ bubble lines per story.
 - Experiment running from 2026-12-07: hook_style statement vs question. Alternate the two across each day's videos (flip the order daily); keep everything else as usual until both arms have 6+ videos.
+- Since Dec 14 (3D renderer): a number in `big` ticks up from the previous scene's number (or from 0) in half a second, then lands with a small hit. Write escalating counters as numbers ("40 HRS" -> "900 HRS" -> "2,000 HRS", "$700,000"); years (1800-2100) stay put.
