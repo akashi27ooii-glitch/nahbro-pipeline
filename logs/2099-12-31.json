@@ -1,0 +1,19 @@
+{
+  "date": "2099-12-31",
+  "started": "2026-12-14T06:23:15.925295-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "TEST count-up headlines",
+      "voice": "cast: am_fenrir, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2099-12-31/2099-12-31_v1_morning.mp4",
+      "seconds": 16.7,
+      "preview": "logs/previews/2099-12-31_v1_morning.jpg",
+      "status": "rendered"
+    }
+  ],
+  "errors": [],
+  "finished": "2026-12-14T06:26:47.751170-05:00"
+}
