@@ -1,0 +1,171 @@
+{
+ "concept": "test",
+ "viral_score": 74.0,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "unexpected twist",
+ "voice": "",
+ "structure": "second-person world-rule question -> rule shown -> grandpa (weather app) -> cousin (dating app) -> quiet beat -> girlfriend's huge number -> app reveal: front-door camera, hunting a package thief -> second twist: my number is bigger, same camera, I'm taking the packages (her presents) -> tell her or let her hunt?",
+ "hook_style": "question",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "TEST count-up headlines",
+ "caption": "Grandpa's was the weather app. Mine was worse. Tell her, or let her keep hunting? (Fictional story)",
+ "hashtags": "#inthistown #storytime #christmas #plottwist #screentime #fyp",
+ "sources": [],
+ "highlight": [
+  "SCREEN",
+  "TIME",
+  "FORTY",
+  "NINE",
+  "HUNDRED",
+  "TWO",
+  "THOUSAND",
+  "CAMERA",
+  "PRESENTS"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "jay": "bully",
+  "gramps": "best_friend"
+ },
+ "sentences": [
+  {
+   "text": "Grandpa: forty hours. All on the weather app.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "40 HRS",
+    "camera": "push",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "It MIGHT rain. You don't know.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "It MIGHT rain."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, my cousin Jay: nine hundred hours on one dating app.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.6
+    },
+    "big": "900 HRS",
+    "dez": null
+   }
+  },
+  {
+   "text": "Those are RESEARCH hours!",
+   "speaker": "jay",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "RESEARCH hours!"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then everybody turns to my girlfriend.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Two thousand hours.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.4
+    },
+    "camera": "punch",
+    "big": "2,000 HRS",
+    "dez": null
+   }
+  }
+ ]
+}

@@ -174,6 +174,26 @@ def _face_safe(x, y, size, faces, key, memo=_FACE_MEMO):
     return (W - 150 if f[0] < W / 2 else 150), 600, s
 
 
+_NUM = __import__("re").compile(r"\d[\d,]*")
+
+
+def _count_up(text, prev_text, lt, dur=0.5):
+    """Running counter: a number in a `big` headline ticks up from the previous scene's number
+    (or from 0) over `dur` seconds, e.g. "$700,000" or "900 HRS". Text without a number is unchanged."""
+    m = _NUM.search(text or "")
+    if not m or lt >= dur:
+        return text, False
+    target = int(m.group().replace(",", ""))
+    pm = _NUM.search(prev_text or "")
+    start = int(pm.group().replace(",", "")) if pm else 0
+    if target < 10 or start >= target or (len(m.group()) == 4 and 1800 <= target <= 2100):  # years stay put
+        return text, False
+    k = 1 - (1 - lt / dur) ** 3
+    val = int(start + (target - start) * k)
+    shown = f"{val:,}" if "," in m.group() or target >= 10000 else str(val)
+    return text[:m.start()] + shown + text[m.end():], True
+
+
 def _overlays(canvas, scenes, sstart, send, t, fi, heads, caps, label, brand, faces=()):
     si = max(i for i in range(len(scenes)) if sstart[i] <= t)
     sc = scenes[si]
@@ -211,7 +231,11 @@ def _overlays(canvas, scenes, sstart, send, t, fi, heads, caps, label, brand, fa
         e = R2.ease_out_back(lt / 0.25)
         if e > 0:
             big_y = 330 if sc.get("bubble") else 400
-            R2.paste_center(canvas, R2.text_img(sc["big"], 150 if not sc.get("bubble") else 120, R2.ORANGE, stroke=12), W / 2, big_y, max(0.05, e), alpha=min(1, lt / 0.1))
+            prev_big = next((scenes[j].get("big") for j in range(si - 1, -1, -1) if scenes[j].get("big")), None)
+            shown, ticking = _count_up(sc["big"], prev_big, lt)
+            landed = not ticking and shown != _count_up(sc["big"], prev_big, 0)[0] and 0.5 <= lt < 0.7
+            pop = 1 + 0.12 * (1 - (lt - 0.5) / 0.2) if landed else 1.0  # small hit when the counter lands
+            R2.paste_center(canvas, R2.text_img(shown, 150 if not sc.get("bubble") else 120, R2.ORANGE, stroke=12), W / 2, big_y, max(0.05, e) * pop, alpha=min(1, lt / 0.1))
 
     if sc.get("stamp") and lt > 0.9:
         e = min(1, (lt - 0.9) / 0.18)
