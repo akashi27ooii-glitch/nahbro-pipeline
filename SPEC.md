@@ -146,3 +146,4 @@ From the weekly review (`logs/weekly/`). Small samples: groups of 3-8 videos, on
 - 2026-12-14: 35-50 s beat 50 s+ for the second week (+0.42 over 15 vs -0.11 over 16). Hard cap 140 words; cut a sentence before adding one.
 - 2026-12-14: The Viral Score barely predicted results (Spearman 0.32 over 29). Relatability, comments and audience fit tracked real performance; our retention and hook guesses did not, so weights were rebalanced automatically. Score relatability and comment-pull honestly; don't inflate retention for true stories.
 - Hook experiment after 2 weeks: statement +0.56 vs question +0.37 (10 videos each), gap 0.26 SD, under the 0.3 threshold. Keep alternating one more week.
+- Since Dec 14 (3D renderer): a number in `big` ticks up from the previous scene's number (or from 0) in half a second, then lands with a small hit. Write escalating counters as numbers ("40 HRS" -> "900 HRS" -> "2,000 HRS", "$700,000"); years (1800-2100) stay put.
