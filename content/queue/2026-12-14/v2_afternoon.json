@@ -1,0 +1,383 @@
+{
+ "concept": "year-recap-not-in-it",
+ "viral_score": 85.5,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "voice": "",
+ "structure": "statement cold open (0 of 12 photos) -> month-by-month counter -> the dog made it -> black square December -> confrontation 'cropped' -> best friend's text -> December is a proposal video -> yes -> second twist: my recap cropped her too, all ring shops -> romantic or red flag?",
+ "hook_style": "statement",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "My girlfriend posted her year in 12 photos. I'm in none of them.",
+ "caption": "Then I checked December. Romantic, or a red flag? (Fictional story)",
+ "hashtags": "#storytime #relationships #girlfriend #plottwist #yearinreview #fyp",
+ "sources": [],
+ "highlight": [
+  "TWELVE",
+  "SINGLE",
+  "DOG",
+  "DECEMBER",
+  "CROPPED",
+  "RING",
+  "YES",
+  "EITHER"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "tash": "female_2"
+ },
+ "sentences": [
+  {
+   "text": "My girlfriend posted her whole year in twelve photos... and I'm not in a single one.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Mia",
+     "text": "my year in 12 pics"
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.65
+    },
+    "camera": "punch",
+    "big": "0 / 12",
+    "dez": null
+   }
+  },
+  {
+   "text": "January: her and her sister. February: her and a cake.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "JAN, FEB",
+    "emoji": [
+     [
+      "🎂",
+      0.8,
+      0.3,
+      240
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "March to November? Sunsets, coffee, and some random dog.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "11 MONTHS",
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Bro, the DOG made the cut?",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "The DOG made it?!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "And December is just... a black square.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "DECEMBER",
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Mia. Where am I?",
+   "speaker": "kai",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "bubble": {
+     "who": 0,
+     "text": "Where am I?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Cropped. Every single one.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Cropped. All of them."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "I'm halfway out the door when her best friend texts me.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Tash",
+     "text": "she'll kill me. tap december"
+    },
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "So I tap the black square.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "It's a video. Mia, at our first-date restaurant... holding a ring.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "mia_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "A RING",
+    "emoji": [
+     [
+      "💍",
+      0.8,
+      0.3,
+      240
+     ]
+    ],
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "You weren't in my year. You're in my next one.",
+   "speaker": "mia",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "You're my NEXT one."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Wait... YES. Obviously yes!",
+   "speaker": "kai",
+   "emotion": "excited",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "jump",
+    "bubble": {
+     "who": 0,
+     "text": "YES!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Only problem? I posted MY recap an hour ago.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "And she's not in it either... because all twelve photos are ring shops.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "mia_shocked",
+     "at": 0.6
+    },
+    "camera": "punch",
+    "big": "12 RING SHOPS",
+    "dez": null
+   }
+  },
+  {
+   "text": "So... romantic, or a red flag to crop your partner for a whole year?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "ROMANTIC OR RED FLAG?",
+    "dez": null
+   }
+  }
+ ]
+}

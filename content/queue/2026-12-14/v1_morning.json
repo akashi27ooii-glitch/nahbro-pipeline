@@ -1,0 +1,382 @@
+{
+ "concept": "pepsi-harrier-jet",
+ "viral_score": 76.8,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "who's right",
+ "voice": "",
+ "structure": "question cold open (jet for points) -> price reveal -> loophole (10 cents a point) -> $700k counter -> investors + check -> Pepsi's 'fanciful' letter -> court -> judge's verified quote -> second turn: ad remade at 700 million points -> who was right?",
+ "hook_style": "question",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "He raised $700,000 to claim the fighter jet from a Pepsi ad",
+ "caption": "A real 1996 ad, a real check, a real court case. Who was right: the student or Pepsi? (True story; cast members stand in for the real people)",
+ "hashtags": "#truestory #pepsi #storytime #history #crazystory #fyp",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Leonard_v._Pepsico,_Inc.",
+  "https://www.cbsnews.com/news/1996-man-sues-pepsi-for-not-giving-him-a-harrier-jet",
+  "https://archive.seattletimes.com/archive/19990806/2975891/judge-no-harrier-jet-for-seattle-consumer",
+  "https://www.military.com/off-duty/how-pepsi-fought-lawsuit-over-harrier-jet-contest-prize.html",
+  "https://www.mentalfloss.com/history/law/pepsi-harrier-jet-lawsuit-history"
+ ],
+ "highlight": [
+  "FIGHTER",
+  "JET",
+  "SEVEN",
+  "MILLION",
+  "TEN",
+  "CENTS",
+  "$700,000",
+  "FANCIFUL",
+  "HUNDRED"
+ ],
+ "roles": {
+  "jay": "main",
+  "gramps": "best_friend"
+ },
+ "sentences": [
+  {
+   "text": "What if a soda ad offered you a fighter jet... and you tried to collect it?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.6
+    },
+    "camera": "punch",
+    "big": "FIGHTER JET?!",
+    "emoji": [
+     [
+      "✈️",
+      0.8,
+      0.14,
+      300
+     ]
+    ],
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Nineteen ninety-six. Pepsi ad: collect points, trade them for prizes.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🥤",
+      0.2,
+      0.3,
+      260
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "And at the very end... a Harrier fighter jet.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "The price? Seven million Pepsi points.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "7,000,000 PTS",
+    "dez": "smug"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Bro. That's a LOT of Pepsi.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "That's a LOT of Pepsi."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "But a twenty-one-year-old student reads the fine print.",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "school_ext",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Extra points cost ten cents each.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "school_ext",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "10¢ EACH",
+    "camera": "push",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "So seven million points... is seven hundred thousand dollars.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "school_ext",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.5
+    },
+    "camera": "punch",
+    "big": "$700,000",
+    "dez": null
+   }
+  },
+  {
+   "text": "Five investors lend him the money.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "💰",
+      0.5,
+      0.14,
+      240
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "He mails Pepsi fifteen labels and the check.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "CHECK SENT",
+    "emoji": [
+     [
+      "📬",
+      0.8,
+      0.3,
+      240
+     ]
+    ],
+    "camera": "push",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Pepsi sends it back, calling the jet fanciful, just there to be funny.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_angry",
+     "at": 0.6
+    },
+    "big": "JUST A JOKE",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "So in nineteen ninety-nine, a federal judge rules for Pepsi.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "No objective person could reasonably think that jet was a real offer.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "No objective person..."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "But here's what gets me...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Pepsi remade the ad... and the jet now cost seven HUNDRED million points.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.55
+    },
+    "camera": "punch",
+    "big": "700,000,000",
+    "dez": null
+   }
+  },
+  {
+   "text": "So who was right: the student, or Pepsi?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO WAS RIGHT?",
+    "dez": null
+   }
+  }
+ ]
+}

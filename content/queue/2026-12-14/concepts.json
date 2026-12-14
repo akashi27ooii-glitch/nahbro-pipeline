@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-14",
+ "concepts": [
+  {
+   "slug": "pepsi-harrier-jet",
+   "label": "TRUE STORY",
+   "category": "who's right",
+   "logline": "In 1996 a Pepsi ad priced a fighter jet at 7 million points; a 21-year-old raised $700,000 to actually buy them, Pepsi said it was a joke, and a judge agreed.",
+   "hook": "What if a soda commercial offered you a fighter jet... and you actually tried to collect it?",
+   "inspired_by": [
+    "research 2026-12-14: 'He Illegally Installed a Highway Sign... And The City Kept It' (109x): act + institution's surprising reaction as the twist (structure only)",
+    "research: AITA titles with 'legend or crossed a line' binary ending -> who's right ending"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 9,
+    "relatability": 6,
+    "originality": 6,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 8,
+    "audience": 6
+   },
+   "why": "Famous-ish but our audience splits on who was right; built-in money counter and courtroom reveal; true slot has lagged so audience fit is honest at 6.",
+   "viral_score": 76.8,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "illegal-highway-sign",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "An artist secretly installed his own freeway sign to fix a confusing exit, and the state left it up for years.",
+   "hook": "A guy put up his own highway sign... and the state kept it.",
+   "inspired_by": [
+    "research 2026-12-14 outlier 'He Illegally Installed a Highway Sign' (109x) - same public story, so originality low"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 6,
+    "originality": 4,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 6,
+    "audience": 6
+   },
+   "why": "Strong premise but a research outlier just told it; low originality and fewer character lines.",
+   "viral_score": 65.2,
+   "weaknesses": [
+    "originality 4/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "christmas-truce-1914",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "On Christmas 1914, enemy soldiers on the Western Front stopped fighting, swapped gifts and in places kicked a ball around.",
+   "hook": "In 1914, two armies stopped a war... for Christmas.",
+   "inspired_by": [
+    "seasonal true-story pattern; widely told"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 8,
+    "curiosity": 6,
+    "relatability": 5,
+    "originality": 3,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 5,
+    "visual": 6,
+    "audience": 5
+   },
+   "why": "Moving but heavily covered every December and the football part is debated by historians.",
+   "viral_score": 59.0,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?",
+    "originality 3/10: Fresh angle vs the last 30 days of ours and what's saturated in research.",
+    "comments 5/10: Does it make people pick a side, confess, or correct it?",
+    "audience 5/10: Fit with our audience and what our own data says is working."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "year-recap-not-in-it",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "My girlfriend posts her 12-month photo recap and I'm in none of the months; she cropped me out on purpose, because December's photo is her proposing to me - and my own recap had cropped her out too.",
+   "hook": "My girlfriend posted her whole year in twelve photos... and I'm not in a single one.",
+   "inspired_by": [
+    "startups.co.uk Dec 1 2026: 'I feel like I haven't done much this year' month-by-month recap trend (secondhand) - month counter structure",
+    "research: 'AITA for congratulating my now ex' (74x) - calm reaction that flips the story"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 8,
+    "curiosity": 9,
+    "relatability": 9,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 9,
+    "comments": 8,
+    "visual": 8,
+    "audience": 9
+   },
+   "why": "Current year-end recap format, relationship drama is our best category (+0.52 over 9), month counter gives escalation, double twist.",
+   "viral_score": 85.5,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "brother-in-law-wallet",
+   "label": "FICTION",
+   "category": "who's right",
+   "logline": "My brother-in-law 'forgot' his wallet at eleven family dinners, so at dinner twelve I handed the waiter his card I'd picked up - turns out my sister had been paying him back the whole time.",
+   "hook": "Would you pay for your brother-in-law's dinner... for the twelfth time?",
+   "inspired_by": [
+    "research 2026-12-14: 'AITA for bringing my sister-in-law's wallet to dinner?' (334x, metadata only) - premise family 'forgot wallet' + counter + binary ending; our own characters, details and twist"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 9,
+    "originality": 6,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 10,
+    "visual": 7,
+    "audience": 8
+   },
+   "why": "Everyday money-mooching is very relatable and splits comments; originality docked because the premise family is from an outlier.",
+   "viral_score": 80.4,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "screen-time-over-head",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "In this town your yearly screen time floats over your head at Christmas dinner; my girlfriend's number is huge, then we see what app it is.",
+   "hook": "What if your screen time floated over your head... at Christmas dinner?",
+   "inspired_by": [
+    "SocialPilot Dec 2026: #inthistown deadpan openers Rising (secondhand)",
+    "research: 'In This Town Everybody WORK!' (35x) world-rule escalation"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 7,
+    "visual": 8,
+    "audience": 8
+   },
+   "why": "Trending format and relatable, but we've run several world-rule stories this month.",
+   "viral_score": 74.0,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "fruitcake-confession",
+   "label": "FICTION",
+   "category": "funny confession",
+   "logline": "For four years I've pretended to love my girlfriend's mom's fruitcake; this year she made me a fruitcake the size of a tire, and it turns out she hates it too.",
+   "hook": "For four Christmases, I've pretended to love my girlfriend's mom's fruitcake.",
+   "inspired_by": [
+    "Virlo storytime Nov 2026 (secondhand): confession/shock-statement hooks beat 2x more often"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 8,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 7,
+    "visual": 7,
+    "audience": 7
+   },
+   "why": "Relatable holiday confession, but similar shape to our cooking confession from Dec 11.",
+   "viral_score": 69.4,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "why-would-i-deceive-you",
+   "label": "FICTION",
+   "category": "internet drama",
+   "logline": "My roommate swears she didn't eat my leftovers while holding my fork; each excuse gets more innocent and more impossible.",
+   "hook": "My roommate looked me dead in the eyes... holding MY fork... and said she didn't eat it.",
+   "inspired_by": [
+    "startups.co.uk Dec 2026: 'Why would I deceive you?' suspiciously-innocent-excuse trend (secondhand); no audio or lines borrowed"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 6,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 7,
+    "audience": 6
+   },
+   "why": "Funny but thin payoff; weaker curiosity.",
+   "viral_score": 65.4,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.186,
+  "emotion": 1.131,
+  "curiosity": 1.198,
+  "relatability": 1.282,
+  "originality": 0.732,
+  "retention": 0.829,
+  "shareability": 1.018,
+  "comments": 1.163,
+  "visual": 0.649,
+  "audience": 0.805
+ }
+}

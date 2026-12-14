@@ -1,0 +1,381 @@
+{
+ "concept": "screen-time-over-head",
+ "viral_score": 74.0,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "unexpected twist",
+ "voice": "",
+ "structure": "second-person world-rule question -> rule shown -> grandpa (weather app) -> cousin (dating app) -> quiet beat -> girlfriend's huge number -> app reveal: front-door camera, hunting a package thief -> second twist: my number is bigger, same camera, I'm taking the packages (her presents) -> tell her or let her hunt?",
+ "hook_style": "question",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "In this town, your screen time floats over your head at Christmas",
+ "caption": "Grandpa's was the weather app. Mine was worse. Tell her, or let her keep hunting? (Fictional story)",
+ "hashtags": "#inthistown #storytime #christmas #plottwist #screentime #fyp",
+ "sources": [],
+ "highlight": [
+  "SCREEN",
+  "TIME",
+  "FORTY",
+  "NINE",
+  "HUNDRED",
+  "TWO",
+  "THOUSAND",
+  "CAMERA",
+  "PRESENTS"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "jay": "bully",
+  "gramps": "best_friend"
+ },
+ "sentences": [
+  {
+   "text": "What if your screen time floated over your head... at Christmas dinner?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "camera": "punch",
+    "big": "SCREEN TIME",
+    "emoji": [
+     [
+      "📱",
+      0.8,
+      0.14,
+      260
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "In this town, it does. Every Christmas, your whole year glows over your head.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Grandpa: forty hours. All on the weather app.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "40 HRS",
+    "camera": "push",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "It MIGHT rain. You don't know.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "It MIGHT rain."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, my cousin Jay: nine hundred hours on one dating app.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.6
+    },
+    "big": "900 HRS",
+    "dez": null
+   }
+  },
+  {
+   "text": "Those are RESEARCH hours!",
+   "speaker": "jay",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "RESEARCH hours!"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then everybody turns to my girlfriend.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Two thousand hours.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.4
+    },
+    "camera": "punch",
+    "big": "2,000 HRS",
+    "dez": null
+   }
+  },
+  {
+   "text": "Babe... that's a full-time job.",
+   "speaker": "kai",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "That's a full-time JOB."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Under it, one app: our front-door camera.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "mia_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "📦",
+      0.8,
+      0.3,
+      240
+     ]
+    ],
+    "big": "DOOR CAM",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Someone keeps taking our packages. I'm catching him.",
+   "speaker": "mia",
+   "emotion": "angry",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "mia_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I'm CATCHING him."
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "And then my number pops up...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Three thousand hours. Same camera. Because I'M the one taking the packages.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "mia_shocked",
+     "at": 0.55
+    },
+    "camera": "punch",
+    "big": "3,000 HRS",
+    "dez": null
+   }
+  },
+  {
+   "text": "They're her Christmas presents.",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🎁",
+      0.5,
+      0.14,
+      240
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "So... do I tell her, or let her keep hunting?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "stamp": "TELL HER?",
+    "dez": null
+   }
+  }
+ ]
+}

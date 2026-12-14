@@ -31,7 +31,18 @@
     "tags": [],
     "duration": "PT1M"
    },
-   "rank": 1
+   "rank": 1,
+   "hook_structure": "Public accusation in front of a crowd",
+   "emotional_triggers": [
+    "injustice",
+    "vindication"
+   ],
+   "retention_techniques": [
+    "accused-then-exposed arc",
+    "crowd as witnesses"
+   ],
+   "why_it_works": "Hypothesis: viewers stay for the exposure payoff. Metadata only; channel reuploads licensed drama.",
+   "adaptation_idea": "Witness/crowd reversal scene in adult fiction (office party, family dinner)."
   },
   {
    "platform": "youtube",
@@ -54,7 +65,18 @@
     "tags": [],
     "duration": "PT2M12S"
    },
-   "rank": 2
+   "rank": 2,
+   "hook_structure": "'In this town' world rule + absurd escalation list",
+   "emotional_triggers": [
+    "absurdity",
+    "laughter"
+   ],
+   "retention_techniques": [
+    "rapid list of absurd town details",
+    "rule turns on the narrator"
+   ],
+   "why_it_works": "Hypothesis: the 'In this town' opener is a recognisable trending format (SocialPilot lists #inthistown as Rising). Metadata only.",
+   "adaptation_idea": "Our own world-rule premise; we already do these, keep one per few days, deadpan delivery."
   },
   {
    "platform": "youtube",
@@ -110,7 +132,18 @@
     ],
     "duration": "PT35S"
    },
-   "rank": 4
+   "rank": 4,
+   "hook_structure": "Superlative label ('couldn't kill') + named survivor; title promises a streak of impossible survivals",
+   "emotional_triggers": [
+    "awe",
+    "disbelief"
+   ],
+   "retention_techniques": [
+    "repeat-survival escalation (each disaster bigger)",
+    "named real person"
+   ],
+   "why_it_works": "Hypothesis: 'survived X, then Y, then Z' gives a built-in counter of escalating beats; tiny channel so ratio is noisy (2.3k views). Metadata only.",
+   "adaptation_idea": "True-story slot: use an escalating counter of real events ('strike one, two, three') on screen."
   },
   {
    "platform": "youtube",
@@ -133,7 +166,19 @@
     "tags": [],
     "duration": "PT2M32S"
    },
-   "rank": 5
+   "rank": 5,
+   "hook_structure": "Pre-twisted AITA title: congratulating an ex and a coworker implies a cheating reveal handled with petty grace",
+   "emotional_triggers": [
+    "betrayal",
+    "petty grace",
+    "schadenfreude"
+   ],
+   "retention_techniques": [
+    "two-part series (PART 2 also outlying)",
+    "AITA verdict ending"
+   ],
+   "why_it_works": "Hypothesis: the title is itself the hook; serialising into parts keeps viewers coming back. Metadata only.",
+   "adaptation_idea": "Calm-revenge reaction in relationship drama; test a 'reply with grace that destroys them' beat."
   },
   {
    "platform": "youtube",
@@ -321,7 +366,18 @@
     "tags": [],
     "duration": "PT38S"
    },
-   "rank": 11
+   "rank": 11,
+   "hook_structure": "Rule-breaking act + institution's surprising reaction ('and the city kept it')",
+   "emotional_triggers": [
+    "anti-authority delight",
+    "surprise"
+   ],
+   "retention_techniques": [
+    "two-beat hook: crime then reward",
+    "real named person"
+   ],
+   "why_it_works": "Hypothesis: the 'and they kept it' clause creates the open question. Metadata only.",
+   "adaptation_idea": "True stories where the institution's reaction is the twist (e.g. Pepsi jet: company says joke, court agrees)."
   },
   {
    "platform": "youtube",
@@ -408,7 +464,18 @@
     ],
     "duration": "PT2M39S"
    },
-   "rank": 14
+   "rank": 14,
+   "hook_structure": "Petty ban + disproportionate legal-but-petty revenge (billing her)",
+   "emotional_triggers": [
+    "petty justice",
+    "family friction"
+   ],
+   "retention_techniques": [
+    "invoice/bill as visual payoff",
+    "escalation of cost"
+   ],
+   "why_it_works": "Hypothesis: in-law conflicts plus an itemised bill. Metadata only.",
+   "adaptation_idea": "An itemised bill/phone card as the punchline prop in a who's-right story."
   },
   {
    "platform": "youtube",
@@ -512,7 +579,18 @@
     ],
     "duration": "PT19S"
    },
-   "rank": 18
+   "rank": 18,
+   "hook_structure": "Household rule taken literally ('keep one foot on the floor')",
+   "emotional_triggers": [
+    "relatability",
+    "laughter"
+   ],
+   "retention_techniques": [
+    "loophole escalation",
+    "'send this to your mom' share prompt"
+   ],
+   "why_it_works": "Hypothesis: literal-loophole comedy + share prompt. Blocky animated storytime style like ours. Metadata only.",
+   "adaptation_idea": "Family-rule loophole escalation in a funny situation; ends with a share/comment prompt."
   },
   {
    "platform": "youtube",
@@ -538,7 +616,18 @@
     ],
     "duration": "PT58S"
    },
-   "rank": 19
+   "rank": 19,
+   "hook_structure": "World rule with a prize ($1,000,000 golden ball) and a mayor escalation",
+   "emotional_triggers": [
+    "greed",
+    "curiosity"
+   ],
+   "retention_techniques": [
+    "hidden prize",
+    "'what was at the bottom?' comment question"
+   ],
+   "why_it_works": "Hypothesis: a concrete jackpot + mystery ending. Metadata only.",
+   "adaptation_idea": "Prize-hunt stakes with a visible dollar counter."
   },
   {
    "platform": "youtube",
@@ -701,7 +790,19 @@
     "tags": [],
     "duration": "PT1M55S"
    },
-   "rank": 24
+   "rank": 24,
+   "hook_structure": "Pre-twisted AITA title: congratulating an ex and a coworker implies a cheating reveal handled with petty grace",
+   "emotional_triggers": [
+    "betrayal",
+    "petty grace",
+    "schadenfreude"
+   ],
+   "retention_techniques": [
+    "two-part series (PART 2 also outlying)",
+    "AITA verdict ending"
+   ],
+   "why_it_works": "Hypothesis: the title is itself the hook; serialising into parts keeps viewers coming back. Metadata only.",
+   "adaptation_idea": "Calm-revenge reaction in relationship drama; test a 'reply with grace that destroys them' beat."
   },
   {
    "platform": "youtube",
@@ -3076,7 +3177,19 @@
     "tags": [],
     "duration": "PT1M7S"
    },
-   "rank": 101
+   "rank": 101,
+   "hook_structure": "Petty-revenge premise compressed into the title; 'forgot 12 dinners in a row' gives a number",
+   "emotional_triggers": [
+    "petty justice",
+    "family friction",
+    "validation"
+   ],
+   "retention_techniques": [
+    "number as stakes",
+    "'legend or crossed a line' binary ending"
+   ],
+   "why_it_works": "Hypothesis: everyday money-mooching is hugely relatable and the binary question drives comments. Metadata only.",
+   "adaptation_idea": "Everyday who's-right fiction with a running count and a 'legend or too far?' ending; our own premise."
   },
   {
    "platform": "youtube",
@@ -3834,7 +3947,18 @@
     ],
     "duration": "PT1M16S"
    },
-   "rank": 126
+   "rank": 126,
+   "hook_structure": "Absurd belief stated as fact (lemon juice = invisible)",
+   "emotional_triggers": [
+    "disbelief",
+    "laughter"
+   ],
+   "retention_techniques": [
+    "'imagine' second-person opener",
+    "real criminal case as comedy"
+   ],
+   "why_it_works": "Hypothesis: absurd-but-true premise. Metadata only.",
+   "adaptation_idea": "Absurd-but-true premise for the true-story slot; we avoid crime stories involving victims."
   },
   {
    "platform": "youtube",
@@ -4172,6 +4296,63 @@
     "duration": "PT11S"
    },
    "rank": 139
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.socialpilot.co/blog/tiktok-trends",
+   "creator": "SocialPilot (trend round-up)",
+   "title": "'In this town...' deadpan story openers, #inthistown Rising (Dec 1-10, 2026)",
+   "views": null,
+   "evidence_level": "secondhand",
+   "category": "funny situation",
+   "hook_structure": "World-rule opener read deadpan",
+   "emotional_triggers": [
+    "absurdity"
+   ],
+   "retention_techniques": [
+    "rule -> abuse -> backfire"
+   ],
+   "why_it_works": "Hypothesis: recognisable format, low setup cost. Round-up lists the sound 'Numbers' (TEMPOREX) at 435.2K videos, used for In This Town stories.",
+   "adaptation_idea": "Keep our own world-rule premises; tie them to the season."
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://startups.co.uk/news/social-media-trends-december-2026/",
+   "creator": "Startups.co.uk (trend round-up)",
+   "title": "'I feel like I haven't done much this year' - month-by-month camera-roll recap",
+   "views": null,
+   "evidence_level": "secondhand",
+   "category": "relationship drama",
+   "hook_structure": "Self-deprecating line, then one photo per month, payoff at December",
+   "emotional_triggers": [
+    "nostalgia",
+    "surprise payoff"
+   ],
+   "retention_techniques": [
+    "12-step counter (Jan..Dec)",
+    "payoff in last month"
+   ],
+   "why_it_works": "Hypothesis: month counter makes viewers wait for December. No numbers given in the article.",
+   "adaptation_idea": "Relationship fiction told through a girlfriend's 12-month recap with a December twist."
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/tiktok-formats/storytime",
+   "creator": "Virlo (storytime dataset Oct 6-Nov 16, 2026)",
+   "title": "Storytime hook types that beat 2x account usual",
+   "views": null,
+   "evidence_level": "secondhand",
+   "category": "funny confession",
+   "hook_structure": "Shock statement 33.8% beat 2x; relatable scenario 28.3%; story tease 26.7%",
+   "emotional_triggers": [
+    "shock"
+   ],
+   "retention_techniques": [
+    "open with most surprising line",
+    "motion in first frame (38.1% beat 2x)"
+   ],
+   "why_it_works": "Secondhand stats on live-action storytime (animated videos excluded from sample), so only directional for us.",
+   "adaptation_idea": "First frame should have motion (camera punch/slide_in), open on the shock line."
   }
  ]
 }
