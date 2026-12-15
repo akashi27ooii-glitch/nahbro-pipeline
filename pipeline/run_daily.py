@@ -139,7 +139,16 @@ def main():
         from publish import get_or_create_release
         release = get_or_create_release(os.environ["GITHUB_REPOSITORY"], f"day-{date.isoformat()}", f"Videos {date.isoformat()}")
 
-    for idx, path in enumerate(specs):
+    def _score(p):
+        try:
+            return float(json.loads(p.read_text()).get("viral_score") or 0)
+        except (ValueError, OSError):
+            return 0.0
+
+    # Platform caps (YouTube via Buffer: 1-2 a day, seen at 1 on Dec 15) go to whoever schedules first,
+    # so build and schedule the highest predicted Viral Score first. idx keeps each file's slot.
+    order = sorted(enumerate(specs), key=lambda t: -_score(t[1]))
+    for idx, path in order:
         entry = {"file": path.name}
         log["videos"].append(entry)
         try:
@@ -231,6 +240,7 @@ def main():
             log["errors"].append(f"{path.name}: {entry['error']}")
             traceback.print_exc()
 
+    log["videos"].sort(key=lambda e: e["file"])
     log["finished"] = dt.datetime.now(TZ).isoformat()
     write_log(log)
     if publish and not draft and not log["errors"]:
