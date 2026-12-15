@@ -1,0 +1,419 @@
+{
+ "concept": "lemon-juice-invisible",
+ "viral_score": 73.1,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "who's right",
+ "voice": "",
+ "structure": "statement cold open (no mask, lemon juice) -> date -> buddy's claim -> the Polaroid test -> no face -> Dez doubts it -> two banks + $5,000 counter -> 11 o'clock news -> arrest under an hour -> verified quote -> 24 years -> second twist: buddy testified against him -> third turn: inspired Dunning-Kruger -> who's dumber?",
+ "hook_style": "statement",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "He robbed two banks with no mask because he wore lemon juice",
+ "caption": "A real 1995 case: he thought lemon juice made him invisible to cameras. Who's dumber, him or his buddy? (True story; cast members stand in for the real people)",
+ "hashtags": "#truestory #crime #storytime #dunningkruger #crazystory #fyp",
+ "sources": [
+  "https://en.wikipedia.org/wiki/1995_Greater_Pittsburgh_bank_robberies",
+  "https://www.officer.com/investigations/article/55252442/how-to-catch-a-criminal-when-life-gives-you-lemons",
+  "https://lincolnparishjournal.com/2021/02/03/the-perfect-crime/"
+ ],
+ "highlight": [
+  "LEMON",
+  "JUICE",
+  "INVISIBLE",
+  "POLAROID",
+  "FACE",
+  "TWO",
+  "BANKS",
+  "HOUR",
+  "TWENTY-FOUR",
+  "TESTIFIED",
+  "DUNNING-KRUGER",
+  "DUMBER"
+ ],
+ "roles": {
+  "jay": "best_friend",
+  "kai": "main"
+ },
+ "sentences": [
+  {
+   "text": "This man robbed two banks with no mask... because he was wearing lemon juice.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🍋",
+      0.8,
+      0.3,
+      260
+     ]
+    ],
+    "big": "NO MASK",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Pittsburgh, January, nineteen ninety-five.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "1995",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "His buddy tells him lemon juice makes your face invisible to cameras.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "emoji": [
+     [
+      "🍋",
+      0.5,
+      0.14,
+      220
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "So he tests it. Juice on his face, Polaroid camera, click...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "📸",
+      0.8,
+      0.3,
+      240
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "The photo comes out. No face.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.5
+    },
+    "big": "NO FACE",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Bro. Maybe he just aimed it at the wall.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "He aimed it at the WALL."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So he walks into two banks, face out.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "2 BANKS",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "The first bank hands over about five thousand dollars.",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "💰",
+      0.8,
+      0.3,
+      240
+     ]
+    ],
+    "big": "$5,000",
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Months later, the footage plays on the eleven o'clock news.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "📺",
+      0.2,
+      0.3,
+      260
+     ]
+    ],
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Within an hour, police are at his door.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "UNDER 1 HOUR",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "They show him the tapes, and he says...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "But I wore the lemon juice!",
+   "speaker": "jay",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "But I wore the lemon juice!"
+    },
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.3
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "He got about twenty-four years.",
+   "speaker": "narrator",
+   "emotion": "sad",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "24 YEARS",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "And the buddy with the lemon idea?",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Testified against him.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.4
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "His case later inspired the famous Dunning-Kruger study.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "school",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "A WHOLE STUDY",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "So who's dumber: the guy in the juice, or his buddy?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO'S DUMBER?",
+    "dez": null
+   }
+  }
+ ]
+}

@@ -38,7 +38,12 @@
     ],
     "duration": "PT44S"
    },
-   "rank": 1
+   "rank": 1,
+   "hook_structure": "Title names a weird object + a secret goal ('hid a nail to catch...'): the object is the curiosity gap.",
+   "emotional_triggers": "betrayal, revenge satisfaction, cleverness",
+   "retention_techniques": "viewer waits to learn how the object exposes the cheater; payoff is a trap springing",
+   "why_it_works": "Hypothesis: a concrete odd prop plus a cheating reveal promises a clever trap payoff. Outlier ratio is extreme because the channel's median is tiny (27.9k views), so treat as weak signal.",
+   "adaptation_idea": "A small physical/digital 'trap' or clue that exposes a lie (our own premise, e.g. a phone passcode that means something)."
   },
   {
    "platform": "youtube",
@@ -61,7 +66,12 @@
     "tags": [],
     "duration": "PT2M12S"
    },
-   "rank": 2
+   "rank": 2,
+   "hook_structure": "World-rule absurdity: 'In this town, the mountain twerks.' plus quick escalating rule list in description.",
+   "emotional_triggers": "absurd humor",
+   "retention_techniques": "rapid world-building gags, Roblox-style 3D",
+   "why_it_works": "Hypothesis: 'In this town' trend format (also #2 on virlo Dec trends) gives instant premise; absurd image hooks.",
+   "adaptation_idea": "We already use world rules; keep for 1 slot max per day, not every day."
   },
   {
    "platform": "youtube",
@@ -123,7 +133,12 @@
     "tags": [],
     "duration": "PT2M32S"
    },
-   "rank": 4
+   "rank": 4,
+   "hook_structure": "AITA title framing with an absurd action: congratulating an ex and a coworker (implies they got together).",
+   "emotional_triggers": "petty revenge, schadenfreude, judgment",
+   "retention_techniques": "Part 1/Part 2 split; verdict question",
+   "why_it_works": "Hypothesis: 'AITA for [petty but polite act]' invites viewers to judge; ex + coworker implies cheating without saying it.",
+   "adaptation_idea": "Polite-on-the-surface petty move as the climax; end on a verdict question."
   },
   {
    "platform": "youtube",
@@ -225,7 +240,12 @@
     ],
     "duration": "PT35S"
    },
-   "rank": 8
+   "rank": 8,
+   "hook_structure": "Superlative identity hook: 'The woman ships couldn't kill'.",
+   "emotional_triggers": "awe, disbelief",
+   "retention_techniques": "list of escalating survivals (implied counter)",
+   "why_it_works": "Hypothesis: escalating repetition of a near-death event with a survival counter.",
+   "adaptation_idea": "Running survival counter in a true story; candidate concept (Violet Jessop) needs 2+ sources."
   },
   {
    "platform": "youtube",
@@ -384,7 +404,12 @@
     ],
     "duration": "PT19S"
    },
-   "rank": 13
+   "rank": 13,
+   "hook_structure": "Parent rule taken literally: 'Mom's couch rule is very specific.'",
+   "emotional_triggers": "family relatability, comedy",
+   "retention_techniques": "literal interpretation escalates; 'send this to your mom' share prompt",
+   "why_it_works": "Hypothesis: house rules everyone grew up with + a kid exploiting the wording; explicit share CTA.",
+   "adaptation_idea": "A family holiday house rule (thermostat) with a loophole and a who-pays verdict."
   },
   {
    "platform": "youtube",
@@ -410,7 +435,12 @@
     ],
     "duration": "PT58S"
    },
-   "rank": 14
+   "rank": 14,
+   "hook_structure": "Prize + absurd obstacle: one golden ball worth $1,000,000 in 4 billion balls.",
+   "emotional_triggers": "greed, curiosity",
+   "retention_techniques": "money stakes, ending question 'what was at the bottom?'",
+   "why_it_works": "Hypothesis: a big number prize and a hidden object create a search the viewer follows.",
+   "adaptation_idea": "Money counter + 'what would you do' ending."
   },
   {
    "platform": "youtube",
@@ -2732,7 +2762,12 @@
     "tags": [],
     "duration": "PT1M7S"
    },
-   "rank": 89
+   "rank": 89,
+   "hook_structure": "Counter + quoted excuse: 'She \"forgot\" her wallet 12 dinners in a row'.",
+   "emotional_triggers": "annoyance, petty justice, relatability (moochers)",
+   "retention_techniques": "escalating number, binary ending 'Legend or crossed a line?'",
+   "why_it_works": "Hypothesis: a precise count makes a petty grievance feel like a case file; binary ending drives comments.",
+   "adaptation_idea": "Escalating counter in big headline; 'legend or crossed a line' style ending."
   },
   {
    "platform": "youtube",
@@ -2825,7 +2860,12 @@
     ],
     "duration": "PT1M9S"
    },
-   "rank": 92
+   "rank": 92,
+   "hook_structure": "Demand + refusal: 'She demanded his work laptop password... he said NO'.",
+   "emotional_triggers": "trust vs privacy, gender-debate comments",
+   "retention_techniques": "dilemma framing, 'protecting his job or broke her trust?'",
+   "why_it_works": "Hypothesis: passwords are a modern trust test everyone has an opinion on.",
+   "adaptation_idea": "Password as the plot device: a girlfriend's passcode turns out to be a meaningful date (our premise)."
   },
   {
    "platform": "youtube",
@@ -2961,7 +3001,12 @@
     "tags": [],
     "duration": "PT56S"
    },
-   "rank": 97
+   "rank": 97,
+   "hook_structure": "Public-moment sabotage: fake announcement at someone else's wedding.",
+   "emotional_triggers": "outrage, cringe",
+   "retention_techniques": "reveal that the announcement is fake comes early, then the fallout",
+   "why_it_works": "Hypothesis: spotlight-stealing at a wedding is a universally understood violation.",
+   "adaptation_idea": "Holiday dinner spotlight-stealing beats (our own premise)."
   },
   {
    "platform": "youtube",
@@ -3922,7 +3967,12 @@
     ],
     "duration": "PT1M16S"
    },
-   "rank": 127
+   "rank": 127,
+   "hook_structure": "Second-person absurd true claim: 'Imagine robbing two banks because you believe lemon juice makes you invisible.'",
+   "emotional_triggers": "disbelief, laughter",
+   "retention_techniques": "the test (Polaroid) and the arrest quote as payoffs",
+   "why_it_works": "Hypothesis: a real crime with a dumb logic flaw is both funny and true; 14x the channel median.",
+   "adaptation_idea": "Tell the verified McArthur Wheeler story our way: cast stand-ins, money/years counter, 'who's dumber' debate ending."
   },
   {
    "platform": "youtube",
@@ -4315,6 +4365,40 @@
     "duration": "PT14S"
    },
    "rank": 141
+  },
+  {
+   "platform": "tiktok/instagram",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": "various (trend aggregate)",
+   "title": "'In this town everybody goes out partying except me' trend",
+   "views": null,
+   "creator_followers": null,
+   "evidence_level": "secondhand (trend tracker page)",
+   "category": "funny situation",
+   "raw": {
+    "note": "virlo lists 1,736 videos for this trend, stage Fading as of Dec 14; 'My moon my man' couple montage 3,883 videos"
+   },
+   "hook_structure": "'In this town...' world-rule opener",
+   "emotional_triggers": "absurd humor, FOMO",
+   "retention_techniques": "rule then exception",
+   "why_it_works": "Hypothesis: the format is fading on TikTok per virlo; still strong on YT Shorts (Almost_Films 41x). Use sparingly.",
+   "adaptation_idea": "Skip 'In this town' today (used Dec 13 and 14); rotate in a family house-rule comedy instead."
+  },
+  {
+   "platform": "reddit (via news)",
+   "url": "https://dailydot.com/woman-cancels-christmas-after-her-mom-offered-her-spare-bedrooms-to-five-relatives-without-asking",
+   "creator": "r/AmITheJerk (reported by Daily Dot)",
+   "title": "Woman cancels Christmas after mom offered her spare bedrooms to 5 relatives",
+   "views": null,
+   "likes": 1300,
+   "comments": 283,
+   "evidence_level": "secondhand (article; Daily Dot could not verify the post)",
+   "category": "who's right",
+   "hook_structure": "Boundary violation discovered secondhand (cousin's text about bedding)",
+   "emotional_triggers": "boundaries, family guilt, holiday stress",
+   "retention_techniques": "discovery via a third party, escalating head count",
+   "why_it_works": "Hypothesis: holiday hosting boundaries are highly relatable in December; split verdicts drive comments.",
+   "adaptation_idea": "Holiday family-rule conflict with a who-pays/who's-right ending (structure only)."
   }
  ]
 }

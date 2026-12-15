@@ -1,0 +1,395 @@
+{
+ "concept": "passcode-ex-birthday",
+ "viral_score": 83.0,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "voice": "",
+ "structure": "question cold open (passcode = ex's birthday) -> saw her type it -> digits beat -> recognition -> 'never met' lie flagged -> confrontation -> her reason: the day the ex dumped him -> Dez reacts -> sweet? -> phone lights up -> text from the ex -> second twist: the ex set them up -> romantic or red flag?",
+ "hook_style": "question",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "My girlfriend's phone passcode is my ex's birthday",
+ "caption": "Her reason was worse. Then my ex texted her. Romantic or red flag? (Fictional story)",
+ "hashtags": "#storytime #relationships #girlfriend #plottwist #redflag #fyp",
+ "sources": [],
+ "highlight": [
+  "PASSCODE",
+  "BIRTHDAY",
+  "TASH'S",
+  "EX",
+  "DUMPED",
+  "BEST",
+  "KNOW",
+  "SET",
+  "RED",
+  "FLAG"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "tash": "female_2"
+ },
+ "sentences": [
+  {
+   "text": "What would you do if your girlfriend's phone passcode... was your ex's birthday?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.7
+    },
+    "emoji": [
+     [
+      "📱",
+      0.8,
+      0.3,
+      240
+     ]
+    ],
+    "camera": "punch",
+    "big": "PASSCODE",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Mia's had the same passcode for two years. Last night, I finally saw her type it.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Zero four, one seven...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "0417",
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Wait. That's Tash's birthday.",
+   "speaker": "kai",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.3
+    },
+    "bubble": {
+     "who": 0,
+     "text": "That's TASH'S birthday."
+    },
+    "camera": "punch",
+    "flags": 1,
+    "dez": null
+   }
+  },
+  {
+   "text": "Tash. My ex. The girl Mia swears she's never met.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "flags": 2,
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Why is my ex in your phone?",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Why is my EX in your phone?"
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Relax. It's not her birthday to me.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Not her birthday to me."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "It's the day she dumped you. Best day of my life.",
+   "speaker": "mia",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Best day of my LIFE."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "Bro. She celebrates my breakup every time she unlocks her phone.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "big": "80 TIMES A DAY",
+    "dez": null
+   }
+  },
+  {
+   "text": "Weird... but kinda sweet, right?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Later, walking home, her phone buzzes.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "A text. From Tash.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "phone": {
+     "from": "Tash",
+     "text": "did he crack the code yet lol"
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.4
+    },
+    "camera": "punch",
+    "flags": 3,
+    "dez": null
+   }
+  },
+  {
+   "text": "You KNOW her?",
+   "speaker": "kai",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "You KNOW her?!"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "Babe. Who do you think set us up?",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Who set us up?"
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "So my ex picked my girlfriend. Romantic... or the biggest red flag ever?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "ROMANTIC OR RED FLAG?",
+    "dez": null
+   }
+  }
+ ]
+}

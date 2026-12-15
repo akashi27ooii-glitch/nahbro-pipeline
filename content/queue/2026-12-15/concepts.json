@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-15",
+ "concepts": [
+  {
+   "slug": "lemon-juice-invisible",
+   "label": "TRUE STORY",
+   "category": "who's right",
+   "logline": "In 1995 McArthur Wheeler robbed two Pittsburgh banks with no mask because a friend told him lemon juice makes you invisible to cameras; a Polaroid 'test' convinced him; he was arrested within an hour of the footage airing, and the case inspired the Dunning-Kruger study.",
+   "hook": "This man robbed two banks with no mask... because he was wearing lemon juice.",
+   "inspired_by": [
+    "research 2026-12-15: 'He Robbed 2 Banks Thinking a Lemon Made Him Invisible' (Fact Mischief, 14x median): real-crime-with-a-dumb-logic-flaw premise; we tell it with our own cast stand-ins, counter and debate ending (structure only)",
+    "SPEC lesson 2026-12-14: true story as who's-right debate with a number counter"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 5,
+    "originality": 6,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 8,
+    "audience": 6
+   },
+   "why": "Funny true story with a built-in test, arrest quote and a science twist; well known online, so originality and relatability are honest mid scores.",
+   "viral_score": 73.1,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?"
+   ],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "violet-jessop-three-ships",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "A ship stewardess was aboard the Olympic's collision, the Titanic's sinking and the Britannic's sinking.",
+   "hook": "She survived the Titanic. That was her SECOND disaster.",
+   "inspired_by": [
+    "research 2026-12-15: 'The Woman Ships Couldn't Kill' (463x a tiny median): escalating survival counter (structure only)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 4,
+    "originality": 4,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 5,
+    "visual": 6,
+    "audience": 5
+   },
+   "why": "Widely retold; weak comment pull and low relatability, which our data says matter most.",
+   "viral_score": 61.8,
+   "weaknesses": [
+    "relatability 4/10: Has the viewer lived, feared or seen this situation?",
+    "originality 4/10: Fresh angle vs the last 30 days of ours and what's saturated in research.",
+    "comments 5/10: Does it make people pick a side, confess, or correct it?",
+    "audience 5/10: Fit with our audience and what our own data says is working."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "passcode-ex-birthday",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "He finally learns his girlfriend's phone passcode: it's his ex's birthday. Her reason is worse, and then his ex texts.",
+   "hook": "What would you do if your girlfriend's phone passcode was your ex's birthday?",
+   "inspired_by": [
+    "research 2026-12-15: 'She Demanded His Work Laptop Password' (248x): password as trust test (structure only)",
+    "research: 'She Hid a Nail to Catch Her Cheating Husband' (2,936x on a tiny median): small object/clue exposes a secret"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 8,
+    "curiosity": 9,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 7,
+    "audience": 9
+   },
+   "why": "Relationship drama is our best category; passcodes are universal; two-step twist and red-flag-or-romantic ending.",
+   "viral_score": 83.0,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "thermostat-rule",
+   "label": "FICTION",
+   "category": "funny situation",
+   "logline": "Grandpa's Christmas rule: touch the thermostat, you pay the heating bill. The smart thermostat app reveals who really touched it 47 times.",
+   "hook": "My grandpa made one rule this Christmas: touch the thermostat, you pay the whole heating bill.",
+   "inspired_by": [
+    "research 2026-12-15: 'Mom Said Keep One Foot on the Floor' / Blocky Tales house rule (18.8x): family house rule + loophole (structure only)",
+    "Daily Dot r/AmITheJerk holiday hosting boundary story (secondhand): December family-rule conflict"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 9,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 9,
+    "comments": 8,
+    "visual": 8,
+    "audience": 8
+   },
+   "why": "Thermostat wars are universal in December; money counter, grandpa deadpan (worked Dec 12), who-pays ending.",
+   "viral_score": 80.4,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "secret-santa-was-me",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "Office Secret Santa: he keeps getting gifts that roast him; it turns out he drew himself and has been sleep-shopping.",
+   "hook": "My Secret Santa has been roasting me all week. Then I found the receipts.",
+   "inspired_by": [
+    "research: escalating gift reveal pattern"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 7,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 7,
+    "audience": 7
+   },
+   "why": "Fun but the twist is less believable and the comment hook is weaker; Secret Santa used Dec 5.",
+   "viral_score": 67.0,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "wallet-sister-in-law",
+   "label": "INTERNET STORY",
+   "category": "who's right",
+   "logline": "Retold premise of a friend who always 'forgets' her wallet at dinner.",
+   "hook": "She forgot her wallet eleven dinners in a row.",
+   "inspired_by": [
+    "research 2026-12-15: 'AITA for bringing my sister-in-law's wallet to dinner?' (335x)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 3,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 8,
+    "visual": 6,
+    "audience": 7
+   },
+   "why": "Already circulating as Shorts this week; too close to someone else's retelling, low originality.",
+   "viral_score": 68.0,
+   "weaknesses": [
+    "originality 3/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "group-gift-split",
+   "label": "FICTION",
+   "category": "controversial everyday situation",
+   "logline": "Friend group splits a gift for the host; one friend Venmo-requests everyone for a gift that turns out to be for herself.",
+   "hook": "We all chipped in forty dollars for the host's gift. She was the host.",
+   "inspired_by": [
+    "Daily Dot holiday-conflict coverage (secondhand): money + family/friends at holidays"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 7,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 6,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 8,
+    "visual": 5,
+    "audience": 7
+   },
+   "why": "Relatable money fight but the twist lands in the first line, leaving a thin middle.",
+   "viral_score": 68.4,
+   "weaknesses": [
+    "visual 5/10: Can our cast/props show it with movement, reactions, punchlines?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.186,
+  "emotion": 1.131,
+  "curiosity": 1.198,
+  "relatability": 1.282,
+  "originality": 0.732,
+  "retention": 0.829,
+  "shareability": 1.018,
+  "comments": 1.163,
+  "visual": 0.649,
+  "audience": 0.805
+ }
+}

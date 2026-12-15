@@ -1,0 +1,416 @@
+{
+ "concept": "thermostat-rule",
+ "viral_score": 80.4,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "funny situation",
+ "voice": "",
+ "structure": "statement rule hook -> grandpa states the rule -> cousin freezing -> midnight one-degree bump -> $400 bill demand -> app history -> 47 changes at 3 AM from grandpa -> grandpa's loophole -> second twist: account in narrator's name, set up last Christmas -> who pays?",
+ "hook_style": "statement",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "Grandpa's rule: touch the thermostat, you pay the heating bill",
+ "caption": "Then I checked the app history. Who should pay? (Fictional story)",
+ "hashtags": "#storytime #christmas #family #grandpa #plottwist #fyp",
+ "sources": [],
+ "highlight": [
+  "ONE",
+  "RULE",
+  "THERMOSTAT",
+  "IGLOO",
+  "FOUR",
+  "HUNDRED",
+  "FORTY-SEVEN",
+  "THREE",
+  "THIEF",
+  "NAME",
+  "WHO",
+  "PAYS"
+ ],
+ "roles": {
+  "kai": "main",
+  "jay": "best_friend",
+  "gramps": "bully"
+ },
+ "sentences": [
+  {
+   "text": "My grandpa made one rule this Christmas: touch the thermostat, you pay the whole heating bill.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🌡️",
+      0.8,
+      0.3,
+      260
+     ]
+    ],
+    "big": "1 RULE",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Sixty-eight degrees. Not one more.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "68. Not one more."
+    },
+    "big": "68°F",
+    "dez": null
+   }
+  },
+  {
+   "text": "Day one, my cousin Jay is wearing two hoodies indoors.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "shiver",
+    "emoji": [
+     [
+      "🥶",
+      0.8,
+      0.3,
+      240
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Gramps, it's an igloo in here!",
+   "speaker": "jay",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "It's an IGLOO in here!"
+    },
+    "motion": "shiver",
+    "dez": null
+   }
+  },
+  {
+   "text": "So at midnight, Jay sneaks downstairs...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "and bumps it up one degree.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "69°F",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Next morning, Grandpa's out shoveling snow, checking the thermostat app.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "📱",
+      0.8,
+      0.3,
+      220
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Jay! Four hundred dollars. Pay up.",
+   "speaker": "gramps",
+   "emotion": "angry",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "$400. Pay up."
+    },
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.5
+    },
+    "motion": "slide_in",
+    "big": "$400",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "But I check the app history too...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Forty-seven changes. All at three AM. All from Grandpa's phone.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "phone": {
+     "from": "Thermostat",
+     "text": "3:02 AM: set to 76 by Gramps"
+    },
+    "swap": {
+     "index": 1,
+     "to": "gramps_shocked",
+     "at": 0.7
+    },
+    "big": "47 CHANGES",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, Gramps! You're the heater thief!",
+   "speaker": "kai",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "You're the heater THIEF!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "I own the house. I can't pay myself.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I can't pay MYSELF."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Then he smiles. Way too calm.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Besides, kid. The account's in your name.",
+   "speaker": "gramps",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "It's in YOUR name."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "big": "$1,900",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Because I set the whole thing up for him... last Christmas.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "jump",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "So who pays: Grandpa, Jay, or me?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO PAYS?",
+    "dez": null
+   }
+  }
+ ]
+}
