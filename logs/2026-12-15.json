@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-15",
+  "started": "2026-12-15T05:41:18.531516-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "He robbed two banks with no mask because he wore lemon juice",
+      "voice": "cast: am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-15/2026-12-15_v1_morning.mp4",
+      "seconds": 51.4,
+      "preview": "logs/previews/2026-12-15_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-15/2026-12-15_v1_morning.mp4",
+      "scheduled_for": "2026-12-15T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b211c04d886d15729b8f4f7",
+          "status": "scheduled",
+          "dueAt": "2026-12-15T18:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b211c064186152184b5fc81",
+          "status": "scheduled",
+          "dueAt": "2026-12-15T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "moved": {
+        "StoryTime Vault": "2026-12-15T13:00:00-05:00"
+      },
+      "status": "scheduled"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "My girlfriend's phone passcode is my ex's birthday",
+      "voice": "cast: af_heart, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-15/2026-12-15_v2_afternoon.mp4",
+      "seconds": 46.5,
+      "preview": "logs/previews/2026-12-15_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-15/2026-12-15_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-15T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "error": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "skipped": "daily limit"
+        },
+        {
+          "ok": true,
+          "post_id": "6b211ebd314c0cecc5ddef39",
+          "status": "scheduled",
+          "dueAt": "2026-12-15T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "moved": {
+        "StoryTime Vault": "2026-12-15T18:00:00-05:00"
+      },
+      "status": "scheduled (some channels at daily limit)"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "Grandpa's rule: touch the thermostat, you pay the heating bill",
+      "voice": "cast: am_fenrir, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-15/2026-12-15_v3_evening.mp4",
+      "seconds": 50.8,
+      "preview": "logs/previews/2026-12-15_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-15/2026-12-15_v3_evening.mp4",
+      "scheduled_for": "2026-12-15T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "error": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "skipped": "daily limit"
+        },
+        {
+          "ok": true,
+          "post_id": "6b2121cae5b7d3c7aa63c4e7",
+          "status": "scheduled",
+          "dueAt": "2026-12-16T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "v2_afternoon.json -> StoryTime Vault: daily post limit, not posted there",
+    "v3_evening.json -> StoryTime Vault: daily post limit, not posted there"
+  ],
+  "finished": "2026-12-15T06:17:30.346955-05:00"
+}
