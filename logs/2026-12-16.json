@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-16",
+  "started": "2026-12-16T05:42:13.193262-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "He spent years trying to crack a 'gold nugget.' It was a meteorite",
+      "voice": "cast: am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-16/2026-12-16_v1_morning.mp4",
+      "seconds": 51.9,
+      "preview": "logs/previews/2026-12-16_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-16/2026-12-16_v1_morning.mp4",
+      "scheduled_for": "2026-12-16T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "error": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "skipped": "daily limit"
+        },
+        {
+          "ok": true,
+          "post_id": "6b226fb8518b03cc894cad9c",
+          "status": "scheduled",
+          "dueAt": "2026-12-16T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "My girlfriend sent me 14 rules for meeting her family at Christmas",
+      "voice": "cast: af_heart, am_fenrir, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-16/2026-12-16_v2_afternoon.mp4",
+      "seconds": 52.0,
+      "preview": "logs/previews/2026-12-16_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-16/2026-12-16_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-16T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b226cd6afdfbdae21ac98d8",
+          "status": "scheduled",
+          "dueAt": "2026-12-16T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b226cd62991220855a39d87",
+          "status": "scheduled",
+          "dueAt": "2026-12-16T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "In this town, it snows on you every time you say 'I'm fine'",
+      "voice": "cast: af_heart, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-16/2026-12-16_v3_evening.mp4",
+      "seconds": 42.4,
+      "preview": "logs/previews/2026-12-16_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-16/2026-12-16_v3_evening.mp4",
+      "scheduled_for": "2026-12-16T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "error": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "skipped": "daily limit"
+        },
+        {
+          "ok": true,
+          "post_id": "6b226e3b5ad244f848ad73a4",
+          "status": "scheduled",
+          "dueAt": "2026-12-17T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "v3_evening.json -> StoryTime Vault: daily post limit, not posted there",
+    "v1_morning.json -> StoryTime Vault: daily post limit, not posted there"
+  ],
+  "finished": "2026-12-16T06:02:16.294650-05:00"
+}
