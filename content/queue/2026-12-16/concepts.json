@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-16",
+ "concepts": [
+  {
+   "slug": "meteorite-not-gold",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "A gold prospector spends years trying to crack open a 17 kg 'nugget' with acid and a sledgehammer; the museum tells him it's a 4.6-billion-year-old meteorite, rarer than gold.",
+   "hook": "What if the gold nugget you've been smashing for years... isn't gold?",
+   "inspired_by": [
+    "ScienceAlert Nov 27 2026 resurfacing (news): expectation -> failed attempts -> bigger reveal",
+    "SPEC lesson 2026-12-14: true story with a cast stand-in and a number counter"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 6,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 7,
+    "visual": 8,
+    "audience": 6
+   },
+   "why": "Strong object + reveal, number counter (17 KG -> 4.6 BILLION YEARS), 'what would you do' ending; true stories underperform for us so audience kept at 6.",
+   "viral_score": 69.1,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "lehmann-sock-note",
+   "label": "TRUE STORY",
+   "category": "who's right",
+   "logline": "At the 2006 World Cup, Germany's keeper read a pencil cheat sheet from his sock before every Argentina penalty; it sold for one million euros, and the one he saved wasn't even on it.",
+   "hook": "A goalkeeper hid a cheat sheet in his sock at the World Cup.",
+   "inspired_by": [
+    "Orsaki Short 37wvkp8lYBU (9x median): same historical event is public; we borrow only the 'was it cheating?' angle, facts verified ourselves"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 4,
+    "originality": 4,
+    "retention": 7,
+    "shareability": 6,
+    "comments": 7,
+    "visual": 6,
+    "audience": 5
+   },
+   "why": "Good debate, but another channel posted it today (originality low) and football skews away from our storytime audience.",
+   "viral_score": 60.7,
+   "weaknesses": [
+    "relatability 4/10: Has the viewer lived, feared or seen this situation?",
+    "originality 4/10: Fresh angle vs the last 30 days of ours and what's saturated in research.",
+    "audience 5/10: Fit with our audience and what our own data says is working."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "christmas-rules-list",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "My girlfriend sends me 14 rules for meeting her family at Christmas; rule 14 says 'Don't mention the engagement' - we're not engaged. Her family thinks we are, and her mom hands me the ring she already picked.",
+   "hook": "My girlfriend sent me fourteen rules for meeting her family at Christmas.",
+   "inspired_by": [
+    "Daily Dot / r/AmItheAsshole Dec 13 'Rules for Christmas' (1,400+ upvotes, 1,200+ comments): a written rules list as the escalation device",
+    "Our +1.54 Dec 12 video: list with an escalating counter and a hidden last item"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 8,
+    "curiosity": 9,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 7,
+    "audience": 9
+   },
+   "why": "Relationship drama is our best category; rules counter gives escalation; two twists (fake engagement, mom's ring) and a clear 'run or stay?' comment pull.",
+   "viral_score": 81.8,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "im-fine-snow",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "In this town, it snows on you every time you say 'I'm fine'. My girlfriend says it at dinner and the restaurant turns into a blizzard; then I say 'I'm not mad' and it starts raining.",
+   "hook": "What if it snowed on you every time you said 'I'm fine'?",
+   "inspired_by": [
+    "Almost_Films 'In This Town' (46x median, 533k views) and Virlo's 'In this town' trend (1,771 videos): world-rule frame",
+    "Cubble Tales (22.9x): rule + exception structure for the second twist"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 9,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 9,
+    "audience": 8
+   },
+   "why": "Universal 'I'm fine' lie, very visual in 3D (snow, blizzard), couple-at-dinner setting borrows relationship pull; world-rule twists averaged +0.69 for us (small sample).",
+   "viral_score": 79.2,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "scarf-regift-loop",
+   "label": "FICTION",
+   "category": "funny confession",
+   "logline": "I've re-gifted my aunt the same scarf for five Christmases; this year she unwraps it and smiles - she's been gifting it back to me too, and grandma knitted it for someone else in 2019.",
+   "hook": "I've given my aunt the same scarf for five Christmases in a row.",
+   "inspired_by": [
+    "ThinkTales 'confession that gets worse' structure (10x median)"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 6,
+    "audience": 7
+   },
+   "why": "Relatable holiday regifting, loop ending; less drama than the couple stories.",
+   "viral_score": 70.5,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "roommate-tree-rent",
+   "label": "FICTION",
+   "category": "controversial everyday situation",
+   "logline": "My roommate bills me $40 rent for my Christmas tree's spot in the living room, so I bill him for his girlfriend who basically lives here; the bills escalate until she pays both.",
+   "hook": "My roommate charged me rent for my Christmas tree.",
+   "inspired_by": [
+    "Daily Dot / r/AmITheJerk Dec 6 holiday hosting boundary story: decision -> retaliation -> who's right"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 6,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 8,
+    "visual": 6,
+    "audience": 7
+   },
+   "why": "Good who's-right debate and money counter, but the twist is weaker and the setting stays in one room.",
+   "viral_score": 67.9,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "boss-office-printer",
+   "label": "FICTION",
+   "category": "funny situation",
+   "logline": "The new guy fixed the office printer on day one; now the whole company thinks he's IT, including the boss who sends him to fix the CEO's laptop.",
+   "hook": "On my first day, I fixed the printer. Now I can't stop being IT.",
+   "inspired_by": [
+    "SocialPilot Dec 15 trend list: 'Boss vs. New Guy' skits (#bluecollarcomedy), secondhand"
+   ],
+   "scores": {
+    "hook": 6,
+    "emotion": 5,
+    "curiosity": 6,
+    "relatability": 7,
+    "originality": 5,
+    "retention": 6,
+    "shareability": 6,
+    "comments": 5,
+    "visual": 6,
+    "audience": 6
+   },
+   "why": "Workplace trend fit, but low stakes and no clear comment question.",
+   "viral_score": 58.3,
+   "weaknesses": [
+    "emotion 5/10: Strength of the feeling it triggers (outrage, cringe, awe, laughter, sympathy).",
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research.",
+    "comments 5/10: Does it make people pick a side, confess, or correct it?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.186,
+  "emotion": 1.131,
+  "curiosity": 1.198,
+  "relatability": 1.282,
+  "originality": 0.732,
+  "retention": 0.829,
+  "shareability": 1.018,
+  "comments": 1.163,
+  "visual": 0.649,
+  "audience": 0.805
+ }
+}

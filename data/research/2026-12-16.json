@@ -31,7 +31,19 @@
     "tags": [],
     "duration": "PT2M12S"
    },
-   "rank": 1
+   "rank": 1,
+   "hook_structure": "'In this town' world rule stated in the title, absurd rule escalates (description: mountain dances, houses have seat belts, then a volcano wakes up)",
+   "emotional_triggers": [
+    "absurdity",
+    "surprise"
+   ],
+   "retention_techniques": [
+    "each beat adds a stranger rule",
+    "escalation to a bigger event at the end",
+    "comment prompt 'which part got you?'"
+   ],
+   "why_it_works": "Hypothesis: 46x the channel median (533k views); the world-rule format is still a live trend (Virlo lists an 'In this town...' trend with 1,771 videos in Dec). Absurd escalation gives a reason to keep watching.",
+   "adaptation_idea": "Our own world rule tied to a relatable everyday lie, escalating weather effect per beat, a second twist that flips the rule."
   },
   {
    "platform": "youtube",
@@ -182,7 +194,18 @@
     "tags": [],
     "duration": "PT31S"
    },
-   "rank": 7
+   "rank": 7,
+   "hook_structure": "World rule + exception: 'parents can hear your thoughts. Except mine.'",
+   "emotional_triggers": [
+    "relatability",
+    "curiosity"
+   ],
+   "retention_techniques": [
+    "exception creates an open question",
+    "comment question in description"
+   ],
+   "why_it_works": "Hypothesis: 22.9x median; the exception framing makes the narrator special and raises a question in one line.",
+   "adaptation_idea": "Use 'rule + the one person it doesn't work on' as a second twist in our world-rule story."
   },
   {
    "platform": "youtube",
@@ -416,7 +439,17 @@
     ],
     "duration": "PT2M51S"
    },
-   "rank": 14
+   "rank": 14,
+   "hook_structure": "Confession of a misdirected text with high stakes ('cheating') in title",
+   "emotional_triggers": [
+    "secondhand embarrassment",
+    "humour"
+   ],
+   "retention_techniques": [
+    "misunderstanding escalates across two couples"
+   ],
+   "why_it_works": "Hypothesis: 25.5x a tiny median (143), so weak evidence; wrong-recipient premises are a staple.",
+   "adaptation_idea": "Structure only: a message that lands with the wrong person; not used today (we did group-chat premises recently)."
   },
   {
    "platform": "youtube",
@@ -462,7 +495,17 @@
     "tags": [],
     "duration": "PT57S"
    },
-   "rank": 16
+   "rank": 16,
+   "hook_structure": "Superpower-style rule stated in title (every yawn makes everyone sleep), then a high-stakes event (surprise party)",
+   "emotional_triggers": [
+    "absurdity",
+    "anticipation"
+   ],
+   "retention_techniques": [
+    "setup of rule then a social event where it backfires"
+   ],
+   "why_it_works": "Hypothesis: 9.4x median; rule + family event = guaranteed collision viewers can predict and wait for.",
+   "adaptation_idea": "Put our rule into a social setting (date, family dinner) where it backfires publicly."
   },
   {
    "platform": "youtube",
@@ -497,7 +540,18 @@
     ],
     "duration": "PT44S"
    },
-   "rank": 17
+   "rank": 17,
+   "hook_structure": "True-story object hook: a cheat sheet hidden in a sock at a World Cup",
+   "emotional_triggers": [
+    "curiosity",
+    "is-it-cheating debate"
+   ],
+   "retention_techniques": [
+    "concrete object",
+    "named stakes (World Cup quarter-final)"
+   ],
+   "why_it_works": "Hypothesis: 9x median; a physical secret object in a famous moment invites 'was that allowed?' comments.",
+   "adaptation_idea": "True story told as a who's-right debate with a money counter; we verified the facts ourselves (FIFA, DFB, wire report)."
   },
   {
    "platform": "youtube",
@@ -870,7 +924,17 @@
     "tags": [],
     "duration": "PT44S"
    },
-   "rank": 28
+   "rank": 28,
+   "hook_structure": "Relatable trigger (mom uses full name) -> over-confession twist",
+   "emotional_triggers": [
+    "relatability",
+    "nervous humour"
+   ],
+   "retention_techniques": [
+    "confession that gets worse"
+   ],
+   "why_it_works": "Hypothesis: 10x median; universal childhood moment plus a backfire.",
+   "adaptation_idea": "'Confession that gets worse' structure for a funny confession."
   },
   {
    "platform": "youtube",
@@ -2565,7 +2629,17 @@
     "tags": [],
     "duration": "PT2M32S"
    },
-   "rank": 84
+   "rank": 84,
+   "hook_structure": "Holiday family conflict object (fake house key) + 'who ruined Christmas?'",
+   "emotional_triggers": [
+    "in-law conflict",
+    "justice"
+   ],
+   "retention_techniques": [
+    "who's-right ending in description"
+   ],
+   "why_it_works": "Hypothesis: 8x a small median (177); in-law boundary fights peak before Christmas (matches Reddit AITA coverage this week).",
+   "adaptation_idea": "Holiday boundary premise with a counter and a who's-right ending, our own story."
   },
   {
    "platform": "youtube",
@@ -3154,7 +3228,17 @@
     ],
     "duration": "PT50S"
    },
-   "rank": 104
+   "rank": 104,
+   "hook_structure": "Kid exposes parent with a 'science' experiment",
+   "emotional_triggers": [
+    "humour",
+    "justice"
+   ],
+   "retention_techniques": [
+    "NTA/YTA comment prompt"
+   ],
+   "why_it_works": "Outlier ratio is not meaningful here: creator median is 1 view (new channel). Engagement 1.65%.",
+   "adaptation_idea": "None today; noted as an AITA-style comment prompt."
   },
   {
    "platform": "youtube",
@@ -4322,6 +4406,98 @@
     "duration": "PT22S"
    },
    "rank": 143
+  },
+  {
+   "platform": "reddit (via Daily Dot)",
+   "url": "https://dailydot.com/woman-says-son-in-law-sent-christmas-rules-with-three-hour-visit-limit",
+   "creator": "r/AmItheAsshole poster (unverified)",
+   "title": "Son-in-law sends 'Rules for Christmas' with a 3-hour visit limit",
+   "published_at": "2026-12-13",
+   "views": null,
+   "likes": 1400,
+   "comments": 1200,
+   "evidence_level": "text read (secondhand article)",
+   "category": "internet drama",
+   "hook_structure": "A written list of rules sent to the family chat",
+   "emotional_triggers": [
+    "boundary outrage",
+    "family conflict"
+   ],
+   "retention_techniques": [
+    "the list itself is the escalation"
+   ],
+   "why_it_works": "Hypothesis: >1,400 upvotes and >1,200 comments (per Daily Dot, Dec 14); a rules list is concrete and easy to argue about.",
+   "adaptation_idea": "A rules list with a counter (rule 1..14), our own relationship-drama premise and twist."
+  },
+  {
+   "platform": "reddit (via Daily Dot)",
+   "url": "https://dailydot.com/woman-cancels-christmas-after-her-mom-offered-her-spare-bedrooms-to-five-relatives-without-asking",
+   "creator": "r/AmITheJerk poster (unverified)",
+   "title": "Woman cancels Christmas after mom offers her spare rooms to 5 relatives",
+   "published_at": "2026-12-06",
+   "views": null,
+   "likes": 1300,
+   "comments": 283,
+   "evidence_level": "text read (secondhand article)",
+   "category": "who's right",
+   "hook_structure": "Decision made without asking -> retaliation",
+   "emotional_triggers": [
+    "boundaries",
+    "justice"
+   ],
+   "retention_techniques": [
+    "who's-right ending"
+   ],
+   "why_it_works": "Hypothesis: 1,300 upvotes; holiday hosting boundaries are peak-season topics.",
+   "adaptation_idea": "Holiday boundary + 'who's wrong' ending."
+  },
+  {
+   "platform": "tiktok/instagram (via Virlo)",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": "many",
+   "title": "'In this town everybody goes out partying except me' trend",
+   "published_at": "2026-10-27",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "evidence_level": "metadata only (secondhand trend tracker)",
+   "category": "unexpected twist",
+   "hook_structure": "'In this town...' world rule",
+   "emotional_triggers": [
+    "absurdity",
+    "relatability"
+   ],
+   "retention_techniques": [
+    "rule + exception"
+   ],
+   "why_it_works": "Virlo counts 1,771 videos using it in Dec 2026 (stage: fading); the 'In this town' frame is still producing YouTube outliers today (46x).",
+   "adaptation_idea": "Write our own world rule; flip it at the end."
+  },
+  {
+   "platform": "news (ScienceAlert)",
+   "url": "https://www.sciencealert.com/man-keeps-a-rock-for-years-hoping-its-gold-it-turned-out-to-be-even-more-valuable",
+   "creator": "ScienceAlert",
+   "title": "Man keeps a rock for years hoping it's gold; it's a meteorite",
+   "published_at": "2026-11-27",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "evidence_level": "text read",
+   "category": "unbelievable true story",
+   "hook_structure": "Expectation (gold) -> years of failed attempts -> better reveal",
+   "emotional_triggers": [
+    "curiosity",
+    "what would you do"
+   ],
+   "retention_techniques": [
+    "escalating failed attempts",
+    "reveal bigger than the goal"
+   ],
+   "why_it_works": "Hypothesis: story resurfaced in late Nov 2026 (ScienceAlert Nov 27, Business Today Nov 30), so it is circulating again.",
+   "adaptation_idea": "True story with a tools counter and a 'what would you do' ending; facts cross-checked with Museums Victoria, sci.news, IFLScience."
   }
+ ],
+ "notes": [
+  "Writer 2026-12-16: research workflow cron had not run by 5:33; dispatched manually at 10:34 UTC. Reddit failed (403). TikTok/IG/X covered via web search (Virlo trends page, SocialPilot, mean.ceo, Daily Dot), secondhand."
  ]
 }

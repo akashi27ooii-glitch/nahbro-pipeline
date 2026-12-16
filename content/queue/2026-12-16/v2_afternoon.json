@@ -1,0 +1,476 @@
+{
+ "concept": "christmas-rules-list",
+ "viral_score": 81.8,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "structure": "statement cold open (14 rules) -> reading rules with a counter -> absurd rule 7 -> quiet beat -> rule 14 reveal (fake engagement) -> her reason -> meet the dad, both lies collide -> ring box -> second twist: she planned it, rule 15 -> run or say yes?",
+ "hook_style": "statement",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "My girlfriend sent me 14 rules for meeting her family at Christmas",
+ "caption": "Rule 14 was the problem. Then her dad handed me something. Run or say yes? (Fictional story)",
+ "hashtags": "#storytime #relationships #girlfriend #christmas #plottwist #fyp",
+ "sources": [],
+ "highlight": [
+  "FOURTEEN",
+  "RULES",
+  "DOCTOR",
+  "PHONES",
+  "ENGAGEMENT",
+  "ENGAGED",
+  "THEY",
+  "RING",
+  "FIFTEEN",
+  "YES"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "gramps": "bully"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "My girlfriend sent me fourteen rules for meeting her family at Christmas.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Mia",
+     "text": "RULES FOR CHRISTMAS (all 14, read them)"
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.7
+    },
+    "big": "14 RULES",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Rule one: don't sit in Dad's chair. Rule two: love the casserole.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "RULE 2",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Rule seven: if Grandma asks, you're a doctor.",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "big": "RULE 7",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "I sell phones at the mall!",
+   "speaker": "kai",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I sell PHONES."
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "Weird, but fine. Then, rule fourteen...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "RULE 14",
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Don't mention the engagement.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Mia",
+     "text": "14. Do NOT mention the engagement"
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "camera": "punch",
+    "flags": 1,
+    "dez": null
+   }
+  },
+  {
+   "text": "Babe. We're not engaged.",
+   "speaker": "kai",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "bubble": {
+     "who": 0,
+     "text": "We're NOT engaged."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "I know. They don't.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I know. THEY don't."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "flags": 2,
+    "dez": null
+   }
+  },
+  {
+   "text": "Mom kept setting me up with her dentist. I panicked.",
+   "speaker": "mia",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Christmas Eve. Her dad opens the door... and doesn't say hi.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🎄",
+      0.5,
+      0.6,
+      240
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "So. You're the doctor.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "So. You're the DOCTOR."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "flags": 3,
+    "dez": null
+   }
+  },
+  {
+   "text": "Bro. Rule seven and rule fourteen in one sentence.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "big": "2 RULES",
+    "dez": null
+   }
+  },
+  {
+   "text": "After dinner, he hands me... a ring box.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "💍",
+      0.5,
+      0.55,
+      220
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "It was her grandma's. She picked it out last year.",
+   "speaker": "gramps",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "She picked it LAST YEAR."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Last year? We'd been dating for two months!",
+   "speaker": "kai",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "jump",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then Mia leans in the doorway.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Rule fifteen: say yes.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Rule 15: say YES."
+    },
+    "big": "RULE 15",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "So... do I run, or say yes?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "RUN OR SAY YES?",
+    "dez": null
+   }
+  }
+ ]
+}

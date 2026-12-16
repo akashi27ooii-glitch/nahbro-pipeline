@@ -1,0 +1,432 @@
+{
+ "concept": "meteorite-not-gold",
+ "viral_score": 69.1,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "unbelievable true story",
+ "structure": "question cold open -> discovery with a weight counter -> failed attempts escalate (acid, sledgehammer) -> years in the shed -> museum -> reveal: meteorite -> age and rarity -> second twist: the museum opened it with one diamond-saw slice -> what would you do?",
+ "hook_style": "question",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "He spent years trying to crack a 'gold nugget.' It was a meteorite",
+ "caption": "Found in 2015 near Maryborough, Australia. Would you have kept smashing it? (True story, cast are stand-ins)",
+ "hashtags": "#truestory #meteorite #space #gold #storytime #fyp",
+ "sources": [
+  "https://www.sciencealert.com/man-keeps-a-rock-for-years-hoping-its-gold-it-turned-out-to-be-even-more-valuable",
+  "https://www.sci.news/space/maryborough-meteorite-07443.html",
+  "https://www.iflscience.com/environment/australian-gold-digger-finds-giant-nugget-turns-out-meteorite/",
+  "https://museumsvictoria.com.au/article/victorian-meteorites/"
+ ],
+ "highlight": [
+  "GOLD",
+  "SEVENTEEN",
+  "ACID",
+  "SLEDGEHAMMER",
+  "METEORITE",
+  "BILLION",
+  "SEVENTEEN",
+  "DIAMOND",
+  "SMASHING"
+ ],
+ "roles": {
+  "jay": "best_friend"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "What if the gold nugget you've been smashing for years... isn't gold?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.75
+    },
+    "emoji": [
+     [
+      "🪨",
+      0.8,
+      0.3,
+      260
+     ]
+    ],
+    "big": "GOLD?",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Twenty fifteen. A gold prospector in Australia sweeps a park with a metal detector.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "2015",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Beep. Under the dirt... a really heavy rock.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🪨",
+      0.2,
+      0.6,
+      300
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Seventeen kilos!",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "desert",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.3
+    },
+    "big": "17 KG",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "He's sure there's gold inside. Time to crack it open.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🪨",
+      0.2,
+      0.6,
+      280
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "He tries acid. Nothing.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🧪",
+      0.8,
+      0.3,
+      240
+     ]
+    ],
+    "big": "ACID",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "He swings a sledgehammer. Not even a crack!",
+   "speaker": "narrator",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_angry",
+     "at": 0.5
+    },
+    "emoji": [
+     [
+      "🔨",
+      0.8,
+      0.3,
+      280
+     ]
+    ],
+    "big": "SLEDGEHAMMER",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Bro was losing a fight to a rock.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Losing to a ROCK."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "For years, it just sits in his shed.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Finally, he takes it to the Melbourne Museum.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "And the geologists tell him... it's not from Earth.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "It's a meteorite!",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kai_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.3
+    },
+    "emoji": [
+     [
+      "☄️",
+      0.5,
+      0.12,
+      260
+     ]
+    ],
+    "big": "METEORITE",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "About four point six billion years old.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "space",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "4.6 BILLION YRS",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "One of only about seventeen meteorites ever recorded in his state.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "space",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "17",
+    "camera": "push",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Bro tried to melt a piece of space.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "He tried to MELT space."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "What finally cut it open? The museum's diamond saw. One slice.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "1 SLICE",
+    "camera": "punch",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Be honest... keep smashing, or museum on day one?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Smash or museum?"
+    },
+    "stamp": "SMASH OR MUSEUM?",
+    "dez": null
+   }
+  }
+ ]
+}

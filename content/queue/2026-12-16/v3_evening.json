@@ -1,0 +1,484 @@
+{
+ "concept": "im-fine-snow",
+ "viral_score": 79.2,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "unexpected twist",
+ "structure": "question cold open (world rule) -> rule demo, small lie vs big lie -> late to anniversary dinner -> 'I'm fine' = snow -> 'totally fine' = blizzard -> apology clears the sky -> quiet beat -> waiter asks 'how was everything?' -> second twist: we both say 'great' -> avalanche -> what's your lie?",
+ "hook_style": "question",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "In this town, it snows on you every time you say 'I'm fine'",
+ "caption": "Then the waiter asked how everything was. What's the lie that would bury you? (Fictional story)",
+ "hashtags": "#inthistown #storytime #animation #relationships #plottwist #fyp",
+ "sources": [],
+ "highlight": [
+  "SNOWED",
+  "FINE",
+  "BLIZZARD",
+  "FORTY",
+  "MAD",
+  "SHOVELING",
+  "SORRY",
+  "GREAT",
+  "AVALANCHE",
+  "BURY"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "jay": "best_friend"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "What if it snowed on you every time you said, \"I'm fine\"?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.7
+    },
+    "emoji": [
+     [
+      "❄️",
+      0.8,
+      0.14,
+      240
+     ]
+    ],
+    "big": "I'M FINE",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "In this town, it does. Small lie, small flurry.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🌨️",
+      0.8,
+      0.14,
+      220
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Big lie... blizzard.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.5
+    },
+    "motion": "shiver",
+    "emoji": [
+     [
+      "❄️",
+      0.2,
+      0.3,
+      300
+     ],
+     [
+      "❄️",
+      0.8,
+      0.2,
+      260
+     ]
+    ],
+    "camera": "shake",
+    "big": "BLIZZARD",
+    "dez": null
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "So last night, I'm forty minutes late to our anniversary dinner.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "40 MIN LATE",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "You mad?",
+   "speaker": "kai",
+   "emotion": "scared",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "You mad?"
+    },
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "No. I'm fine.",
+   "speaker": "mia",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "No. I'm FINE."
+    },
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Snow. On her head. Inside the restaurant.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "mia_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "❄️",
+      0.5,
+      0.12,
+      240
+     ]
+    ],
+    "camera": "push",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "I'm totally fine!",
+   "speaker": "mia",
+   "emotion": "angry",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I'm TOTALLY fine!"
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "motion": "shiver",
+    "emoji": [
+     [
+      "🌨️",
+      0.5,
+      0.15,
+      320
+     ]
+    ],
+    "big": "BLIZZARD",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Bro. The waiter is shoveling a path to our table.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "❄️",
+      0.2,
+      0.6,
+      280
+     ]
+    ],
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Okay, I forgot! I'm sorry!",
+   "speaker": "kai",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I'm SORRY!"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "And just like that... the snow stops. Sky clears.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Then the waiter walks over.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "How was everything?",
+   "speaker": "jay",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "How was everything?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "It was great!",
+   "speaker": "kai",
+   "emotion": "excited",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "It was GREAT!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "The food was terrible...",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "smug"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Avalanche. Whole restaurant. Buried.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🏔️",
+      0.5,
+      0.15,
+      360
+     ]
+    ],
+    "big": "AVALANCHE",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "So what's the one \"I'm fine\" that would bury you?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHAT'S YOUR LIE?",
+    "dez": null
+   }
+  }
+ ]
+}
