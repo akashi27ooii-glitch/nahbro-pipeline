@@ -93,7 +93,19 @@
     "tags": [],
     "duration": "PT1M30S"
    },
-   "rank": 3
+   "rank": 3,
+   "hook_structure": "'AITA for...' question title naming a family betrayal (parents lied about a birthday)",
+   "emotional_triggers": [
+    "injustice",
+    "curiosity",
+    "judgement"
+   ],
+   "retention_techniques": [
+    "reader waits for the verdict",
+    "Reddit framing promises a real dilemma"
+   ],
+   "why_it_works": "Hypothesis: 39x channel median (metadata only). AITA framing turns any story into a verdict the viewer wants to give in comments.",
+   "adaptation_idea": "Frame our debate stories as 'who's wrong here' with a concrete detail in the title; end on a forced choice."
   },
   {
    "platform": "youtube",
@@ -168,7 +180,19 @@
     ],
     "duration": "PT1M5S"
    },
-   "rank": 5
+   "rank": 5,
+   "hook_structure": "Contradiction title: 'Every win was clean. He was cheating.'",
+   "emotional_triggers": [
+    "curiosity",
+    "outrage",
+    "admiration for a trick"
+   ],
+   "retention_techniques": [
+    "hidden-trick reveal held back",
+    "'would you have spotted it?' prompt"
+   ],
+   "why_it_works": "Hypothesis: 59x a tiny channel median; a two-sentence contradiction title creates an open question in under 2 seconds.",
+   "adaptation_idea": "Two-clause contradiction hooks ('X was clean. He was cheating.') for twist stories."
   },
   {
    "platform": "youtube",
@@ -255,7 +279,18 @@
     "tags": [],
     "duration": "PT31S"
    },
-   "rank": 8
+   "rank": 8,
+   "hook_structure": "World rule + personal exception: 'In this town, parents can hear your thoughts. Except mine.'",
+   "emotional_triggers": [
+    "relatability (teen vs parents)",
+    "humour"
+   ],
+   "retention_techniques": [
+    "series continuation (item 14 is part 2)",
+    "comment question about the rule"
+   ],
+   "why_it_works": "Hypothesis: 24x median; the 'except me' exception gives the world rule a protagonist problem. Two parts both outlying suggests a mini-series (lore) effect.",
+   "adaptation_idea": "World-rule story where the hero is the one exception; consider a recurring rule we can return to."
   },
   {
    "platform": "youtube",
@@ -290,7 +325,19 @@
     ],
     "duration": "PT44S"
    },
-   "rank": 9
+   "rank": 9,
+   "hook_structure": "True sports story led by the physical object (cheat sheet in a sock)",
+   "emotional_triggers": [
+    "surprise",
+    "nostalgia",
+    "cleverness"
+   ],
+   "retention_techniques": [
+    "kick-by-kick countdown",
+    "reveal of a name on the list"
+   ],
+   "why_it_works": "Hypothesis: 22x median; a tangible prop as the hook makes a history story visual.",
+   "adaptation_idea": "Lead true stories with the physical object at the centre (here: a hard drive in a bin bag)."
   },
   {
    "platform": "youtube",
@@ -412,7 +459,18 @@
     "tags": [],
     "duration": "PT27S"
    },
-   "rank": 13
+   "rank": 13,
+   "hook_structure": "'In this town' world rule with a mechanic (walking backwards rewinds time)",
+   "emotional_triggers": [
+    "wish fulfilment",
+    "humour"
+   ],
+   "retention_techniques": [
+    "small fixes escalate to bigger ones",
+    "'what would YOU rewind?' comment ask"
+   ],
+   "why_it_works": "Hypothesis: 19x median at 27 s; short world-rule stories with a 'what would you do' ending still outlie, though Virlo marks the TikTok 'In this town' meme as fading.",
+   "adaptation_idea": "Keep the world-rule format but make the rule a usable power with a cost; end with 'what would you use it on?'"
   },
   {
    "platform": "youtube",
@@ -435,7 +493,17 @@
     "tags": [],
     "duration": "PT1M18S"
    },
-   "rank": 14
+   "rank": 14,
+   "hook_structure": "Image-first true story: a teen planting bamboo next to dead snakes; 'everyone called him crazy'",
+   "emotional_triggers": [
+    "underdog",
+    "awe"
+   ],
+   "retention_techniques": [
+    "mockery then vindication arc"
+   ],
+   "why_it_works": "Hypothesis: 17x median, high engagement (4.2%); 'everyone laughed, then...' arc gives true stories a payoff.",
+   "adaptation_idea": "True story told as 'everyone said no / laughed' -> stubborn person -> outcome; let viewers judge."
   },
   {
    "platform": "youtube",
@@ -517,7 +585,18 @@
     ],
     "duration": "PT1M7S"
    },
-   "rank": 17
+   "rank": 17,
+   "hook_structure": "'The tiny boat the whole navy couldn't catch' - underdog superlative",
+   "emotional_triggers": [
+    "underdog",
+    "surprise"
+   ],
+   "retention_techniques": [
+    "'they laughed, they were right at first' fake-out",
+    "public showdown at the end"
+   ],
+   "why_it_works": "Hypothesis: 14x median, 3.2% engagement; true underdog stories with a showdown beat flat facts on our own channel too.",
+   "adaptation_idea": "Structure true stories around one person vs an institution with a showdown moment."
   },
   {
    "platform": "youtube",
@@ -618,7 +697,18 @@
     ],
     "duration": "PT2M21S"
    },
-   "rank": 20
+   "rank": 20,
+   "hook_structure": "Small injustice anyone can check: 'bag says ten candies, every bag has nine'",
+   "emotional_triggers": [
+    "injustice",
+    "curiosity"
+   ],
+   "retention_techniques": [
+    "investigation (sneaking into the back room)",
+    "promise of a payoff 'watch till the end'"
+   ],
+   "why_it_works": "Hypothesis: 13x median; a countable, petty injustice is instantly relatable and sets up an investigation.",
+   "adaptation_idea": "Petty countable injustice as the opening of a funny-situation story (receipts, missing items)."
   },
   {
    "platform": "youtube",
@@ -4409,6 +4499,68 @@
     "duration": "PT28S"
    },
    "rank": 146
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": "various (Virlo trend tracker)",
+   "title": "'In this town everybody goes out partying except me' trend",
+   "views": null,
+   "evidence_level": "metadata only",
+   "source_note": "secondhand: Virlo trend page, 1,793 videos / 1,567 creators, first seen Oct 27 2026, stage Fading as of Dec 17",
+   "hook_structure": "'In this town everybody X except me' template",
+   "emotional_triggers": [
+    "relatability",
+    "self-deprecation"
+   ],
+   "retention_techniques": [
+    "template recognition",
+    "personal exception"
+   ],
+   "why_it_works": "Hypothesis: a familiar template plus a personal twist; now fading on TikTok per Virlo, so expect diminishing novelty.",
+   "adaptation_idea": "Use world-rule hooks sparingly; vary the opener away from 'In this town' (e.g. 'Where I live...', 'Everyone gets...')."
+  },
+  {
+   "platform": "reddit",
+   "url": "https://dailydot.com/woman-says-son-in-law-sent-christmas-rules-with-three-hour-visit-limit",
+   "creator": "r/AITA via Daily Dot",
+   "title": "Son-in-law posts 'Rules for Christmas: 3 hours' in family group chat",
+   "views": null,
+   "comments": 1200,
+   "evidence_level": "text read",
+   "source_note": "secondhand: Daily Dot Dec 14 2026; 1,400+ upvotes, 1,200+ comments at publication; Daily Dot could not verify",
+   "hook_structure": "A rule posted in a group chat that splits the family",
+   "emotional_triggers": [
+    "outrage",
+    "family conflict",
+    "judgement"
+   ],
+   "retention_techniques": [
+    "group chat screenshot",
+    "split verdict in comments"
+   ],
+   "why_it_works": "Hypothesis: a holiday 'rules' message is relatable and everyone has a side; comment counts show strong debate.",
+   "adaptation_idea": "Our own fictional holiday group-chat rule that splits a family; end on who's right (structure only, different characters and details)."
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tubefilter.com/2026/12/10/tiktok-next-2027-predictions-discovery-lore-drops/",
+   "creator": "TikTok Next report via Tubefilter",
+   "title": "TikTok predicts 'lore drops' and multi-video microdrama sagas for 2027",
+   "views": null,
+   "evidence_level": "text read",
+   "source_note": "secondhand: TikTok's brand trend report, no creator metrics",
+   "hook_structure": "n/a (format trend)",
+   "emotional_triggers": [
+    "continuity",
+    "investment in characters"
+   ],
+   "retention_techniques": [
+    "multi-part sagas",
+    "recurring characters"
+   ],
+   "why_it_works": "Hypothesis: platform says it wants serialized stories; matches Cubble Tales part-2 outliers in today's YouTube data.",
+   "adaptation_idea": "Recurring cast (Kai/Mia) with callbacks between videos; consider a 2-part story later."
   }
  ]
 }

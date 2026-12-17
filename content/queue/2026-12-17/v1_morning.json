@@ -1,0 +1,323 @@
+{
+ "concept": "bitcoin-landfill-who-right",
+ "viral_score": 72.0,
+ "label": "TRUE STORY",
+ "category": "who's right",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "structure": "object cold open (8,000 bitcoin in the trash) -> how it happened -> money counter -> deal offered, city says no -> lawsuit and loss -> second turn: he tries to buy the dump -> who's right?",
+ "hook_style": "statement",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "He threw 8,000 bitcoin in the trash. The city won't let him dig.",
+ "caption": "True story: a hard drive, a landfill in Wales and a fortune. His money or the city's trash? Who's right?",
+ "hashtags": "#truestory #bitcoin #crypto #storytime #whosright #shorts",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bitcoin_buried_in_Newport_landfill",
+  "https://www.tomshardware.com/tech-industry/cryptocurrency/high-court-ruling-ends-mans-hopes-of-recovering-usd750m-bitcoin-hard-drive-from-a-welsh-landfill-hard-drive-storing-8-000-bitcoins-was-lost-over-10-years-ago",
+  "https://www.theblock.co/post/365551/uk-man-denies-giving-up-lost-bitcoin",
+  "https://www.ctvnews.ca/world/article/man-who-lost-us800-million-bitcoin-in-landfill-wants-to-buy-the-garbage-dump/"
+ ],
+ "highlight": [
+  "EIGHT",
+  "THOUSAND",
+  "BITCOIN",
+  "TRASH",
+  "MILLION",
+  "NO",
+  "SUED",
+  "OUT",
+  "BUY",
+  "DUMP",
+  "RIGHT"
+ ],
+ "roles": {
+  "kai": "main"
+ },
+ "sentences": [
+  {
+   "text": "This guy threw eight thousand bitcoin in the trash.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "big": "8,000 BTC",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Twenty thirteen. He bins the wrong hard drive, and it ends up at the city dump in Wales.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🗑️",
+      0.8,
+      0.6,
+      260
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Bro, he mined those coins himself, back in two thousand nine.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "big": "2009",
+    "dez": null
+   }
+  },
+  {
+   "text": "By early twenty twenty five, that one drive was worth about...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Seven hundred fifty million dollars.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "$750,000,000",
+    "motion": "jump",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "So he asks the city to let him dig, and offers them a cut.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🤝",
+      0.5,
+      0.6,
+      220
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "The city says no.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "camera": "punch",
+    "big": "NO",
+    "dez": null
+   }
+  },
+  {
+   "text": "So he sues them, for around six hundred million dollars.",
+   "speaker": "narrator",
+   "emotion": "angry",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "$600,000,000",
+    "camera": "shake",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "And in January twenty twenty five, a judge throws the whole case out.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.7
+    },
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "Game over? Nah. He comes back with a new plan...",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "smug"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Then he offers to buy the dump itself.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "BUY THE DUMP",
+    "camera": "punch",
+    "emoji": [
+     [
+      "💰",
+      0.8,
+      0.2,
+      240
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "This man is negotiating with garbage.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "So who's right: his fortune, or the city's trash?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "HIS OR THE CITY'S?",
+    "dez": null
+   }
+  }
+ ],
+ "voice": ""
+}

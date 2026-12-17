@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-17",
+ "concepts": [
+  {
+   "slug": "bitcoin-landfill-who-right",
+   "label": "TRUE STORY",
+   "category": "who's right",
+   "logline": "A Welsh man binned a hard drive holding 8,000 bitcoin in 2013; he offered the council a cut to dig up the landfill, they refused, he sued for hundreds of millions and lost. Who's right?",
+   "hook": "This guy threw eight thousand bitcoin in the trash, and the city won't let him dig it out.",
+   "inspired_by": [
+    "research 2026-12-17 Orsaki Lehmann cheat sheet (22x median): lead a true story with the physical object",
+    "research 2026-12-17 whatifexplained tiny boat (14x): one person vs an institution with a showdown",
+    "SPEC lesson 2026-12-14: true story as who's-right debate with cast stand-in and money counter"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 7,
+    "relatability": 7,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 9,
+    "visual": 7,
+    "audience": 6
+   },
+   "why": "Huge money counter and a genuine two-sided debate (his fortune vs environmental risk); widely covered so originality 6; true stories underperform for us so audience 6.",
+   "viral_score": 72.0,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "christmas-truce-1914",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "Christmas 1914: soldiers on both sides stop fighting, sing, swap gifts and play football in no man's land.",
+   "hook": "On Christmas Eve, the enemy started singing.",
+   "inspired_by": [
+    "research 2026-12-17 'The boy who planted trees' (17x): image-first true story arc"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 8,
+    "curiosity": 6,
+    "relatability": 5,
+    "originality": 4,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 5,
+    "visual": 6,
+    "audience": 5
+   },
+   "why": "Moving and seasonal but extremely well known; weak comment pull, no debate.",
+   "viral_score": 59.8,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?",
+    "originality 4/10: Fresh angle vs the last 30 days of ours and what's saturated in research.",
+    "comments 5/10: Does it make people pick a side, confess, or correct it?",
+    "audience 5/10: Fit with our audience and what our own data says is working."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "breakup-betting-pool",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "At his girlfriend's family Christmas, the guy finds a guestbook where every relative bets on when they'll break up; last year's page has a different guy with his name, and his girlfriend's own bet is January 2nd.",
+   "hook": "Would you stay if your girlfriend's whole family was betting on when you'd break up?",
+   "inspired_by": [
+    "Daily Dot Dec 14 2026 r/AITA Christmas rules group chat (1,200+ comments): a family rule that splits everyone (structure only, different premise)",
+    "research 2026-12-17 'Every win was clean. He was cheating.' (59x): contradiction reveal",
+    "own data: relationship drama +0.52 over 9"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 8,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 8,
+    "audience": 9
+   },
+   "why": "Betting pool gives a ticking money counter, two twists (same-name ex, her own bet) and a villain debate ending; our best category.",
+   "viral_score": 82.0,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "grandpa-same-twenty",
+   "label": "FICTION",
+   "category": "funny situation",
+   "logline": "Grandpa gives the same twenty dollar bill every Christmas; the grandson marks it, finds initials going back to 1989, finally spends it at a gas station, and gets it back next Christmas because Grandpa owns the gas station.",
+   "hook": "My grandpa has given me the same twenty dollar bill for eleven Christmases.",
+   "inspired_by": [
+    "research 2026-12-17 Bloxbery candy shop (13x): a small countable injustice -> investigation",
+    "research 2026-12-17 Cubble Tales (24x, part 2 also outlying): family relatability"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 8,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 7,
+    "audience": 7
+   },
+   "why": "Relatable family gift joke with an investigation, a 1989 reveal and a final punchline; 'genius or scam' ending.",
+   "viral_score": 74.3,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "three-hour-christmas-rule",
+   "label": "INTERNET STORY",
+   "category": "who's right",
+   "logline": "A son-in-law posts 'Christmas visits: 3 hours max' in the family chat after his mother-in-law planned the whole day.",
+   "hook": "My son-in-law just put a time limit on Christmas.",
+   "inspired_by": [
+    "Daily Dot Dec 14 2026 r/AITA post (retold premise, details changed)"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 7,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 4,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 9,
+    "visual": 5,
+    "audience": 6
+   },
+   "why": "Great debate but we ran a Christmas rules list yesterday and the retelling has little visual turn.",
+   "viral_score": 67.3,
+   "weaknesses": [
+    "originality 4/10: Fresh angle vs the last 30 days of ours and what's saturated in research.",
+    "visual 5/10: Can our cast/props show it with movement, reactions, punchlines?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "rigged-secret-santa-office",
+   "label": "FICTION",
+   "category": "funny situation",
+   "logline": "The boss wins the best Secret Santa gift every year; an intern counts the slips in the hat and every one says the boss's name.",
+   "hook": "Our boss has won the office Secret Santa six years in a row.",
+   "inspired_by": [
+    "research 2026-12-17 Bloxbery candy shop: countable injustice"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 7,
+    "originality": 5,
+    "retention": 6,
+    "shareability": 6,
+    "comments": 6,
+    "visual": 6,
+    "audience": 6
+   },
+   "why": "Solid but we already did a Secret Santa story (Dec 5) and the twist is guessable.",
+   "viral_score": 62.9,
+   "weaknesses": [
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "backwards-wish-world",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "Where I live, everyone gets one Christmas wish, but it comes true for the person you like least.",
+   "hook": "Where I live, every Christmas wish comes true for the person you hate most.",
+   "inspired_by": [
+    "research 2026-12-17 VYROXI 'walking backwards rewinds time' (19x): rule with a cost",
+    "Virlo Dec 2026: 'In this town' TikTok template fading, so vary the opener"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 5,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 6,
+    "comments": 6,
+    "visual": 7,
+    "audience": 7
+   },
+   "why": "World-rule format works for us but we've run it at 20:30 four days straight; rest it today.",
+   "viral_score": 64.6,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.186,
+  "emotion": 1.131,
+  "curiosity": 1.198,
+  "relatability": 1.282,
+  "originality": 0.732,
+  "retention": 0.829,
+  "shareability": 1.018,
+  "comments": 1.163,
+  "visual": 0.649,
+  "audience": 0.805
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "concept": "grandpa-same-twenty",
+ "viral_score": 74.3,
+ "label": "FICTION",
+ "category": "funny situation",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "structure": "statement hook (same bill, 11 years) -> proof (initials) -> cousin gets it -> investigation under the lamp -> 1989 reveal -> Grandpa's rule -> hero spends it -> quiet beat -> bill comes back -> second twist: he owns the gas station -> genius or scam?",
+ "hook_style": "statement",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "My grandpa has given me the same $20 bill for 11 Christmases",
+ "caption": "I wrote my initials on it to prove it. Then I spent it. Genius or scam? (Fictional story)",
+ "hashtags": "#storytime #grandpa #christmas #family #plottwist #funny",
+ "sources": [],
+ "highlight": [
+  "SAME",
+  "TWENTY",
+  "ELEVEN",
+  "INITIALS",
+  "RECYCLING",
+  "1989",
+  "SPENDS",
+  "SPEND",
+  "SAME",
+  "OWN",
+  "GENIUS"
+ ],
+ "roles": {
+  "jay": "main",
+  "tash": "female_2",
+  "gramps": "best_friend"
+ },
+ "sentences": [
+  {
+   "text": "My grandpa has given me the same twenty dollar bill for eleven Christmases.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "11 YEARS",
+    "camera": "punch",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "I know, because last year I wrote my initials on it.",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "💵",
+      0.8,
+      0.55,
+      240
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "This Christmas, Grandpa hands my cousin Tash her card...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "tash_bestie",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Why does my twenty say J R?",
+   "speaker": "tash",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "tash_bestie",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Why does it say J.R.?"
+    },
+    "swap": {
+     "index": 1,
+     "to": "jay_shocked",
+     "at": 0.6
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "He's recycling it!",
+   "speaker": "jay",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "He's RECYCLING it!"
+    },
+    "motion": "jump",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "So we hold the bill up under the lamp.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "💡",
+      0.5,
+      0.15,
+      200
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Initials everywhere. My dad's... from nineteen eighty nine.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.7
+    },
+    "big": "1989",
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Nobody ever spends it. That's the trick.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Nobody SPENDS it."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So on Boxing Day, I spend it. Gum and a slushie at the gas station.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "SPENT",
+    "motion": "slide_in",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Next Christmas, Grandpa hands me my card...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "It's the SAME bill!",
+   "speaker": "jay",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "It's the SAME bill!"
+    },
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.3
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Kid. I own the gas station.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I OWN the gas station."
+    },
+    "big": "12 YEARS",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Bro. One twenty, since nineteen eighty nine.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "So is Grandpa a genius, or the cheapest man alive?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "GENIUS OR SCAM?",
+    "dez": null
+   }
+  }
+ ],
+ "voice": ""
+}

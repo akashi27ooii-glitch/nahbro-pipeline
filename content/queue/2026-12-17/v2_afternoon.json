@@ -1,0 +1,386 @@
+{
+ "concept": "breakup-betting-pool",
+ "viral_score": 82.0,
+ "label": "FICTION",
+ "category": "relationship drama",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "structure": "question hook -> the guestbook and cash jar -> relatives' bets escalate with a money counter -> quiet beat: last year's page -> same-name ex -> her excuse -> her own bet -> he places a bet too -> who's the villain?",
+ "hook_style": "question",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "Would you stay if her family bet on when you'd break up?",
+ "caption": "There was a cash jar by the door. Then I found her slip. Who's the villain here? (Fictional story)",
+ "hashtags": "#storytime #relationships #girlfriend #christmas #plottwist #fyp",
+ "sources": [],
+ "highlight": [
+  "BETTING",
+  "BREAK",
+  "JAR",
+  "DATE",
+  "VALENTINE'S",
+  "LAST",
+  "KAI",
+  "JANUARY",
+  "SECOND",
+  "FIRST",
+  "VILLAIN"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "tash": "female_2",
+  "gramps": "bully"
+ },
+ "sentences": [
+  {
+   "text": "Would you stay if your girlfriend's whole family was betting on when you'd break up?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.75
+    },
+    "big": "THE BET",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Christmas at Mia's. By the door: a guestbook, and a jar full of cash.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "💵",
+      0.8,
+      0.55,
+      220
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Every name has a date next to it.",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "I got Valentine's Day!",
+   "speaker": "tash",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I got Valentine's!"
+    },
+    "big": "$20",
+    "dez": null
+   }
+  },
+  {
+   "text": "Too generous. New Year's, tops.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "New Year's, TOPS."
+    },
+    "big": "$140",
+    "flags": 1,
+    "dez": null
+   }
+  },
+  {
+   "text": "You're betting on US?",
+   "speaker": "kai",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "jump",
+    "camera": "shake",
+    "bubble": {
+     "who": 0,
+     "text": "You're betting on US?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Then I flip back a page... to last year.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Same jar. Different boyfriend. His name? Also Kai.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.8
+    },
+    "camera": "punch",
+    "big": "ALSO KAI",
+    "flags": 2,
+    "dez": null
+   }
+  },
+  {
+   "text": "It's a common name!",
+   "speaker": "mia",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "bubble": {
+     "who": 1,
+     "text": "It's a COMMON name!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Sure. Then I find her slip...",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "dez": "smug"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "January second!",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "JANUARY SECOND?"
+    },
+    "swap": {
+     "index": 1,
+     "to": "mia_shocked",
+     "at": 0.5
+    },
+    "big": "JAN 2",
+    "camera": "punch",
+    "flags": 3,
+    "dez": null
+   }
+  },
+  {
+   "text": "Babe, that's when the jar's biggest.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "The jar's BIGGEST then."
+    },
+    "big": "$300",
+    "dez": null
+   }
+  },
+  {
+   "text": "Bro, she's hedging her own relationship.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "So I put twenty in the jar too. January first.",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "$320",
+    "camera": "push",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "So... who's the real villain here?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO'S THE VILLAIN?",
+    "dez": null
+   }
+  }
+ ],
+ "voice": ""
+}
