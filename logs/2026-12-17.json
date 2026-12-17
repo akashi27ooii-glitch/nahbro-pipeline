@@ -1,33 +1,103 @@
 {
   "date": "2026-12-17",
-  "started": "2026-12-17T05:46:18.514263-05:00",
+  "started": "2026-12-17T05:49:09.790897-05:00",
   "videos": [
     {
       "file": "v1_morning.json",
       "title": "He threw 8,000 bitcoin in the trash. The city won't let him dig.",
       "voice": "cast: am_puck",
-      "status": "failed",
-      "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-17/2026-12-17_v1_morning.mp4",
+      "seconds": 44.4,
+      "preview": "logs/previews/2026-12-17_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-17/2026-12-17_v1_morning.mp4",
+      "scheduled_for": "2026-12-17T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "skipped": "rolling 24h limit",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "error": "not scheduled: youtube allows 2 posts per rolling 24h and moving it would be more than 4h late"
+        },
+        {
+          "ok": true,
+          "post_id": "6b23c22af2bd8d8bcf99e9b2",
+          "status": "scheduled",
+          "dueAt": "2026-12-17T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
     },
     {
       "file": "v2_afternoon.json",
       "title": "Would you stay if her family bet on when you'd break up?",
       "voice": "cast: af_bella, af_heart, am_fenrir, am_puck",
-      "status": "failed",
-      "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-17/2026-12-17_v2_afternoon.mp4",
+      "seconds": 41.6,
+      "preview": "logs/previews/2026-12-17_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-17/2026-12-17_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-17T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b23bf7335291c4fbebb64f5",
+          "status": "scheduled",
+          "dueAt": "2026-12-17T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b23bf73419d8358edeca58a",
+          "status": "scheduled",
+          "dueAt": "2026-12-17T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
     },
     {
       "file": "v3_evening.json",
       "title": "My grandpa has given me the same $20 bill for 11 Christmases",
       "voice": "cast: af_bella, am_michael, am_puck",
-      "status": "failed",
-      "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-17/2026-12-17_v3_evening.mp4",
+      "seconds": 44.6,
+      "preview": "logs/previews/2026-12-17_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-17/2026-12-17_v3_evening.mp4",
+      "scheduled_for": "2026-12-17T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "error": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "skipped": "daily limit"
+        },
+        {
+          "ok": true,
+          "post_id": "6b23c0d8918b6a14d146e9a3",
+          "status": "scheduled",
+          "dueAt": "2026-12-18T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
     }
   ],
-  "errors": [
-    "v2_afternoon.json: AttributeError: module 'torch.jit' has no attribute 'script'",
-    "v3_evening.json: AttributeError: module 'torch.jit' has no attribute 'script'",
-    "v1_morning.json: AttributeError: module 'torch.jit' has no attribute 'script'"
+  "errors": [],
+  "warnings": [
+    "v3_evening.json -> StoryTime Vault: daily post limit, not posted there",
+    "v1_morning.json -> StoryTime Vault: rolling 24h limit, not posted there"
   ],
-  "finished": "2026-12-17T05:46:29.317583-05:00"
+  "finished": "2026-12-17T06:06:19.213744-05:00"
 }
