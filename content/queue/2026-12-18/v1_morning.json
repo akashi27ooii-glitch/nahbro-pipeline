@@ -1,0 +1,374 @@
+{
+ "concept": "red-paperclip-house",
+ "viral_score": 70.3,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "unbelievable true story",
+ "structure": "impossible question (paperclip -> house) -> rapid trade chain with a ticking trade counter -> Dez reacts to the escalation -> quiet beat -> the 'bad' trade (a year of rent for one afternoon) -> it pays off: snow globe -> movie role -> town trades a house -> second turn: the town gives the role away with auditions -> where would you have stopped?",
+ "hook_style": "question",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "He turned one red paperclip into a house in 14 trades",
+ "caption": "True story: Canada, 2005-2006. One red paperclip, fourteen trades, one house in Kipling, Saskatchewan. Where would you have stopped trading?",
+ "hashtags": "#truestory #redpaperclip #storytime #tradeup #canada #shorts",
+ "sources": [
+  "https://en.wikipedia.org/wiki/One_red_paperclip",
+  "https://www.cbc.ca/1.573973",
+  "https://www.irishtimes.com/life-and-style/trading-up-1.1262687",
+  "https://www.cbsnews.com/news/blogger-trades-paper-clip-for-a-house",
+  "https://mymodernmet.com/kyle-macdonald-one-red-paperclip/"
+ ],
+ "highlight": [
+  "PAPERCLIP",
+  "HOUSE",
+  "FOURTEEN",
+  "SNOWMOBILE",
+  "RENT",
+  "ALICE",
+  "COOPER",
+  "MOVIE",
+  "AUDITIONS",
+  "STOPPED"
+ ],
+ "roles": {
+  "kai": "main"
+ },
+ "sentences": [
+  {
+   "text": "Could you turn one red paperclip into a house in fourteen trades?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "📎",
+      0.8,
+      0.55,
+      240
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_smug",
+     "at": 0.6
+    },
+    "big": "1 PAPERCLIP",
+    "camera": "punch",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "A Canadian blogger trades the paperclip for a fish-shaped pen.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🐟",
+      0.8,
+      0.5,
+      240
+     ]
+    ],
+    "big": "TRADE 1",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Pen for a doorknob, then a camping stove, then a generator.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "TRADE 4",
+    "camera": "whip",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Generator for a keg party with a neon beer sign.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🍺",
+      0.8,
+      0.5,
+      220
+     ]
+    ],
+    "big": "TRADE 5",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Somebody takes the party and hands him a snowmobile.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "big": "TRADE 6",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Bro, it's working.",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Wait, it's WORKING?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "A trip, a truck, a record deal... then a year of free rent in Phoenix.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "TRADE 10",
+    "camera": "push",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Then he trades that whole year of rent for...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "pause_after": 0.5,
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "One afternoon with Alice Cooper.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "jump",
+    "big": "TRADE 11",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Nah. A year of rent?",
+   "speaker": "narrator",
+   "emotion": "disgusted",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "A YEAR of RENT?"
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "The afternoon becomes a KISS snow globe. Actor Corbin Bernsen trades a movie role for it.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🔮",
+      0.8,
+      0.5,
+      220
+     ]
+    ],
+    "big": "TRADE 13",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Then a small town in Saskatchewan offers a house for that role.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "emoji": [
+     [
+      "🏠",
+      0.8,
+      0.45,
+      280
+     ]
+    ],
+    "big": "TRADE 14",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Then the town announces auditions... to give that role away.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "pause_after": 0.4,
+   "scene": {
+    "bg": "school_ext",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "AUDITIONS",
+    "camera": "push",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "One paperclip. Fourteen trades. One house.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "FOURTEEN trades, bro."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So where would you have stopped?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHERE WOULD YOU STOP?",
+    "dez": null
+   }
+  }
+ ],
+ "voice": ""
+}

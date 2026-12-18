@@ -1,0 +1,455 @@
+{
+ "concept": "boyfriend-performance-review",
+ "viral_score": 79.9,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "structure": "statement cold open (the spreadsheet) -> her scores on him tick on screen -> he retaliates with his own sheet -> she finds it -> formal review dinner -> quiet beat -> twist: 'promote to fiancé' -> second twist: his column says 'undecided' -> who's in more trouble?",
+ "hook_style": "statement",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "My girlfriend keeps a Boyfriend Performance Review spreadsheet",
+ "caption": "(Fictional story) She rated me. I rated her back. Then we read them out at dinner. Who's in more trouble?",
+ "hashtags": "#storytime #relationships #boyfriend #girlfriend #plottwist #shorts",
+ "sources": [],
+ "highlight": [
+  "SPREADSHEET",
+  "REVIEW",
+  "FOUR",
+  "TWO",
+  "MINUS",
+  "THREE",
+  "FIANCÉ",
+  "UNDECIDED",
+  "TROUBLE"
+ ],
+ "voice": "",
+ "roles": {
+  "kai": "main",
+  "mia": "female"
+ },
+ "sentences": [
+  {
+   "text": "I found a spreadsheet on my girlfriend's laptop called Boyfriend Performance Review.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.65
+    },
+    "big": "PERFORMANCE REVIEW",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Colour coding. Quarterly scores. Graphs.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "📊",
+      0.8,
+      0.5,
+      260
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Listening... four out of ten.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "4 / 10",
+    "dez": "smug"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Four? I'm listening right now!",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I'm listening RIGHT NOW!"
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Texting back: two. Next to dishes, it just says... see photo.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "2 / 10",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "So I built one on her.",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "MY SHEET",
+    "motion": "slide_in",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Hoodie theft: zero. Blanket hogging: minus three.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🛌",
+      0.8,
+      0.5,
+      240
+     ]
+    ],
+    "big": "-3",
+    "dez": null
+   }
+  },
+  {
+   "text": "She found it in ten minutes.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Minus THREE?",
+   "speaker": "mia",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "MINUS three?"
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "So we booked an official review. At dinner.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "THE REVIEW",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "You first.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "You first."
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "I read every score. She takes notes. Then she turns her laptop around, last column...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Promote to fiancé.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.4
+    },
+    "big": "FIANCÉ",
+    "motion": "jump",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "I was asking you at Christmas.",
+   "speaker": "mia",
+   "emotion": "sad",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I was asking you at Christmas."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Then she scrolls to the last column on mine.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "shocked"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "UNDECIDED?",
+   "speaker": "mia",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "mia_angry",
+     "at": 0.3
+    },
+    "bubble": {
+     "who": 1,
+     "text": "UNDECIDED?!"
+    },
+    "camera": "shake",
+    "big": "UNDECIDED",
+    "dez": null
+   }
+  },
+  {
+   "text": "Babe, it's a first draft!",
+   "speaker": "kai",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "It's a FIRST DRAFT!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So who's in more trouble right now, me or her?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO'S IN TROUBLE?",
+    "dez": null
+   }
+  }
+ ]
+}

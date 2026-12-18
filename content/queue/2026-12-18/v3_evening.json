@@ -1,0 +1,409 @@
+{
+ "concept": "liar-chair-office",
+ "viral_score": 76.4,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "unexpected twist",
+ "structure": "second-person rule question -> rule shown on a coworker with a ticking inch counter -> hero lies on day one -> quiet beat -> boss's chair is in the ceiling -> honest intern at zero -> boss tests him -> second twist: his one lie launches him through the roof -> whose chair is highest at your job?",
+ "hook_style": "question",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "At my new job, every lie raises your chair an inch",
+ "caption": "(Fictional story) Day one: every lie lifts your chair. The boss is in the ceiling. Whose chair would be highest at your job?",
+ "hashtags": "#storytime #worklife #office #plottwist #animation #shorts",
+ "sources": [],
+ "highlight": [
+  "LIED",
+  "INCH",
+  "THIRTY",
+  "CEILING",
+  "BOSS",
+  "INTERN",
+  "ROOF",
+  "HIGHEST"
+ ],
+ "voice": "",
+ "roles": {
+  "jay": "main",
+  "tash": "female_2",
+  "gramps": "bully",
+  "kai": "best_friend"
+ },
+ "sentences": [
+  {
+   "text": "What if your office chair went up an inch every time you lied at work?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.7
+    },
+    "big": "1 INCH",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "First day at my new job, and every chair is a different height.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Tash from accounting is floating at eye level.",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "shot": "low",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Love your shoes!",
+   "speaker": "tash",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Love your shoes!"
+    },
+    "big": "30 INCHES",
+    "dez": null
+   }
+  },
+  {
+   "text": "Up she goes. Thirty one.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "31 INCHES",
+    "camera": "push",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Then my manager asks how I'm settling in.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Loving it so far!",
+   "speaker": "jay",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Loving it so far!"
+    },
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.6
+    },
+    "motion": "jump",
+    "big": "1 INCH",
+    "dez": null
+   }
+  },
+  {
+   "text": "Bro, it's day one.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "Then the big boss opens his door...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "His chair is stuck in the ceiling.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "shot": "low",
+    "big": "300 INCHES",
+    "camera": "shake",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Best boss you'll ever have.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Best boss you'll EVER have."
+    },
+    "big": "301 INCHES",
+    "dez": null
+   }
+  },
+  {
+   "text": "Only one chair is on the floor. Kai, the intern. Never lied once.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "0 INCHES",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "So the boss leans down and asks him...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Kai, do you like working here?",
+   "speaker": "gramps",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "You LIKE working here?"
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "I love this job.",
+   "speaker": "kai",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I love this job."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.7
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Straight through the roof.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "jump",
+    "big": "THE ROOF",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "So be honest... whose chair would be highest at your job?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHOSE CHAIR?",
+    "dez": null
+   }
+  }
+ ]
+}

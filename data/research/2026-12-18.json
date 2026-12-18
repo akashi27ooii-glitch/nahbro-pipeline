@@ -54,7 +54,19 @@
     "tags": [],
     "duration": "PT1M30S"
    },
-   "rank": 2
+   "rank": 2,
+   "hook_structure": "'AITA for...' title naming a family lie about a birthday",
+   "emotional_triggers": [
+    "injustice",
+    "curiosity",
+    "judgement"
+   ],
+   "retention_techniques": [
+    "verdict promised at the end",
+    "family betrayal stakes"
+   ],
+   "why_it_works": "Hypothesis: 67x channel median (metadata only; same title was a 39x outlier yesterday, so the premise keeps travelling). The viewer is asked to judge, which pulls comments.",
+   "adaptation_idea": "End our who's-right stories with a two-sided verdict question; family-secret reveal as the second twist."
   },
   {
    "platform": "youtube",
@@ -77,7 +89,16 @@
     "tags": [],
     "duration": "PT8S"
    },
-   "rank": 3
+   "rank": 3,
+   "hook_structure": "Time-comparison fact: 'Cleopatra lived closer to the iPhone than the pyramids'",
+   "emotional_triggers": [
+    "surprise"
+   ],
+   "retention_techniques": [
+    "counter-intuitive comparison"
+   ],
+   "why_it_works": "Hypothesis: 139x median (metadata only). Note: our own Cleopatra fact video on Dec 3 did poorly (-1.69), so the fact alone is not enough for our audience.",
+   "adaptation_idea": "Avoid bare fact lists; wrap facts in a story with characters."
   },
   {
    "platform": "youtube",
@@ -258,7 +279,18 @@
     "tags": [],
     "duration": "PT6S"
    },
-   "rank": 9
+   "rank": 9,
+   "hook_structure": "Relatable couple math joke ('Simple math', #marriage)",
+   "emotional_triggers": [
+    "relatability",
+    "humour"
+   ],
+   "retention_techniques": [
+    "one-beat punchline",
+    "share-with-partner"
+   ],
+   "why_it_works": "Hypothesis: 17x median (metadata only). Couple content people tag their partner on.",
+   "adaptation_idea": "Relationship story whose ending makes couples argue in comments (who's right)."
   },
   {
    "platform": "youtube",
@@ -362,7 +394,17 @@
     "tags": [],
     "duration": "PT1M18S"
    },
-   "rank": 13
+   "rank": 13,
+   "hook_structure": "Small act, huge result: 'The Boy Who Planted Trees Where Nothing Grows'",
+   "emotional_triggers": [
+    "awe",
+    "hope"
+   ],
+   "retention_techniques": [
+    "before/after payoff"
+   ],
+   "why_it_works": "Hypothesis: 20x median (metadata only). Persistence story with a visible result.",
+   "adaptation_idea": "True story told as a step counter: each step a little bigger until the payoff."
   },
   {
    "platform": "youtube",
@@ -398,7 +440,18 @@
     ],
     "duration": "PT1M7S"
    },
-   "rank": 14
+   "rank": 14,
+   "hook_structure": "Underdog vs giant: 'The Tiny Boat the Whole Navy Couldn't Catch'",
+   "emotional_triggers": [
+    "underdog",
+    "curiosity"
+   ],
+   "retention_techniques": [
+    "impossible contrast in title",
+    "how-did-he-do-it"
+   ],
+   "why_it_works": "Hypothesis: 17.9x median (metadata only). A tiny-vs-huge contrast in one line.",
+   "adaptation_idea": "Open true stories with the smallest thing vs the biggest result (paperclip vs house)."
   },
   {
    "platform": "youtube",
@@ -444,7 +497,19 @@
     "tags": [],
     "duration": "PT39S"
    },
-   "rank": 16
+   "rank": 16,
+   "hook_structure": "Second-person power premise: 'I let my parents hear my thoughts again' (sequel)",
+   "emotional_triggers": [
+    "curiosity",
+    "embarrassment",
+    "humour"
+   ],
+   "retention_techniques": [
+    "power escalates each scene",
+    "sequel promise"
+   ],
+   "why_it_works": "Hypothesis: 17.5x median (metadata only). A small superpower in an ordinary family setting gives a new embarrassing beat every line.",
+   "adaptation_idea": "Ordinary-life power where each use backfires harder; family dinner setting."
   },
   {
    "platform": "youtube",
@@ -657,7 +722,18 @@
     ],
     "duration": "PT2M21S"
    },
-   "rank": 22
+   "rank": 22,
+   "hook_structure": "Unfair-system premise: 'The Candy Shop Always Cheats'",
+   "emotional_triggers": [
+    "injustice",
+    "curiosity"
+   ],
+   "retention_techniques": [
+    "mystery: how does it cheat",
+    "reveal of the trick"
+   ],
+   "why_it_works": "Hypothesis: 13.5x median (metadata only). Viewers want to see how a rigged system is exposed.",
+   "adaptation_idea": "Story where the hero exposes a small everyday scam, then the scam turns out to be on him."
   },
   {
    "platform": "youtube",
@@ -774,7 +850,18 @@
     ],
     "duration": "PT2M6S"
    },
-   "rank": 25
+   "rank": 25,
+   "hook_structure": "World rule: 'In this town, the ground sings...'",
+   "emotional_triggers": [
+    "absurdity",
+    "curiosity"
+   ],
+   "retention_techniques": [
+    "rule then complication",
+    "visual gag every beat"
+   ],
+   "why_it_works": "Hypothesis: 5.5x median but 166k views (metadata only); world-rule hooks still pull on Shorts even as the TikTok template fades.",
+   "adaptation_idea": "Use a rule hook but not the 'In this town' opener (we ran it 6 times in 3 weeks); try 'Everyone here gets...' or 'At my job...'."
   },
   {
    "platform": "youtube",
@@ -4336,6 +4423,84 @@
     "duration": "PT11S"
    },
    "rank": 144
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.socialpilot.co/blog/tiktok-trends&",
+   "creator": "@tati.blockyanna and others (secondhand)",
+   "title": "'In my hood, everybody ___, except me' animated story format",
+   "views": null,
+   "evidence_level": "metadata only",
+   "source_note": "secondhand: SocialPilot TikTok trends post dated Dec 15 2026 says versions reached 'millions of views' Dec 11-13; no exact figures",
+   "hook_structure": "'Everybody X, except me' + punchline",
+   "emotional_triggers": [
+    "self-deprecation",
+    "relatability"
+   ],
+   "retention_techniques": [
+    "template",
+    "exception punchline"
+   ],
+   "why_it_works": "Hypothesis: the familiar template sets up an expectation and the exception is the joke.",
+   "adaptation_idea": "Exception-to-the-rule opener for a fiction story, our own wording."
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/agents/roblox-storytelling-cg2spb",
+   "creator": "various (Virlo Roblox storytelling tracker)",
+   "title": "Roblox storytelling niche: world-rule narratives lead",
+   "views": null,
+   "evidence_level": "metadata only",
+   "source_note": "secondhand: Virlo page updated Dec 3 2026: 2.6K videos, 2.6B views sample; 'In This Town/World' 82 videos, emotional drama 31, horror 28, supernatural ability 24; hook = rule then conflict within 5 s",
+   "hook_structure": "rule + conflict within 5 seconds",
+   "emotional_triggers": [
+    "curiosity",
+    "drama"
+   ],
+   "retention_techniques": [
+    "conflict by second 5",
+    "serial parts"
+   ],
+   "why_it_works": "Hypothesis: the rule explains the world instantly so the conflict can start at once.",
+   "adaptation_idea": "Conflict inside 5 s in every script; supernatural-ability story as an evening option."
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/blog/storytime-ideas-for-tiktok",
+   "creator": "various (Virlo storytime analysis)",
+   "title": "Storytime openers: cliffhanger and mystery setups",
+   "views": null,
+   "evidence_level": "metadata only",
+   "source_note": "secondhand: Virlo, 16,266 storytime TikToks Oct 1-Nov 19 2026: cliffhanger opener 33.5% hit rate, mystery setup 31.9%; animation/avatar 2.08x vs similar videos; talking head 0.53x (Virlo's own metric)",
+   "hook_structure": "cliffhanger / mystery opener",
+   "emotional_triggers": [
+    "curiosity"
+   ],
+   "retention_techniques": [
+    "open loop from line one"
+   ],
+   "why_it_works": "Hypothesis: an open loop in line one; animated formats outperform talking heads in their sample.",
+   "adaptation_idea": "Open on the end-state (paperclip -> house) and make the viewer ask how."
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.socialpilot.co/blog/tiktok-trends&",
+   "creator": "Ricky and the Boss (secondhand)",
+   "title": "Boss vs New Guy workplace skit series",
+   "views": 1300000,
+   "evidence_level": "metadata only",
+   "source_note": "secondhand: SocialPilot Dec 15 2026 says the Dec 9 episode had 1.3M views",
+   "hook_structure": "workplace power clash",
+   "emotional_triggers": [
+    "relatability",
+    "humour"
+   ],
+   "retention_techniques": [
+    "recurring characters",
+    "escalating misunderstanding"
+   ],
+   "why_it_works": "Hypothesis: everyone has a boss; the new guy breaking rules is wish-fulfilment.",
+   "adaptation_idea": "Workplace funny situation with a boss and a new hire, our own characters."
   }
  ]
 }

@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-18",
+ "concepts": [
+  {
+   "slug": "red-paperclip-house",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "In 2005-06 a Canadian blogger traded one red paperclip up through 14 trades (a year's rent for an afternoon with Alice Cooper, a KISS snow globe for a movie role) into a house in Kipling, Saskatchewan.",
+   "hook": "Could you turn one red paperclip into a house in fourteen trades?",
+   "inspired_by": [
+    "research 2026-12-18: 'The Tiny Boat the Whole Navy Couldn't Catch' (17.9x median): tiny-vs-huge contrast in one line",
+    "Virlo storytime analysis (secondhand): cliffhanger/mystery openers",
+    "SPEC learned 2026-12-14: true story with a cast stand-in and a running counter"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 9,
+    "relatability": 6,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 7,
+    "visual": 8,
+    "audience": 6
+   },
+   "why": "Classic but verifiable, and the escalating item counter fits our 'big' number ticker; relatability is only medium (not everyday life), so true-story caveat applies.",
+   "viral_score": 70.3,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "talkeetna-cat-mayor",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "A small Alaskan town had a cat as its honorary mayor for about 20 years.",
+   "hook": "A town in Alaska let a cat be mayor for twenty years.",
+   "inspired_by": [
+    "research 2026-12-18: time/contrast fact titles (Cleopatra 139x) - but our own bare-fact video flopped, so wrapped as a story"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 6,
+    "relatability": 5,
+    "originality": 4,
+    "retention": 5,
+    "shareability": 7,
+    "comments": 5,
+    "visual": 6,
+    "audience": 5
+   },
+   "why": "Widely known, thin second act and not yet fact-checked; backup only.",
+   "viral_score": 56.7,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?",
+    "originality 4/10: Fresh angle vs the last 30 days of ours and what's saturated in research.",
+    "retention 5/10: New information/turn every few seconds; no dead middle.",
+    "comments 5/10: Does it make people pick a side, confess, or correct it?",
+    "audience 5/10: Fit with our audience and what our own data says is working."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "boyfriend-performance-review",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "He finds his girlfriend's spreadsheet 'Boyfriend Performance Review', builds one on her, they hold a review dinner; her last column says 'promote to fiance' and his says 'undecided'.",
+   "hook": "I found a spreadsheet on my girlfriend's laptop called Boyfriend Performance Review.",
+   "inspired_by": [
+    "research 2026-12-18: 'Simple math' #marriage couple humour (17x): content couples tag each other on",
+    "AITA verdict titles (67x): ending as a judgement the viewer gives",
+    "Ricky and the Boss workplace series (secondhand): performance-review language moved into a relationship"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 9,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 7,
+    "audience": 8
+   },
+   "why": "Relationship drama is our best category; scores as a number counter on screen; double twist (she was planning to propose, then she sees his 'undecided') gives a who's-worse ending.",
+   "viral_score": 79.9,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "liar-chair-office",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "At a new job every lie raises your office chair one inch; the boss's chair is at the ceiling, and the honest new intern finally lies and shoots through the roof.",
+   "hook": "What if your office chair went up an inch every time you lied at work?",
+   "inspired_by": [
+    "Virlo Roblox storytelling (secondhand): rule + conflict within 5 s; 'supernatural ability' stories",
+    "research 2026-12-18: 'In This Town, the Ground Sings' (166k views): world rule hooks, but without our overused 'In this town' opener",
+    "Boss vs New Guy skit format (secondhand)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 9,
+    "audience": 7
+   },
+   "why": "Office is a set we rarely use; every lie is a visible counter; workplace lies are relatable; double payoff with the intern.",
+   "viral_score": 76.4,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "roommate-netflix-by-minute",
+   "label": "INTERNET STORY",
+   "category": "controversial everyday situation",
+   "logline": "A roommate starts billing for shared streaming by the minute; the other bills him back for the couch.",
+   "hook": "My roommate just sent me an invoice for watching his Netflix.",
+   "inspired_by": [
+    "research 2026-12-18: AITA verdict framing (67x)"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 5,
+    "retention": 6,
+    "shareability": 6,
+    "comments": 8,
+    "visual": 5,
+    "audience": 7
+   },
+   "why": "Very relatable but a familiar petty-roommate premise; weak visuals.",
+   "viral_score": 65.5,
+   "weaknesses": [
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research.",
+    "visual 5/10: Can our cast/props show it with movement, reactions, punchlines?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "fake-ski-confession",
+   "label": "FICTION",
+   "category": "funny confession",
+   "logline": "He told his girlfriend's family he's an expert skier and has been hiding in the ski lodge for three days.",
+   "hook": "I've been hiding in a ski lodge for three days because I said I could ski.",
+   "inspired_by": [
+    "Virlo storytime (secondhand): embarrassing-moment story type"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 6,
+    "relatability": 7,
+    "originality": 6,
+    "retention": 6,
+    "shareability": 6,
+    "comments": 6,
+    "visual": 4,
+    "audience": 7
+   },
+   "why": "Fine confession but no snow/ski set in the renderer, so the visuals would be weak.",
+   "viral_score": 62.0,
+   "weaknesses": [
+    "visual 4/10: Can our cast/props show it with movement, reactions, punchlines?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "everybody-gift-except-me",
+   "label": "FICTION",
+   "category": "funny situation",
+   "logline": "In my family everybody gets a gift from Grandma except me; I find out why on Christmas morning.",
+   "hook": "In my family, everybody gets a gift from Grandma. Except me.",
+   "inspired_by": [
+    "SocialPilot Dec 15 (secondhand): 'In my hood, everybody ___, except me' format"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 7,
+    "curiosity": 7,
+    "relatability": 7,
+    "originality": 5,
+    "retention": 6,
+    "shareability": 6,
+    "comments": 6,
+    "visual": 6,
+    "audience": 7
+   },
+   "why": "Rides a live template but close to our grandpa stories this week; originality lower.",
+   "viral_score": 64.9,
+   "weaknesses": [
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.186,
+  "emotion": 1.131,
+  "curiosity": 1.198,
+  "relatability": 1.282,
+  "originality": 0.732,
+  "retention": 0.829,
+  "shareability": 1.018,
+  "comments": 1.163,
+  "visual": 0.649,
+  "audience": 0.805
+ }
+}
