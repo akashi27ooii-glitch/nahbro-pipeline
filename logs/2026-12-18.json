@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-18",
+  "started": "2026-12-18T05:46:02.575632-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "He turned one red paperclip into a house in 14 trades",
+      "voice": "cast: am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-18/2026-12-18_v1_morning.mp4",
+      "seconds": 48.6,
+      "preview": "logs/previews/2026-12-18_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-18/2026-12-18_v1_morning.mp4",
+      "scheduled_for": "2026-12-18T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "skipped": "rolling 24h limit",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "error": "not scheduled: youtube allows 2 posts per rolling 24h and moving it would be more than 4h late"
+        },
+        {
+          "ok": true,
+          "post_id": "6b2513ae20c1bdc994d7e0a8",
+          "status": "scheduled",
+          "dueAt": "2026-12-18T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "My girlfriend keeps a Boyfriend Performance Review spreadsheet",
+      "voice": "cast: af_heart, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-18/2026-12-18_v2_afternoon.mp4",
+      "seconds": 49.7,
+      "preview": "logs/previews/2026-12-18_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-18/2026-12-18_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-18T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b2510a8d38ef6b539344db6",
+          "status": "scheduled",
+          "dueAt": "2026-12-18T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b2510a956e670e556cf19f9",
+          "status": "scheduled",
+          "dueAt": "2026-12-18T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "At my new job, every lie raises your chair an inch",
+      "voice": "cast: af_bella, am_fenrir, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-18/2026-12-18_v3_evening.mp4",
+      "seconds": 44.6,
+      "preview": "logs/previews/2026-12-18_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-18/2026-12-18_v3_evening.mp4",
+      "scheduled_for": "2026-12-18T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "error": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "skipped": "daily limit"
+        },
+        {
+          "ok": true,
+          "post_id": "6b251217a069ac2a2a34f29e",
+          "status": "scheduled",
+          "dueAt": "2026-12-19T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "v3_evening.json -> StoryTime Vault: daily post limit, not posted there",
+    "v1_morning.json -> StoryTime Vault: rolling 24h limit, not posted there"
+  ],
+  "finished": "2026-12-18T06:06:22.430502-05:00"
+}
