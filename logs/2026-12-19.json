@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-19",
+  "started": "2026-12-19T05:47:33.459318-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "A jury gave them $75,000 over Christmas lights. A judge made it $4.",
+      "voice": "cast: am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-19/2026-12-19_v1_morning.mp4",
+      "seconds": 57.3,
+      "preview": "logs/previews/2026-12-19_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-19/2026-12-19_v1_morning.mp4",
+      "scheduled_for": "2026-12-19T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "skipped": "rolling 24h limit",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "error": "not scheduled: youtube allows 2 posts per rolling 24h and moving it would be more than 4h late"
+        },
+        {
+          "ok": true,
+          "post_id": "6b2665fda35e6e409dbc7cb2",
+          "status": "scheduled",
+          "dueAt": "2026-12-19T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "Her family's Christmas pajamas had names. Mine said PLUS ONE.",
+      "voice": "cast: af_bella, af_heart, am_fenrir, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-19/2026-12-19_v2_afternoon.mp4",
+      "seconds": 50.3,
+      "preview": "logs/previews/2026-12-19_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-19/2026-12-19_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-19T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b26627826775268ff463c1f",
+          "status": "scheduled",
+          "dueAt": "2026-12-19T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b266279a35e6e409dbaf3b1",
+          "status": "scheduled",
+          "dueAt": "2026-12-19T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "For two years I told her family I speak French. I don't.",
+      "voice": "cast: af_heart, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-19/2026-12-19_v3_evening.mp4",
+      "seconds": 55.1,
+      "preview": "logs/previews/2026-12-19_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-19/2026-12-19_v3_evening.mp4",
+      "scheduled_for": "2026-12-19T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "error": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "skipped": "daily limit"
+        },
+        {
+          "ok": true,
+          "post_id": "6b26644526775268ff470f80",
+          "status": "scheduled",
+          "dueAt": "2026-12-20T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "v3_evening.json -> StoryTime Vault: daily post limit, not posted there",
+    "v1_morning.json -> StoryTime Vault: rolling 24h limit, not posted there"
+  ],
+  "finished": "2026-12-19T06:09:49.483876-05:00"
+}
