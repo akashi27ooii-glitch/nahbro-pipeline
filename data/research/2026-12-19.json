@@ -116,7 +116,17 @@
     "tags": [],
     "duration": "PT8S"
    },
-   "rank": 4
+   "rank": 4,
+   "hook_structure": "timeline-paradox fact",
+   "emotional_triggers": [
+    "awe",
+    "surprise"
+   ],
+   "retention_techniques": [
+    "single counterintuitive fact"
+   ],
+   "why_it_works": "Hypothesis (metadata only, 239x median): a classic fact paradox still breaks out for small channels; our own version of this fact performed worst (-1.69), so the format fits short fact channels better than ours.",
+   "adaptation_idea": "Do not repeat; for true stories use cast stand-ins and a who's-right debate instead (our data)."
   },
   {
    "platform": "youtube",
@@ -182,7 +192,19 @@
     ],
     "duration": "PT1M28S"
    },
-   "rank": 6
+   "rank": 6,
+   "hook_structure": "forced-proximity premise in the title: character physically stuck with the worst possible person",
+   "emotional_triggers": [
+    "cringe",
+    "curiosity",
+    "romantic tension"
+   ],
+   "retention_techniques": [
+    "unresolvable situation stated up front",
+    "escalating public embarrassment"
+   ],
+   "why_it_works": "Hypothesis (metadata only, 107x creator median): a 'stuck with your ex' situation promises conflict every second and a reconciliation-or-revenge payoff.",
+   "adaptation_idea": "Put our main character in an unavoidable situation with an ex at a holiday event (ex shows up in the family's matching outfit)."
   },
   {
    "platform": "youtube",
@@ -338,7 +360,18 @@
     "tags": [],
     "duration": "PT40S"
    },
-   "rank": 12
+   "rank": 12,
+   "hook_structure": "second-person 'what if' question about a tiny everyday trick",
+   "emotional_triggers": [
+    "relatability",
+    "curiosity"
+   ],
+   "retention_techniques": [
+    "small lie that snowballs",
+    "holiday tag"
+   ],
+   "why_it_works": "Hypothesis (metadata only, 18x median): low-stakes relatable lie, viewer has done it, wants to see how it backfires.",
+   "adaptation_idea": "A small social lie (faking a skill) that snowballs at a family dinner."
   },
   {
    "platform": "youtube",
@@ -384,7 +417,18 @@
     "tags": [],
     "duration": "PT1M6S"
    },
-   "rank": 14
+   "rank": 14,
+   "hook_structure": "'In this town' world rule + visible consequence of a private feeling",
+   "emotional_triggers": [
+    "absurd humour",
+    "embarrassment"
+   ],
+   "retention_techniques": [
+    "rule demonstrated immediately",
+    "rule turns against the narrator"
+   ],
+   "why_it_works": "Hypothesis (metadata only, 17x median): visible-secret rules make inner feelings into on-screen props; format is widely copied (Virlo lists several 'In this town' variants, marked fading by Dec 18).",
+   "adaptation_idea": "Keep world-rule hooks but rotate away from 'In this town' wording since the trend is fading; try job/school/house rules."
   },
   {
    "platform": "youtube",
@@ -423,7 +467,17 @@
     ],
     "duration": "PT1M2S"
    },
-   "rank": 15
+   "rank": 15,
+   "hook_structure": "first-person outcome-first stakes claim",
+   "emotional_triggers": [
+    "shock",
+    "curiosity"
+   ],
+   "retention_techniques": [
+    "outcome stated, method withheld"
+   ],
+   "why_it_works": "Hypothesis (metadata only, 15x median): states the dramatic result so the viewer waits for the how.",
+   "adaptation_idea": "Open on the outcome (a verdict, a dollar figure) and rewind."
   },
   {
    "platform": "youtube",
@@ -567,7 +621,17 @@
     ],
     "duration": "PT38S"
    },
-   "rank": 20
+   "rank": 20,
+   "hook_structure": "accusation question in title, Roblox-style cast",
+   "emotional_triggers": [
+    "betrayal",
+    "curiosity"
+   ],
+   "retention_techniques": [
+    "suspicion -> evidence -> reveal"
+   ],
+   "why_it_works": "Hypothesis (metadata only, 14x median, 835 views/h): cheating suspicion remains a reliable premise in Roblox story Shorts.",
+   "adaptation_idea": "Use suspicion-reveal pacing but land on an innocent-then-worse twist rather than plain cheating."
   },
   {
    "platform": "youtube",
@@ -619,7 +683,18 @@
     ],
     "duration": "PT2M20S"
    },
-   "rank": 22
+   "rank": 22,
+   "hook_structure": "AITA question title, judgement asked of viewer",
+   "emotional_triggers": [
+    "outrage",
+    "judgement"
+   ],
+   "retention_techniques": [
+    "verdict withheld",
+    "comment bait"
+   ],
+   "why_it_works": "Hypothesis (metadata only, 12.6x median): the viewer is invited to judge, which pulls comments.",
+   "adaptation_idea": "End stories on a binary verdict ('who's right?')."
   },
   {
    "platform": "youtube",
@@ -1095,7 +1170,18 @@
     "tags": [],
     "duration": "PT39S"
    },
-   "rank": 38
+   "rank": 38,
+   "hook_structure": "seasonal character + scandal, 'wait for the end'",
+   "emotional_triggers": [
+    "humour",
+    "surprise"
+   ],
+   "retention_techniques": [
+    "explicit end promise",
+    "holiday relevance"
+   ],
+   "why_it_works": "Hypothesis (metadata only, 3.4x median, 1,111 views/h): Christmas framing on a familiar scandal premise.",
+   "adaptation_idea": "Keep Christmas framing on relationship drama this week (our Christmas relationship stories were top 3 last week)."
   },
   {
    "platform": "youtube",
@@ -4306,6 +4392,94 @@
     "duration": "PT16S"
    },
    "rank": 149
+  },
+  {
+   "platform": "reddit (via news)",
+   "url": "https://dailydot.com/the-girlfriend-got-family-christmas-pajamas-but-the-wife-did-not",
+   "creator": "Daily Dot (r/AITAH_unfiltered post)",
+   "title": "The girlfriend got family Christmas pajamas but the wife did not",
+   "published_at": "2026-12-16",
+   "likes": 563,
+   "comments": 353,
+   "evidence_level": "text read",
+   "category": "relationship drama",
+   "secondhand": true,
+   "hook_structure": "exclusion from a family ritual (matching pajamas)",
+   "emotional_triggers": [
+    "injustice",
+    "family tension"
+   ],
+   "retention_techniques": [
+    "visible symbol of exclusion",
+    "refusal to explain"
+   ],
+   "why_it_works": "Hypothesis (article text; 563 upvotes / 353 comments as reported): a concrete visible snub everyone understands; commenters mostly sided with the excluded person.",
+   "adaptation_idea": "Original fiction: matching family pajamas where the boyfriend's set says PLUS ONE; our own characters and twists."
+  },
+  {
+   "platform": "reddit (via news)",
+   "url": "https://dailydot.com/woman-says-son-in-law-sent-christmas-rules-with-three-hour-visit-limit",
+   "creator": "Daily Dot (r/AITA post)",
+   "title": "Son-in-law sent Christmas rules with a three-hour visit limit",
+   "published_at": "2026-12-14",
+   "likes": 1400,
+   "comments": 1200,
+   "evidence_level": "text read",
+   "category": "internet drama",
+   "secondhand": true,
+   "hook_structure": "rules posted in the family chat",
+   "emotional_triggers": [
+    "outrage",
+    "split verdict"
+   ],
+   "retention_techniques": [
+    "list of rules",
+    "was he acting all along?"
+   ],
+   "why_it_works": "Hypothesis (article: 1,400+ upvotes, 1,200+ comments reported): split verdicts drive comments almost 1:1 with upvotes.",
+   "adaptation_idea": "Already used a rules premise on Dec 16; borrow only the split-verdict ending."
+  },
+  {
+   "platform": "reddit (via news)",
+   "url": "https://dailydot.com/woman-cancels-christmas-after-her-mom-offered-her-spare-bedrooms-to-five-relatives-without-asking",
+   "creator": "Daily Dot (r/AmITheJerk post)",
+   "title": "Woman cancels Christmas after her mom offered her spare bedrooms to relatives",
+   "published_at": "2026-12-10",
+   "likes": 1300,
+   "comments": 283,
+   "evidence_level": "text read",
+   "category": "internet drama",
+   "secondhand": true,
+   "hook_structure": "discovery via third party (cousin asks about bedding)",
+   "emotional_triggers": [
+    "boundary violation",
+    "vindication"
+   ],
+   "retention_techniques": [
+    "reveal through an innocent question"
+   ],
+   "why_it_works": "Hypothesis (article: 1,300 upvotes reported): the reveal-by-accident moment is a strong beat.",
+   "adaptation_idea": "Use 'found out from someone else's innocent question' as a reveal beat."
+  },
+  {
+   "platform": "tiktok (via trend tracker)",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": "Virlo trend tracker",
+   "title": "'In this town...' trend family (several variants)",
+   "published_at": "2026-12-18",
+   "evidence_level": "metadata only",
+   "category": "world rule",
+   "secondhand": true,
+   "hook_structure": "'In this town everybody X except me'",
+   "emotional_triggers": [
+    "absurdity",
+    "relatability"
+   ],
+   "retention_techniques": [
+    "deadpan rule + exception"
+   ],
+   "why_it_works": "Tracker reports 'In this town everybody goes out partying except me' at 1,805 videos / 1,580 creators, stage Fading as of Dec 18.",
+   "adaptation_idea": "Rotate our world-rule stories off the exact 'In this town' wording."
   }
  ]
 }

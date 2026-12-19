@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-19",
+ "concepts": [
+  {
+   "slug": "hoa-christmas-camel",
+   "label": "TRUE STORY",
+   "category": "who's right",
+   "logline": "An Idaho family's five-night Christmas show (200,000 lights, a camel named Dolly) became a federal case: $75,000 jury win, cut to $4 by a judge, then partly revived on appeal.",
+   "hook": "A jury gave this family seventy-five thousand dollars over their Christmas lights. Then a judge cut it to four.",
+   "inspired_by": [
+    "our own data: true stories told as who's-right debates with a cast stand-in and money counter (SPEC Learned so far 2026-12-14)",
+    "One Odd Rule-style outcome-first hook (research 2026-12-19): state the result, withhold the how"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 7,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 9,
+    "visual": 8,
+    "audience": 6
+   },
+   "why": "Neighbour-vs-HOA is widely relatable and genuinely split; dollar counter 75,000 -> 4 is a built-in twist; seasonal.",
+   "viral_score": 74.6,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "toilet-brush-christmas-tree",
+   "label": "FACTS",
+   "category": "crazy facts",
+   "logline": "Early artificial Christmas trees were made by a toilet-brush company using the same bristles.",
+   "hook": "Your fake Christmas tree started life as a toilet brush.",
+   "inspired_by": [
+    "Cleopatra-style counterintuitive fact outlier (research 2026-12-19)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 5,
+    "curiosity": 7,
+    "relatability": 7,
+    "originality": 6,
+    "retention": 5,
+    "shareability": 7,
+    "comments": 5,
+    "visual": 5,
+    "audience": 4
+   },
+   "why": "Strong hook but a single fact with no story; our FACTS videos are our weakest.",
+   "viral_score": 60.5,
+   "weaknesses": [
+    "emotion 5/10: Strength of the feeling it triggers (outrage, cringe, awe, laughter, sympathy).",
+    "retention 5/10: New information/turn every few seconds; no dead middle.",
+    "comments 5/10: Does it make people pick a side, confess, or correct it?",
+    "visual 5/10: Can our cast/props show it with movement, reactions, punchlines?",
+    "audience 4/10: Fit with our audience and what our own data says is working."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "plus-one-pajamas",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "Her family's matching Christmas pajamas have everyone's name stitched on; his say PLUS ONE, and under the stitching is her ex's name, who then walks in wearing the same set with his own name.",
+   "hook": "What would you do if her whole family got Christmas pajamas with their names on them, and yours just said PLUS ONE?",
+   "inspired_by": [
+    "Daily Dot / r/AITAH_unfiltered matching-pajamas exclusion story (2026-12-16): borrowed only the 'visible exclusion from a family ritual' situation; our own characters, setting and twists",
+    "RushXGaming 'handcuffed to her ex' (107x median): forced proximity with an ex at an event"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 8,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 8,
+    "audience": 9
+   },
+   "why": "Christmas relationship drama was our top 3 last week; visible snub plus a double reveal; strong who's-wrong ending.",
+   "viral_score": 81.2,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "fake-french-christmas",
+   "label": "FICTION",
+   "category": "funny confession",
+   "logline": "He's told his girlfriend's family for two years he's fluent in French; at Christmas her French grandma arrives, and it turns out grandma has been faking too.",
+   "hook": "For two years, I've told my girlfriend's family I speak fluent French. I don't.",
+   "inspired_by": [
+    "our best video (+1.67, 'For a year, my girlfriend thought I cooked every dinner'): confession that snowballs into a family event",
+    "somehowworse 'pretend to be asleep on a plane' (18x median): small everyday lie that backfires"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 7,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 7,
+    "audience": 8
+   },
+   "why": "Confession format is our best performer; the lie has a ticking clock and two reveals; 'what lie are you hiding' comment bait.",
+   "viral_score": 76.9,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "venmo-christmas-dinner",
+   "label": "FICTION",
+   "category": "who's right",
+   "logline": "His brother hosts Christmas dinner, then sends everyone an itemised payment request, including a charge for his girlfriend's seat.",
+   "hook": "My brother hosted Christmas dinner. Then he sent us all a bill.",
+   "inspired_by": [
+    "AITA verdict-ending outliers (ThreadTalk 12.6x median): binary judgement ending"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 7,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 6,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 9,
+    "visual": 6,
+    "audience": 7
+   },
+   "why": "Very relatable money debate, but the twist space is narrow and similar to past gift-money stories.",
+   "viral_score": 70.2,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "secret-santa-boss",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "He draws his boss in Secret Santa; the boss's wish list has one item: his desk.",
+   "hook": "I drew my boss for Secret Santa. His wish list was just my desk.",
+   "inspired_by": [
+    "outcome-first hooks (One Odd Rule, research 2026-12-19)"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 7,
+    "relatability": 7,
+    "originality": 7,
+    "retention": 6,
+    "shareability": 6,
+    "comments": 6,
+    "visual": 6,
+    "audience": 6
+   },
+   "why": "Office setting is fresh for us but the payoff is weaker and less comment-worthy.",
+   "viral_score": 64.4,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "chair-rule-sequel",
+   "label": "FICTION",
+   "category": "funny situation",
+   "logline": "At his family's Christmas, whoever sits in dad's chair has to host next year; everyone fights to stand.",
+   "hook": "In my family, if you sit in dad's chair at Christmas, you host next year.",
+   "inspired_by": [
+    "Virlo 'In this town' world-rule family (fading): house-rule variant"
+   ],
+   "scores": {
+    "hook": 6,
+    "emotion": 6,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 5,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 6,
+    "visual": 6,
+    "audience": 6
+   },
+   "why": "Relatable but close to our thermostat-rule story from Dec 15.",
+   "viral_score": 62.9,
+   "weaknesses": [
+    "originality 5/10: Fresh angle vs the last 30 days of ours and what's saturated in research."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.186,
+  "emotion": 1.131,
+  "curiosity": 1.198,
+  "relatability": 1.282,
+  "originality": 0.732,
+  "retention": 0.829,
+  "shareability": 1.018,
+  "comments": 1.163,
+  "visual": 0.649,
+  "audience": 0.805
+ }
+}

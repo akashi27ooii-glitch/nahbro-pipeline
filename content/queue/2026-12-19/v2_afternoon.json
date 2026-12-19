@@ -1,0 +1,439 @@
+{
+ "concept": "plus-one-pajamas",
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "structure": "question cold open (PLUS ONE pajamas) -> everyone's name, even the dog -> mom's jab -> cropped photo -> quiet beat: lumpy stitching -> ex's name underneath -> mom's excuse -> doorbell -> ex in the same set -> second twist: he's dating her sister -> 'he's family, I'm the plus one' -> wear it or walk?",
+ "hook_style": "question",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "Her family's Christmas pajamas had names. Mine said PLUS ONE.",
+ "caption": "(Fictional story) Everyone got their name stitched on. Even the dog. Then I checked under the stitching. Wear it or walk out?",
+ "hashtags": "#storytime #christmas #girlfriend #relationships #plottwist #shorts",
+ "sources": [],
+ "highlight": [
+  "PLUS",
+  "ONE",
+  "DOG",
+  "CROP",
+  "TYLER",
+  "SISTER",
+  "FAMILY",
+  "WALK"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "tash": "female_2",
+  "jay": "bully"
+ },
+ "viral_score": 81.2,
+ "category": "relationship drama",
+ "voice": "",
+ "sentences": [
+  {
+   "text": "What if her whole family got Christmas pajamas with their names... and yours just said PLUS ONE?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.8
+    },
+    "big": "PLUS ONE",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Her mom hands them out at the door. Mia. Dad. Grandma. Even the dog.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kayla_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🐶",
+      0.5,
+      0.7,
+      220
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "The dog got a NAME?",
+   "speaker": "kai",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "The dog got a NAME?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "You're new, sweetie.",
+   "speaker": "kayla",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "You're new, sweetie."
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "Family photo. They put me on the end... so they can crop me out.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "CROP ME",
+    "camera": "push",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Then I notice the stitching on my chest is kind of... lumpy.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Under PLUS ONE, it says TYLER.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "big": "TYLER",
+    "camera": "punch",
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "These are your EX's pajamas?",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Your EX's pajamas?"
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Mom, you said you bought new ones!",
+   "speaker": "mia",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "You said NEW ones!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Why waste good flannel?",
+   "speaker": "kayla",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Why waste good flannel?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Then the doorbell rings...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "shocked"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "It's Tyler. Same pajamas. His name stitched back on.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "camera": "shake",
+    "big": "TYLER",
+    "dez": null
+   }
+  },
+  {
+   "text": "Hey, man. Nice shirt.",
+   "speaker": "jay",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Nice shirt, man."
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "He's not here for Mia. He's dating her sister.",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 1,
+     "to": "tash_smug",
+     "at": 0.5
+    },
+    "big": "HER SISTER",
+    "camera": "whip",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "HAHA, surprise! He's family now.",
+   "speaker": "tash",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Surprise! He's FAMILY now."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So he's family... and I'm still the plus one.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "STILL PLUS ONE",
+    "dez": "smug"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Do I wear the pajamas, or walk out?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WEAR IT OR WALK?",
+    "dez": null
+   }
+  }
+ ]
+}

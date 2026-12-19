@@ -1,0 +1,472 @@
+{
+ "concept": "fake-french-christmas",
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "structure": "confession statement hook -> I know four words -> the nodding routine -> ticking clock: uncle from Paris -> panic prep -> dinner: uncle goes full French -> quiet beat -> uncle is faking too -> alliance, 40-minute fake conversation -> second twist: girlfriend invented it -> who's worse?",
+ "hook_style": "statement",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "For two years I told her family I speak French. I don't.",
+ "caption": "(Fictional story) Then her uncle flew in from Paris. Me, the uncle or her, who's worse?",
+ "hashtags": "#storytime #funny #confession #christmas #plottwist #shorts",
+ "sources": [],
+ "highlight": [
+  "FRENCH",
+  "FOUR",
+  "WORDS",
+  "PARIS",
+  "OHIO",
+  "CHEESE",
+  "FORTY",
+  "MADE",
+  "WORSE"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "marcus": "best_friend"
+ },
+ "viral_score": 76.9,
+ "category": "funny confession",
+ "voice": "",
+ "sentences": [
+  {
+   "text": "For two years, I've told my girlfriend's family I speak fluent French.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "FLUENT FRENCH",
+    "camera": "punch",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "I know exactly... four words.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "4 WORDS",
+    "dez": "shocked"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Bonjour. Croissant. Oui. Merci.",
+   "speaker": "kai",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Bonjour. Croissant. Oui."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Every holiday, I nod and say oui. Works perfectly.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Then Mia texts me...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Mia",
+     "text": "Uncle Marc is flying in. From PARIS."
+    },
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Nah. Nah nah nah.",
+   "speaker": "kai",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.2
+    },
+    "motion": "shiver",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Three weeks on a language app. I can now order cheese.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🧀",
+      0.8,
+      0.5,
+      260
+     ]
+    ],
+    "big": "3 WEEKS",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Christmas dinner. Uncle Marc walks in and goes full French at me.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "PARIS",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Oui... cheese, please?",
+   "speaker": "kai",
+   "emotion": "confused",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Oui... cheese, please?"
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then he leans in and whispers...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_boyfriend",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Bro, I'm from Ohio.",
+   "speaker": "marcus",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Bro, I'm from OHIO."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "WHAT?",
+   "speaker": "kai",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "punch",
+    "motion": "jump",
+    "big": "OHIO",
+    "dez": null
+   }
+  },
+  {
+   "text": "He visited Paris once, twenty years ago, and kept the accent.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "marcus_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🗼",
+      0.8,
+      0.45,
+      300
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "You cover me, I cover you.",
+   "speaker": "marcus",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "You cover me, I cover you."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So we fake a conversation about cheese. For forty minutes.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "40 MINUTES",
+    "camera": "whip",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Then Mia taps her glass...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "mia_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Relax. Nobody's fooled. I made up the French thing.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I MADE UP the French thing."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "She told her mom I spoke French two years ago. To impress her.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "SHE LIED FIRST",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "So who's worse: me, the uncle, or my girlfriend?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO'S WORSE?",
+    "dez": null
+   }
+  }
+ ]
+}

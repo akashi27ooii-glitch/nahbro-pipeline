@@ -1,0 +1,377 @@
+{
+ "concept": "hoa-christmas-camel",
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "structure": "outcome-first statement hook ($75,000 -> $4) -> rewind 2015 -> warning letter before they move in -> scale of the show (200,000 lights, camel) -> both sides sue -> unanimous jury -> judge reverses -> appeals court revives one claim -> they leave anyway -> who's right?",
+ "hook_style": "statement",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "A jury gave them $75,000 over Christmas lights. A judge made it $4.",
+ "caption": "True story: 200,000 lights, a camel named Dolly and eight years in court. Family or neighbours, who's right? (Cast characters are stand-ins.)",
+ "hashtags": "#truestory #christmaslights #hoa #storytime #whosright #shorts",
+ "sources": [
+  "https://www.spokesman.com/stories/2018/nov/06/jury-awards-75000-to-hayden-couple-in-war-on-chris/",
+  "https://spokesman.com/stories/2019/apr/10/judge-reverses-jurys-decision-to-say-hoa-did-not-d",
+  "https://www.spokesman.com/stories/2024/jul/10/appellate-judges-mostly-rule-against-hayden-christ",
+  "https://cdapress.com/news/2024/jul/12/appellate-court-rules-mostly-against-hayden-christmas-display",
+  "https://law.com/litigationdaily/2018/11/27/daily-dicta-gaudy-christmas-decorations-or-religious-discrimination-jury-slams-hoas-bid-to-rein-in-extravaganza",
+  "https://www.mentalfloss.com/holidays/christmas/idaho-couple-wins-lawsuit-over-holiday-light-display",
+  "https://cdn.ca9.uscourts.gov/datastore/opinions/2024/06/17/19-35390.pdf"
+ ],
+ "highlight": [
+  "JURY",
+  "THOUSAND",
+  "FOUR",
+  "DOLLARS",
+  "CAMEL",
+  "DOLLY",
+  "LETTER",
+  "SUES",
+  "UNANIMOUS",
+  "APPEALS",
+  "RIGHT"
+ ],
+ "roles": {},
+ "viral_score": 74.6,
+ "category": "who's right",
+ "voice": "",
+ "sentences": [
+  {
+   "text": "A jury gave a family seventy-five thousand dollars over Christmas lights.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "$75,000",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Then a judge made it... four dollars.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.6
+    },
+    "big": "$4",
+    "camera": "shake",
+    "dez": "smug"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Twenty fifteen, Idaho. A family buys a house in an HOA neighbourhood.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "2015",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Before they move in, the association sends a letter.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "✉️",
+      0.8,
+      0.45,
+      260
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "It mentions lawsuits... and that some neighbours aren't Christian.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "THE LETTER",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "They don't do a few lights. They do two hundred thousand.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "200,000",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Five nights. A nativity. And a camel named Dolly.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🐪",
+      0.75,
+      0.55,
+      380
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Bro, a CAMEL?",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Bro, a CAMEL?"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "Thousands show up. In twenty seventeen, the family sues for religious discrimination.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "LAWSUIT",
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Unanimous jury. Seventy-five grand to the family.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "$75,000",
+    "motion": "jump",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Then the judge steps in...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "He rules: no discrimination, and they broke the rules. Four dollars.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.7
+    },
+    "big": "$4",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Four DOLLARS?",
+   "speaker": "narrator",
+   "emotion": "disgusted",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Four DOLLARS?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "In twenty twenty-four, an appeals court revives one claim.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "2024",
+    "camera": "shake",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Nah, it's not over.",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Nah, it's NOT over."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "By then, they'd announced they were leaving Idaho.",
+   "speaker": "narrator",
+   "emotion": "sad",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "So who's right: the family with the camel, or the neighbours?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO'S RIGHT?",
+    "dez": null
+   }
+  }
+ ]
+}
