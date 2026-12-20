@@ -31,7 +31,12 @@
     "tags": [],
     "duration": "PT1M3S"
    },
-   "rank": 1
+   "rank": 1,
+   "hook_structure": "Numbered listicle promise in title ('10 Weird Things') about a famous name",
+   "emotional_triggers": "curiosity, awe",
+   "retention_techniques": "count-down list keeps an open loop (what's #1?)",
+   "why_it_works": "Hypothesis: famous name + 'weird things' + numbered list gives a clear reason to keep watching; 268x a tiny channel's median suggests the topic, not the channel, carried it.",
+   "adaptation_idea": "Use a running number counter on screen so viewers track progress toward a payoff (fits our FACTS slot)."
   },
   {
    "platform": "youtube",
@@ -88,7 +93,12 @@
     ],
     "duration": "PT1M28S"
    },
-   "rank": 3
+   "rank": 3,
+   "hook_structure": "Situation stakes in title: forced proximity with an ex",
+   "emotional_triggers": "cringe, drama, romance",
+   "retention_techniques": "forced-proximity premise escalates by itself",
+   "why_it_works": "Hypothesis: 'stuck with your ex' is a high-tension relationship premise; 119x creator median.",
+   "adaptation_idea": "An ex re-entering at the worst moment (Christmas Eve) as our 17:00 relationship story, with our own premise."
   },
   {
    "platform": "youtube",
@@ -195,7 +205,12 @@
     "tags": [],
     "duration": "PT8S"
    },
-   "rank": 7
+   "rank": 7,
+   "hook_structure": "Time-scale comparison that breaks intuition",
+   "emotional_triggers": "surprise, 'wait what'",
+   "retention_techniques": "single counterintuitive claim then proof",
+   "why_it_works": "Hypothesis: one-line paradox is instantly shareable. Note: we ran a similar Cleopatra fact on Dec 3 and it underperformed for us (-1.69), so the format may not fit our audience.",
+   "adaptation_idea": "Don't repeat; borrow only the 'number that sounds wrong but is right' hook for facts."
   },
   {
    "platform": "youtube",
@@ -262,7 +277,12 @@
     ],
     "duration": "PT1M37S"
    },
-   "rank": 9
+   "rank": 9,
+   "hook_structure": "Relationship premise in 5 words, Roblox animation",
+   "emotional_triggers": "romance, cringe",
+   "retention_techniques": "forced proximity, animated cast",
+   "why_it_works": "Hypothesis: simple relatable romance premise + blocky animation (our look); 39x median.",
+   "adaptation_idea": "Keep premises explainable in one line; blocky 3D cast acting it out."
   },
   {
    "platform": "youtube",
@@ -301,7 +321,12 @@
     ],
     "duration": "PT38S"
    },
-   "rank": 10
+   "rank": 10,
+   "hook_structure": "Question title on cheating, Roblox story",
+   "emotional_triggers": "outrage, suspicion",
+   "retention_techniques": "accusation then reveal",
+   "why_it_works": "Hypothesis: cheating accusation questions pull comments; 25x median.",
+   "adaptation_idea": "Use a question hook for a suspicion story; end with a who's-wrong question."
   },
   {
    "platform": "youtube",
@@ -393,7 +418,12 @@
     "tags": [],
     "duration": "PT40S"
    },
-   "rank": 14
+   "rank": 14,
+   "hook_structure": "Second-person 'What if you...' about an everyday holiday situation",
+   "emotional_triggers": "cringe, humour",
+   "retention_techniques": "hypothetical escalates step by step",
+   "why_it_works": "Hypothesis: second-person + seasonal travel situation; 20x median.",
+   "adaptation_idea": "Second-person question hook for an everyday holiday situation (Boxing Day line)."
   },
   {
    "platform": "youtube",
@@ -416,7 +446,12 @@
     "tags": [],
     "duration": "PT35S"
    },
-   "rank": 15
+   "rank": 15,
+   "hook_structure": "Price contrast in the title ($1 vs $20)",
+   "emotional_triggers": "curiosity, money",
+   "retention_techniques": "two numbers create an open question",
+   "why_it_works": "Hypothesis: a money contrast is an instant curiosity gap; 20x median.",
+   "adaptation_idea": "Money counter that escalates and then flips ($50 -> $200 -> who actually paid)."
   },
   {
    "platform": "youtube",
@@ -462,7 +497,12 @@
     "tags": [],
     "duration": "PT17S"
    },
-   "rank": 17
+   "rank": 17,
+   "hook_structure": "Warning-style title ('Never fall asleep when...')",
+   "emotional_triggers": "humour, schadenfreude",
+   "retention_techniques": "prank escalation",
+   "why_it_works": "Hypothesis: warning framing + friend prank; 139k views, 8.9x median.",
+   "adaptation_idea": "Friend-betrayal comedy beat (friend sells your spot) in the funny-situation slot."
   },
   {
    "platform": "youtube",
@@ -573,7 +613,12 @@
     ],
     "duration": "PT1M44S"
    },
-   "rank": 21
+   "rank": 21,
+   "hook_structure": "'In this town, everyone...' world-rule hook",
+   "emotional_triggers": "whimsy, curiosity",
+   "retention_techniques": "world rule then exception",
+   "why_it_works": "Hypothesis: world-rule premise is an established format right now (also #inthistown rising per SocialPilot, Virlo 'peaking').",
+   "adaptation_idea": "Our own world-rule story with an 'everyone except me' exception; we've used world rules before, so keep it fresh."
   },
   {
    "platform": "youtube",
@@ -713,7 +758,12 @@
     ],
     "duration": "PT2M20S"
    },
-   "rank": 26
+   "rank": 26,
+   "hook_structure": "AITA question title",
+   "emotional_triggers": "judgement, outrage",
+   "retention_techniques": "verdict ask",
+   "why_it_works": "Hypothesis: AITA framing invites the viewer to judge; 8.7x median.",
+   "adaptation_idea": "Who's-right ending with a clear binary choice."
   },
   {
    "platform": "youtube",
@@ -4147,6 +4197,35 @@
     "duration": "PT11S"
    },
    "rank": 145
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": null,
+   "title": "Trend: 'In This Town Everybody Goes Out Partying Except Me'",
+   "views": null,
+   "evidence_level": "metadata only",
+   "secondhand": true,
+   "notes": "Virlo trend tracker (updated Dec 19, 2026): Peaking, 1,816 videos, first seen Oct 27, 2026; one example video shown at 9.1M views. SocialPilot lists #inthistown as Rising.",
+   "hook_structure": "'In this town, everybody X... except me'",
+   "emotional_triggers": "relatable left-out feeling, whimsy",
+   "retention_techniques": "world rule then exception",
+   "why_it_works": "Hypothesis: the 'except me' twist gives an underdog to root for.",
+   "adaptation_idea": "World-rule story where everyone's Christmas wish comes true except the main character's."
+  },
+  {
+   "platform": "news",
+   "url": "https://www.pnc.com/insights/wealth-management/markets-economy/the-cost-of-christmas-rises-in-pncs-2026-index.html",
+   "creator": "PNC",
+   "title": "PNC Christmas Price Index 2026: $52,983.24 (+2.7%); True Cost $223,602.76",
+   "views": null,
+   "evidence_level": "text read",
+   "secondhand": true,
+   "hook_structure": "price of a famous song",
+   "emotional_triggers": "surprise, money",
+   "retention_techniques": "escalating counter",
+   "why_it_works": "Hypothesis: seasonal, numeric, universally known song.",
+   "adaptation_idea": "FACTS video with a counter ticking from $20 partridge to $223,602."
   }
  ]
 }

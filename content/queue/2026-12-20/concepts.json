@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-20",
+ "concepts": [
+  {
+   "slug": "twelve-days-real-price",
+   "label": "FACTS",
+   "category": "crazy facts",
+   "logline": "PNC's 2026 index: one set of the Twelve Days of Christmas gifts costs $52,983.24; buying every repeat in the song (364 gifts) costs $223,602.76, and ten leaping lords cost more than the swans.",
+   "hook": "How much would your true love actually spend on the Twelve Days of Christmas?",
+   "inspired_by": [
+    "research 2026-12-20: numbered-list outliers (Andre the Giant 268x, Lemonade $1 vs $20 20x): running number + money contrast",
+    "PNC Christmas Price Index 2026 news (Dec 2)",
+    "SPEC Learned 2026-12-14: true slot with cast stand-in and money counter"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 5,
+    "curiosity": 8,
+    "relatability": 7,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 7,
+    "comments": 7,
+    "visual": 8,
+    "audience": 5
+   },
+   "why": "Everyone knows the song; counter climbing to $223,602 is built-in escalation; fresh 2026 numbers. Facts have underperformed for us, so audience kept at 5.",
+   "viral_score": 67.2,
+   "weaknesses": [
+    "emotion 5/10: Strength of the feeling it triggers (outrage, cringe, awe, laughter, sympathy).",
+    "audience 5/10: Fit with our audience and what our own data says is working."
+   ],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "kfc-christmas-japan",
+   "label": "FACTS",
+   "category": "crazy facts",
+   "logline": "Millions of families in Japan reserve KFC for Christmas dinner, a tradition started by a 1974 ad campaign.",
+   "hook": "In Japan, you have to book your Christmas fried chicken weeks ahead.",
+   "inspired_by": [
+    "research: holiday + food facts outliers"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 5,
+    "curiosity": 7,
+    "relatability": 5,
+    "originality": 3,
+    "retention": 6,
+    "shareability": 6,
+    "comments": 5,
+    "visual": 7,
+    "audience": 5
+   },
+   "why": "Well known and widely covered every December; low originality.",
+   "viral_score": 56.5,
+   "weaknesses": [
+    "emotion 5/10: Strength of the feeling it triggers (outrage, cringe, awe, laughter, sympathy).",
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?",
+    "originality 3/10: Fresh angle vs the last 30 days of ours and what's saturated in research.",
+    "comments 5/10: Does it make people pick a side, confess, or correct it?",
+    "audience 5/10: Fit with our audience and what our own data says is working."
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "ex-texted-me-closet",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "On Christmas Eve her ex texts ME: 'check the top of her closet'. It's a ring box. Not for me: it's the ring he gave her, and he wants it back. She plans to keep it for when I propose.",
+   "hook": "Her ex texted ME at midnight on Christmas Eve: check the top of her closet.",
+   "inspired_by": [
+    "research 2026-12-20: 'Handcuffed to her ex' 119x and Roblox cheating stories 25x: ex re-entering is high tension (structure only)",
+    "our data: relationship drama best category at 17:00"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 8,
+    "curiosity": 9,
+    "relatability": 7,
+    "originality": 7,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 7,
+    "audience": 9
+   },
+   "why": "Ex + mystery box + proposal fake-out; ending is a clear red-flag-or-genius split.",
+   "viral_score": 80.5,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "boxing-day-line-sold",
+   "label": "FICTION",
+   "category": "funny situation",
+   "logline": "I pay a guy $50 to hold my Boxing Day spot; he sells it to my girlfriend for $200, who's in line to buy my present and now needs $200 from me.",
+   "hook": "What would you do if the guy you paid to hold your Boxing Day spot... sold it?",
+   "inspired_by": [
+    "research 2026-12-20: 'What if you pretend to be asleep on a plane' 20x (second-person seasonal situation)",
+    "'Never fall asleep when your friend is a prankster' 8.9x (friend betrayal comedy)",
+    "Lemonade $1 vs $20 (money contrast)"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 8,
+    "retention": 8,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 8,
+    "audience": 8
+   },
+   "why": "Boxing Day is a real event for our Canadian audience next week; circular money joke lands as 'I paid $250 for my own present'.",
+   "viral_score": 77.7,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "wish-waitlist",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "In this town every Christmas wish comes true at midnight, except mine; at the Wish Office I'm #40,000 because my mom's wish outranks mine.",
+   "hook": "In this town, everybody's Christmas wish comes true... except mine.",
+   "inspired_by": [
+    "Virlo trend 'In This Town Everybody Goes Out Partying Except Me' (peaking, secondhand)",
+    "research: 'In This Town, Everyone Is Born With a Funk' 173k views"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 6,
+    "curiosity": 8,
+    "relatability": 6,
+    "originality": 6,
+    "retention": 7,
+    "shareability": 6,
+    "comments": 6,
+    "visual": 8,
+    "audience": 7
+   },
+   "why": "On-trend format, but we've done six world-rule stories this month; comment pull is weaker.",
+   "viral_score": 67.7,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "forty-dollar-plate",
+   "label": "FICTION",
+   "category": "who's right",
+   "logline": "My sister charges $40 a plate for Christmas dinner, plus extras for seconds and leftovers; the money turns out to be for something nobody expected.",
+   "hook": "My sister is charging forty dollars a plate for Christmas dinner.",
+   "inspired_by": [
+    "research: AITAH-style judgement titles (8.7x)",
+    "our data: who's-right endings"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 7,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 6,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 9,
+    "visual": 6,
+    "audience": 7
+   },
+   "why": "Very debatable and relatable, but the reveal is predictable and it sits in the family-Christmas lane we've used a lot.",
+   "viral_score": 70.2,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.186,
+  "emotion": 1.131,
+  "curiosity": 1.198,
+  "relatability": 1.282,
+  "originality": 0.732,
+  "retention": 0.829,
+  "shareability": 1.018,
+  "comments": 1.163,
+  "visual": 0.649,
+  "audience": 0.805
+ }
+}

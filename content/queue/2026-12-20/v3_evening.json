@@ -1,0 +1,443 @@
+{
+ "concept": "boxing-day-line-sold",
+ "viral_score": 77.7,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "funny situation",
+ "structure": "question cold open (he sold my spot) -> 5 AM cold line -> pay Jay $50 -> coffee run -> my girlfriend is in my spot -> Jay sold it for $200 -> quiet beat -> she's buying MY present -> card declines -> she asks me for $200 -> math: $250 to stand in line for my own present -> second twist: Jay is the cashier -> who robbed me worse?",
+ "hook_style": "question",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "I paid him $50 to hold my Boxing Day spot. He sold it.",
+ "caption": "(Fictional story) Five a.m., minus twelve, one coffee run. Somehow I paid for my own present twice. Who robbed me worse?",
+ "hashtags": "#storytime #boxingday #funny #girlfriend #plottwist #shorts",
+ "sources": [],
+ "highlight": [
+  "SOLD",
+  "BOXING",
+  "DAY",
+  "FIFTY",
+  "GIRLFRIEND",
+  "TWO",
+  "HUNDRED",
+  "DECLINED",
+  "CASHIER",
+  "WORSE"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "jay": "bully"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "What would you do if the guy you paid to hold your Boxing Day spot... sold it?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.8
+    },
+    "big": "SOLD",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Five a.m., minus twelve, TV sale line.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "shiver",
+    "emoji": [
+     [
+      "📺",
+      0.8,
+      0.4,
+      220
+     ]
+    ],
+    "big": "5 AM",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "I pay Jay fifty bucks to hold my spot while I grab coffee.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "big": "$50",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Fifty bucks? Say less.",
+   "speaker": "jay",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Fifty bucks? Say less."
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "I come back ten minutes later. Jay's gone...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "☕",
+      0.2,
+      0.55,
+      200
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "And standing in my spot is my girlfriend.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "motion": "jump",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Mia? What are you doing here?",
+   "speaker": "kai",
+   "emotion": "confused",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Mia?! What are you DOING?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Jay sold me this spot. Two hundred dollars.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Two hundred dollars."
+    },
+    "big": "$200",
+    "dez": null
+   }
+  },
+  {
+   "text": "TWO HUNDRED?",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then she leans in and whispers...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "I'm here to buy YOUR present!",
+   "speaker": "mia",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I'm buying YOUR present!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Doors open. She grabs the last TV, taps her card... declined.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "mia_main",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "mia_shocked",
+     "at": 0.8
+    },
+    "big": "DECLINED",
+    "camera": "whip",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Babe, can you spot me two hundred?",
+   "speaker": "mia",
+   "emotion": "sad",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Can you spot me $200?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So I paid two-fifty to wait in line for my own present.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "big": "$250",
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "And the cashier ringing it up? Jay. He works here.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_angry",
+     "at": 0.6
+    },
+    "camera": "punch",
+    "big": "CASHIER",
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, merry Christmas, man.",
+   "speaker": "jay",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Merry Christmas, man."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So who robbed me worse: Jay, or my girlfriend?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "JAY OR HER?",
+    "dez": null
+   }
+  }
+ ]
+}

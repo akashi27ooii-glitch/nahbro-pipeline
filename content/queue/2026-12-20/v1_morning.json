@@ -1,0 +1,442 @@
+{
+ "concept": "twelve-days-real-price",
+ "viral_score": 67.2,
+ "label": "FACTS",
+ "label_color": [
+  242,
+  140,
+  40
+ ],
+ "category": "crazy facts",
+ "structure": "question cold open -> who prices it -> counter climbs gift by gift ($20 -> $430 -> $13,387) -> quiet beat -> most expensive isn't an animal ($17,000) -> drummers' raise -> one set total -> whisper: the song repeats -> true cost $223,602 -> second twist: eight maids cost less than the pear tree -> gifts or cash?",
+ "hook_style": "question",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "The 12 Days of Christmas would cost $223,602 this year",
+ "caption": "Real 2026 prices from PNC's Christmas Price Index. One of each gift is $52,983. Every gift the song actually says? Way more. Gifts or cash?",
+ "hashtags": "#christmas #facts #12daysofchristmas #money #didyouknow #shorts",
+ "sources": [
+  "https://www.pnc.com/insights/wealth-management/markets-economy/the-cost-of-christmas-rises-in-pncs-2026-index.html",
+  "https://finviz.com/news/428335/pncs-2026-christmas-price-index-holiday-inflation-cools-but-the-band-gets-a-raise",
+  "https://www.consumeraffairs.com/news/the-12-days-of-christmas-gifts-cost-nearly-53000-in-2026-120226.html",
+  "https://abc6onyourside.com/news/offbeat/what-do-12-days-of-christmas-gifts-cost-price-2026-increase-gifts"
+ ],
+ "highlight": [
+  "TRUE",
+  "LOVE",
+  "PARTRIDGE",
+  "SWANS",
+  "LORDS",
+  "DRUMMERS",
+  "RAISE",
+  "364",
+  "MAIDS",
+  "CASH"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "How much would your true love actually spend on the Twelve Days of Christmas?",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.75
+    },
+    "big": "12 DAYS",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "A bank, PNC, has priced every gift since nineteen eighty-four.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🎄",
+      0.18,
+      0.4,
+      220
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Day one. One partridge... about twenty bucks.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🐦",
+      0.5,
+      0.6,
+      200
+     ]
+    ],
+    "big": "$20",
+    "dez": "smug"
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "Okay, not bad!",
+   "speaker": "kai",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Okay, not bad!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "The pear tree it sits in? Four hundred and ten.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🍐",
+      0.8,
+      0.4,
+      220
+     ]
+    ],
+    "big": "$430",
+    "camera": "push",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Seven swans a-swimming? Over thirteen thousand dollars.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "emoji": [
+     [
+      "🦢",
+      0.2,
+      0.6,
+      240
+     ]
+    ],
+    "big": "$13,387",
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "Thirteen grand for BIRDS?",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "13 grand for BIRDS?"
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "But the priciest gift isn't even an animal...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "It's ten lords a-leaping. Seventeen thousand dollars.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "big": "$17,000",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Twelve drummers jumped the most: eight point four percent.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🥁",
+      0.8,
+      0.55,
+      220
+     ]
+    ],
+    "big": "+8.4%",
+    "camera": "whip",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "HAHA, the drummers got a RAISE?",
+   "speaker": "mia",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "The drummers got a RAISE?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "One of everything: fifty-two thousand, nine hundred eighty-three dollars.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "$52,983",
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "But the song repeats. Count all three hundred sixty-four gifts...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "big": "364 GIFTS",
+    "dez": null
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Over two hundred twenty-three thousand dollars.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "big": "$223,602",
+    "camera": "shake",
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "Babe... I got you socks.",
+   "speaker": "kai",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I got you socks."
+    },
+    "dez": null
+   },
+   "pause_after": 0.3
+  },
+  {
+   "text": "The twist? All eight maids a-milking cost less than the pear tree.",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "$156",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "So be honest: all three hundred sixty-four gifts... or the cash?",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "GIFTS OR CASH?",
+    "dez": null
+   }
+  }
+ ]
+}

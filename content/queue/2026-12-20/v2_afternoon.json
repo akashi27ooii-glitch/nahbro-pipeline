@@ -1,0 +1,430 @@
+{
+ "concept": "ex-texted-me-closet",
+ "viral_score": 80.5,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "structure": "statement cold open (her ex texts ME) -> midnight sneak -> ring box -> fake-out: is she proposing? -> light flicks on -> 'not for you' -> it's her ex's ring she never returned -> he has my number for 'emergencies' -> quiet beat -> she's keeping it for when I propose -> second twist: it was his grandma's -> who's wrong, her, him or me?",
+ "hook_style": "statement",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "Her ex texted ME on Christmas Eve: check her closet",
+ "caption": "(Fictional story) Midnight. Unknown number. One instruction. I should not have climbed that chair. Who's wrong here?",
+ "hashtags": "#storytime #relationships #girlfriend #christmas #plottwist #shorts",
+ "sources": [],
+ "highlight": [
+  "EX",
+  "CLOSET",
+  "RING",
+  "PROPOSING",
+  "JAY",
+  "EMERGENCIES",
+  "KEEPING",
+  "GRANDMA'S",
+  "WRONG"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "jay": "bully"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "Her ex texted ME at midnight on Christmas Eve: check the top of her closet.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.7
+    },
+    "phone": {
+     "from": "Unknown",
+     "text": "Check the top of her closet."
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Mia's asleep. I'm a grown man tiptoeing on a chair in socks.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "shiver",
+    "camera": "push",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Top shelf, behind her sweaters... a ring box.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "💍",
+      0.8,
+      0.4,
+      240
+     ]
+    ],
+    "big": "RING BOX",
+    "dez": "shocked"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Wait. Is SHE proposing to ME?",
+   "speaker": "kai",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_smug",
+     "at": 0.5
+    },
+    "bubble": {
+     "who": 0,
+     "text": "Is SHE proposing?"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "I'm already practicing my surprised face.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "Then the light flicks on.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "camera": "whip",
+    "dez": null
+   }
+  },
+  {
+   "text": "That's not for you.",
+   "speaker": "mia",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "That's not for you."
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "It's Jay's proposal ring. She never gave it back.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "jay_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "HIS RING",
+    "camera": "punch",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Bro, I just want my ring back.",
+   "speaker": "jay",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I just want my ring back."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Why does your ex have MY number?",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Why does he have MY number?"
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "I gave it to him. For emergencies.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "For emergencies."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "I say, give it back. She just smiles...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "HAHA, nah. I'm keeping it for when YOU propose.",
+   "speaker": "mia",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "For when YOU propose."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Saves you like three grand, babe.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "$3,000",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then my phone buzzes again. It's Jay...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "shocked"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "That ring was his grandma's.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Jay",
+     "text": "Tell her it was my grandma's."
+    },
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "big": "GRANDMA'S",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "So who's wrong here: her, him, or me for climbing that chair?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO'S WRONG?",
+    "dez": null
+   }
+  }
+ ]
+}
