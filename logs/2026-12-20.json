@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-20",
+  "started": "2026-12-20T05:39:59.150861-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "The 12 Days of Christmas would cost $223,602 this year",
+      "voice": "cast: af_heart, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-20/2026-12-20_v1_morning.mp4",
+      "seconds": 57.7,
+      "preview": "logs/previews/2026-12-20_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-20/2026-12-20_v1_morning.mp4",
+      "scheduled_for": "2026-12-20T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "skipped": "rolling 24h limit",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "error": "not scheduled: youtube allows 2 posts per rolling 24h and moving it would be more than 4h late"
+        },
+        {
+          "ok": true,
+          "post_id": "6b27b77d425e7504c49d3bc7",
+          "status": "scheduled",
+          "dueAt": "2026-12-20T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "Her ex texted ME on Christmas Eve: check her closet",
+      "voice": "cast: af_heart, am_fenrir, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-20/2026-12-20_v2_afternoon.mp4",
+      "seconds": 49.5,
+      "preview": "logs/previews/2026-12-20_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-20/2026-12-20_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-20T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b27b2b5cdca2b4c2a79f5a9",
+          "status": "scheduled",
+          "dueAt": "2026-12-20T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b27b2b6cdca2b4c2a79f5aa",
+          "status": "scheduled",
+          "dueAt": "2026-12-20T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "I paid him $50 to hold my Boxing Day spot. He sold it.",
+      "voice": "cast: af_heart, am_fenrir, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-20/2026-12-20_v3_evening.mp4",
+      "seconds": 51.4,
+      "preview": "logs/previews/2026-12-20_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-20/2026-12-20_v3_evening.mp4",
+      "scheduled_for": "2026-12-20T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "error": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "skipped": "daily limit"
+        },
+        {
+          "ok": true,
+          "post_id": "6b27b4f8544619e1600032ea",
+          "status": "scheduled",
+          "dueAt": "2026-12-21T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "v3_evening.json -> StoryTime Vault: daily post limit, not posted there",
+    "v1_morning.json -> StoryTime Vault: rolling 24h limit, not posted there"
+  ],
+  "finished": "2026-12-20T06:09:49.469153-05:00"
+}
