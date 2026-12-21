@@ -74,7 +74,7 @@ Each sentence is performed by one voice. `speaker` says who: `narrator` (the mai
 
 | key | what it does |
 |---|---|
-| `bg` | 3D set: `studio` (brand hangout set, the default), `room`, `restaurant`, `street`, `street_night`, `office`, `school`, `space`, `desert` |
+| `bg` | 3D set: `studio` (brand hangout set, the default), `room`, `dining`, `restaurant`, `street`, `street_night`, `office`, `school`, `space`, `desert` |
 | `chars` | list of `[asset, x (0-1), scale]`. Assets: `dez_neutral`, `dez_shocked`, `dez_smug`; `kayla_main`, `kayla_shocked`, `kayla_angry`, `kayla_smug`; `marcus_boyfriend`, `marcus_shocked`, `marcus_angry`, `marcus_smug`; `tash_bestie`, `tash_shocked`, `tash_angry`, `tash_smug`. Scale 1.0 = two people, 1.15 = one, 1.5-1.6 = Dez full body. |
 | `swap` | visual punchline: `{"index": 0, "to": "kayla_shocked", "at": 0.5}` changes that character's face partway through the sentence |
 | `motion` | `slide_in` (enter from the sides), `jump` (shock hop), `shiver` (cold/nervous) |
@@ -133,6 +133,10 @@ Videos render as a blocky 3D world (think the animated storytime reels Steven pi
 - The first sentence in each new location gets an automatic establishing crane shot, so start a new place with a sentence of at least ~1.5 s.
 - Captions are big single words (config `caption_words: 1`).
 - High-concept "world rules" hooks work well with this look ("In this town, every lie...", "When you fall asleep here, you wake up in the clouds"). Write our own; never reuse another creator's premise or lines.
+
+## 3D upgrade (Dec 21): `dining`
+
+- New location `dining`: a family dining room on a winter evening: dinner table with a turkey and candles behind the actors, a decorated tree with twinkling bulbs on the left, string lights and a snowy window. Use it for family dinners, meeting her parents, holiday confessions (our best category) instead of `room` or `restaurant`. The 2D fallback draws it as `room`.
 
 ## Learned so far
 
