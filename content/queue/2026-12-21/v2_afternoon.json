@@ -1,0 +1,444 @@
+{
+ "concept": "regifted-watch",
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "structure": "question cold open (same gift back) -> Christmas morning excitement -> familiar watch -> engraving reveal -> 'it's symbolic' -> quiet beat -> pawn ticket dated Dec 26 -> she confesses -> best friend walks in -> second twist: SHE bought it back, wants $300 -> who pays?",
+ "hook_style": "question",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "My girlfriend gave me the watch I gave HER last Christmas",
+ "caption": "(Fictional story) Same box. Same watch. My name engraved on the back. Then a receipt fell out. Who's paying Tash?",
+ "hashtags": "#storytime #relationships #girlfriend #christmas #plottwist #shorts",
+ "sources": [],
+ "highlight": [
+  "SAME",
+  "WATCH",
+  "FOREVER",
+  "MY",
+  "SYMBOLIC",
+  "PAWN",
+  "DECEMBER",
+  "TWENTY-SIXTH",
+  "LAST",
+  "TASH",
+  "DID",
+  "HUNDRED",
+  "WHO'S"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "tash": "female_2"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "What would you do if your girlfriend gave you the SAME watch you gave her last Christmas?",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.7
+    },
+    "emoji": [
+     [
+      "⌚",
+      0.8,
+      0.4,
+      240
+     ]
+    ],
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Christmas morning. Mia hands me a tiny box, and she's beaming.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Open it, open it!",
+   "speaker": "mia",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Open it, open it!"
+    },
+    "emoji": [
+     [
+      "🎁",
+      0.5,
+      0.45,
+      220
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "A silver watch. Weirdly familiar...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "smug"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "I flip it over. The back says: Forever, Kai.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.65
+    },
+    "big": "FOREVER, KAI",
+    "dez": null
+   }
+  },
+  {
+   "text": "Babe. This is MY watch.",
+   "speaker": "kai",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "This is MY watch."
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "It's symbolic. Our love came full circle.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "It's symbolic."
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "Full circle. Sure.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "Then a little paper falls out of the box...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🧾",
+      0.8,
+      0.4,
+      220
+     ]
+    ],
+    "camera": "push",
+    "dez": "shocked"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "A pawn shop ticket. Dated December twenty-sixth. LAST year.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "restaurant",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_angry",
+     "at": 0.6
+    },
+    "big": "DEC 26",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "You pawned it the day after?",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "The DAY after?"
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "I needed rent! But I bought it back!",
+   "speaker": "mia",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I bought it back!"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Then her best friend Tash walks in, eating my cookies...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "HAHA, she didn't buy it back. I did.",
+   "speaker": "tash",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I did."
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Three hundred bucks. And she wants it back.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "$300",
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "So, who's paying me?",
+   "speaker": "tash",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Who's paying me?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Who pays Tash: me, Mia, or nobody?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO PAYS?",
+    "dez": null
+   }
+  }
+ ],
+ "viral_score": 79.0
+}

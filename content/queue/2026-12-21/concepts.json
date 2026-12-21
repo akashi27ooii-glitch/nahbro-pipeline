@@ -1,0 +1,191 @@
+{
+ "date": "2026-12-21",
+ "concepts": [
+  {
+   "slug": "sodeto-village-lottery",
+   "label": "TRUE STORY",
+   "category": "unbelievable true story",
+   "logline": "Dec 22, 2011: the housewives' association of Sodeto (Spain, ~250 people) sold El Gordo shares door to door; almost every household won about 100,000 euros a share. They missed one house: a Greek filmmaker, Costis Mitsotakis, who grabbed his camera and filmed the party.",
+   "hook": "In 2011, a whole village won the Christmas lottery. Except one guy.",
+   "inspired_by": [
+    "Virlo storytime study (Nov 2026, secondhand): mystery-setup openers had the best median views",
+    "SPEC Learned 2026-12-14: true slot with cast stand-in, money counter and a comment question",
+    "timely: Spain's El Gordo draw is Dec 22"
+   ],
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 7,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 7,
+    "visual": 7,
+    "audience": 6
+   },
+   "why": "Contradiction hook (everyone won but one), money counter, timely (draw is tomorrow), 'would you be bitter?' comment pull. True stories underperform for us, so audience 6.",
+   "viral_score": 73.8,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v1_morning"
+  },
+  {
+   "slug": "ikea-monkey-custody",
+   "label": "TRUE STORY",
+   "category": "who's right",
+   "logline": "Dec 9, 2012: Darwin, a baby Japanese macaque in a shearling coat, escaped a crate in a car at a Toronto IKEA; owner fined, monkey sent to a sanctuary; she sued, judge ruled a wild animal that escapes isn't hers anymore; she owed ~$83,000 in costs.",
+   "hook": "A monkey in a tiny shearling coat walked into a Toronto IKEA.",
+   "inspired_by": [
+    "Virlo Dec 2026 trend list (secondhand): 'Best IKEA Plushie Debate' title",
+    "SPEC Learned: who's-right debate for true slot"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 7,
+    "relatability": 5,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 6,
+    "audience": 6
+   },
+   "why": "Absurd image and a real custody verdict to argue about; but we have no monkey asset (emoji only) and it's 14 years old.",
+   "viral_score": 69.3,
+   "weaknesses": [
+    "relatability 5/10: Has the viewer lived, feared or seen this situation?"
+   ],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "regifted-watch",
+   "label": "FICTION",
+   "category": "relationship drama",
+   "logline": "She gives him a watch for Christmas; it's the one he gave her last year, his engraving still on the back; she says it's 'symbolic'; then the pawn-shop ticket falls out of the box; second twist: her mom bought it back.",
+   "hook": "What would you do if your girlfriend gave you the SAME watch you gave her last Christmas?",
+   "inspired_by": [
+    "Virlo Dec 2026 (secondhand): 'Christmas list' / gift formats trending",
+    "our best posts: gift + girlfriend reveals (Dec 11, 12, 13)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 8,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 9,
+    "visual": 7,
+    "audience": 8
+   },
+   "why": "Regifting is everyone's Christmas fear; engraving is an on-screen clue; pawn ticket + mom twist gives a double payoff and a who's-worse vote.",
+   "viral_score": 79.0,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v2_afternoon"
+  },
+  {
+   "slug": "music-recap-our-song",
+   "label": "FICTION",
+   "category": "crazy relationship story",
+   "logline": "Her year-in-music recap says she played 'our song' 1,400 times; they met in October; the song was hers and her ex's; twist: the ex's recap shows it too, same nights.",
+   "hook": "Her music recap says she played our song 1,400 times. We met in October.",
+   "inspired_by": [
+    "year-end recap Reels trend (Mean CEO Dec 2026, secondhand)",
+    "number counter that escalates (SPEC)"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 8,
+    "curiosity": 8,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 7,
+    "shareability": 8,
+    "comments": 8,
+    "visual": 6,
+    "audience": 8
+   },
+   "why": "Timely recap season, clean number contradiction; visually thinner (phone screens).",
+   "viral_score": 77.1,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": true,
+   "slot": "v3_evening"
+  },
+  {
+   "slug": "longest-night-thoughts",
+   "label": "FICTION",
+   "category": "unexpected twist",
+   "logline": "On the longest night of the year, this town hears everyone's thoughts out loud for one hour; Christmas dinner at his girlfriend's parents goes wrong thought by thought; twist: her dad's thought is the kindest; second twist: hers is the worst.",
+   "hook": "On the longest night of the year, everyone in this town hears your thoughts.",
+   "inspired_by": [
+    "'In this town...' world-rule trend (Virlo Dec 2026 list; Hooked: Roblox #inthistown story, secondhand)",
+    "Dec 21 is the winter solstice"
+   ],
+   "scores": {
+    "hook": 8,
+    "emotion": 7,
+    "curiosity": 8,
+    "relatability": 7,
+    "originality": 6,
+    "retention": 8,
+    "shareability": 7,
+    "comments": 7,
+    "visual": 8,
+    "audience": 7
+   },
+   "why": "World-rule hook is trending and timely tonight; every thought is a new turn; we've done several world-rule videos, so originality 6.",
+   "viral_score": 73.1,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  },
+  {
+   "slug": "roommate-tree-bill",
+   "label": "FICTION",
+   "category": "controversial everyday situation",
+   "logline": "Roommate bills him $14 for the Christmas tree's electricity, itemized; he retaliates by billing for her oven use; escalates to a spreadsheet war; twist: the landlord pays utilities.",
+   "hook": "My roommate charged me $14 for the Christmas tree's electricity.",
+   "inspired_by": [
+    "who's-right debates (SPEC)",
+    "Pepsi/Christmas lights money-counter videos of ours"
+   ],
+   "scores": {
+    "hook": 7,
+    "emotion": 6,
+    "curiosity": 6,
+    "relatability": 8,
+    "originality": 7,
+    "retention": 6,
+    "shareability": 7,
+    "comments": 8,
+    "visual": 6,
+    "audience": 6
+   },
+   "why": "Very relatable petty fight; small stakes may cap curiosity.",
+   "viral_score": 67.8,
+   "weaknesses": [],
+   "score_type": "prediction",
+   "selected": false
+  }
+ ],
+ "weights_used": {
+  "hook": 1.186,
+  "emotion": 1.131,
+  "curiosity": 1.198,
+  "relatability": 1.282,
+  "originality": 0.732,
+  "retention": 0.829,
+  "shareability": 1.018,
+  "comments": 1.163,
+  "visual": 0.649,
+  "audience": 0.805
+ }
+}

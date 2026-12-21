@@ -1,0 +1,407 @@
+{
+ "concept": "music-recap-our-song",
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "crazy relationship story",
+ "structure": "number contradiction cold open (1,400 plays, met in October) -> the math -> ask her -> quiet beat: check her top month -> March -> our song was her ex's -> ex shows up -> she defends it -> quiet beat -> his recap: same nights -> shared playlist -> second twist: I'm on it too -> red flag or overreacting?",
+ "hook_style": "statement",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "Her music recap says she played our song 1,400 times. We met in October.",
+ "caption": "(Fictional story) 1,400 plays. We've known each other since October. The math wasn't mathing. Red flag or overreacting?",
+ "hashtags": "#storytime #relationships #girlfriend #redflag #plottwist #shorts",
+ "sources": [],
+ "highlight": [
+  "1,400",
+  "OCTOBER",
+  "SEVENTEEN",
+  "MARCH",
+  "WASN'T",
+  "MARCUS",
+  "EX'S",
+  "SAME",
+  "TOGETHER",
+  "TOO",
+  "RED"
+ ],
+ "roles": {
+  "jay": "main",
+  "kayla": "female",
+  "marcus": "bully"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "Her music recap says she played our song one thousand four hundred times. We met in October.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Year Recap",
+     "text": "Top song: 1,400 plays"
+    },
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.75
+    },
+    "big": "1,400",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "That's seventeen plays a day. Minimum.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "big": "17 A DAY",
+    "dez": null
+   }
+  },
+  {
+   "text": "Babe... when did you play it THIS much?",
+   "speaker": "jay",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "When did you play it THIS much?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "I just really love us.",
+   "speaker": "kayla",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I just really love us."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So I check her recap again. Her top listening month...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "March. Seven months before she met me.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.3
+    },
+    "big": "MARCH",
+    "flags": 1,
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Our song was never our song.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "shiver",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "It was her and Marcus's song. Her ex.",
+   "speaker": "narrator",
+   "emotion": "angry",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "flags": 2,
+    "camera": "whip",
+    "dez": null
+   }
+  },
+  {
+   "text": "Yeah, I picked that song, bro.",
+   "speaker": "marcus",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I picked that song, bro."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "You gave me your EX'S song?",
+   "speaker": "jay",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Your EX'S song?"
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, it's a good song! Why waste it?",
+   "speaker": "kayla",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Why waste it?"
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Then Marcus pulls up HIS recap...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "marcus_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Same song. Same nights. Eleven PM, every night.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "marcus_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "phone": {
+     "from": "Marcus",
+     "text": "Top song: 1,390 plays"
+    },
+    "big": "11 PM",
+    "flags": 3,
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Wait. You two listen TOGETHER?",
+   "speaker": "jay",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "You listen TOGETHER?"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "Bro, it's a shared playlist. You're on it too.",
+   "speaker": "marcus",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "marcus_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "You're on it too."
+    },
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.7
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Red flag, or am I overreacting?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "RED FLAG?",
+    "dez": null
+   }
+  }
+ ],
+ "viral_score": 77.1
+}

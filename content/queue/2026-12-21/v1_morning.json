@@ -1,0 +1,364 @@
+{
+ "concept": "sodeto-village-lottery",
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "unbelievable true story",
+ "structure": "contradiction cold open (everyone won but one) -> tiny village + who sold the shares -> jackpot counter -> party -> quiet beat: one door skipped -> who he was -> asleep while the town got rich -> he films the party (his own quote) -> months later his verdict (quote) -> regrets nothing -> happy for them or bitter?",
+ "hook_style": "statement",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "A whole village won the Christmas lottery. Except one guy.",
+ "caption": "True story: Sodeto, Spain, December 2011. Characters are cast stand-ins. Would you be happy for your neighbours or bitter?",
+ "hashtags": "#truestory #storytime #lottery #christmas #spain #shorts",
+ "sources": [
+  "https://99percentinvisible.org/episode/el-gordo/",
+  "https://abcnews.com/blogs/entertainment/2012/04/only-man-left-out-of-towns-lotto-win-plans-documentary",
+  "https://www.huffpost.com/entry/town-wins-lottery-_n_1247855",
+  "https://greekreporter.com/2014/12/22/worlds-unluckiest-man-makes-documentary-on-luckiest-spanish-village/"
+ ],
+ "highlight": [
+  "VILLAGE",
+  "EXCEPT",
+  "250",
+  "HUNDRED",
+  "THOUSAND",
+  "CHAMPAGNE",
+  "ONE",
+  "ASLEEP",
+  "CAMERA",
+  "HAPPIER",
+  "NOTHING",
+  "BITTER"
+ ],
+ "roles": {
+  "kai": "main"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "In 2011, a whole Spanish village won the Christmas lottery. Except one guy.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.75
+    },
+    "big": "1 GUY",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "The village is called Sodeto. About two hundred and fifty people.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "school_ext",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "250 PEOPLE",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "The housewives' club sells lottery shares door to door.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "mia_main",
+      0.35,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "emoji": [
+     [
+      "🎟️",
+      0.53,
+      0.3,
+      220
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "Almost every house buys in. Then their number hits the jackpot...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "shocked"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Every share is worth about a hundred thousand euros.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "gramps_shocked",
+     "at": 0.4
+    },
+    "motion": "jump",
+    "big": "€100,000",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Champagne in the street. New tractors. Mortgages paid off.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "mia_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🍾",
+      0.5,
+      0.2,
+      240
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "But the ladies forgot to knock on one door...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "neutral"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "Costis Mitsotakis. A Greek filmmaker living in the village.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "€0",
+    "dez": null
+   }
+  },
+  {
+   "text": "He was asleep while his whole town got rich.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "emoji": [
+     [
+      "💤",
+      0.8,
+      0.15,
+      200
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "So he grabs his camera and films the party.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "camera": "whip",
+    "dez": null
+   }
+  },
+  {
+   "text": "Champagne. People were dancing, screaming.",
+   "speaker": "kai",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "People were dancing, screaming."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "Months later, reporters ask him how the town changed.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "People are as they were before. Happier.",
+   "speaker": "kai",
+   "emotion": "smug",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Happier."
+    },
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Does he regret missing out? Nothing.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "street",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "NO REGRETS",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Be honest. Would you be happy for your neighbours, or bitter forever?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "HAPPY OR BITTER?",
+    "dez": null
+   }
+  }
+ ],
+ "viral_score": 73.8
+}

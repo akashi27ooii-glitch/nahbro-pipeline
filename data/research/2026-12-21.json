@@ -47,7 +47,12 @@
     ],
     "duration": "PT14S"
    },
-   "rank": 1
+   "rank": 1,
+   "hook_structure": "Accusation title with a household threat ('The Maid Wants My Husband') + 'Part 10' series label",
+   "emotional_triggers": "jealousy, outrage, betrayal",
+   "retention_techniques": "serialized parts create return viewers; 14 s part ends mid-conflict",
+   "why_it_works": "Hypothesis: series numbering + 14 s length (Virlo: <15 s gets more views) let viewers binge; 545x a tiny channel's median.",
+   "adaptation_idea": "Try a two-part story some day: part 1 ends on the reveal, title says 'Part 1'."
   },
   {
    "platform": "youtube",
@@ -116,7 +121,12 @@
     "tags": [],
     "duration": "PT3M1S"
    },
-   "rank": 4
+   "rank": 4,
+   "hook_structure": "Confession-of-consequence title ('I Kicked My Husband Out Over Our Neighbor')",
+   "emotional_triggers": "betrayal, curiosity about the neighbor",
+   "retention_techniques": "first-person storytime; payoff already stated so viewers watch for the why",
+   "why_it_works": "Hypothesis: outcome-first title creates a 'how did it get there' question; long (3 min) yet 51x median.",
+   "adaptation_idea": "Outcome-first hook: say the ending as the opening line, then rewind."
   },
   {
    "platform": "youtube",
@@ -178,7 +188,12 @@
     ],
     "duration": "PT1M6S"
    },
-   "rank": 6
+   "rank": 6,
+   "hook_structure": "Ironic rule reversal in title (plague doctor marks the HEALTHY houses)",
+   "emotional_triggers": "dark curiosity, irony",
+   "retention_techniques": "animated horror-comedy; reversal teased from the title",
+   "why_it_works": "Hypothesis: a twisted rule is the open loop; animation channel at 54x median.",
+   "adaptation_idea": "World-rule with an ironic reversal (the mark means the opposite)."
   },
   {
    "platform": "youtube",
@@ -207,7 +222,12 @@
     ],
     "duration": "PT1M18S"
    },
-   "rank": 7
+   "rank": 7,
+   "hook_structure": "Quoted absurd request ('not to super-glue my baby') + authority escalation ('They sent the doctor in')",
+   "emotional_triggers": "disbelief, humor",
+   "retention_techniques": "Reddit story narration; escalation to an authority figure",
+   "why_it_works": "Hypothesis: absurd specific detail in quotes stops the scroll; 56x median.",
+   "adaptation_idea": "Use one absurd quoted detail in the hook and escalate to a higher authority."
   },
   {
    "platform": "youtube",
@@ -258,7 +278,12 @@
     "tags": [],
     "duration": "PT8S"
    },
-   "rank": 9
+   "rank": 9,
+   "hook_structure": "Money + family favoritism + revenge twist ('Dad gave my brother $80,000, so I bought his debt')",
+   "emotional_triggers": "unfairness, revenge satisfaction",
+   "retention_techniques": "8 s clip with the full arc in the title",
+   "why_it_works": "Hypothesis: sibling unfairness + dollar figure + clever revenge; 856x tiny channel median (small sample).",
+   "adaptation_idea": "Family-money revenge with a specific dollar counter (fits who's-right)."
   },
   {
    "platform": "youtube",
@@ -281,7 +306,12 @@
     "tags": [],
     "duration": "PT29S"
    },
-   "rank": 10
+   "rank": 10,
+   "hook_structure": "Second-person 'What to do if...' situation",
+   "emotional_triggers": "cringe, embarrassment",
+   "retention_techniques": "29 s animated how-to-survive-cringe format",
+   "why_it_works": "Hypothesis: universal fear + second person, 222k views at 19x a big median.",
+   "adaptation_idea": "Second-person cringe scenario ('What to do if you...') as a hook style."
   },
   {
    "platform": "youtube",
@@ -343,7 +373,12 @@
     ],
     "duration": "PT1M37S"
    },
-   "rank": 12
+   "rank": 12,
+   "hook_structure": "Relationship situation title ('My crush became my roommate') with Roblox animation",
+   "emotional_triggers": "awkwardness, romance",
+   "retention_techniques": "Roblox-style animated storytime, 1m37s",
+   "why_it_works": "Hypothesis: forced-proximity romance + blocky animation look (like ours); 32x median.",
+   "adaptation_idea": "Forced-proximity premise for a fiction slot (roommate/coworker/neighbor)."
   },
   {
    "platform": "youtube",
@@ -405,7 +440,12 @@
     ],
     "duration": "PT38S"
    },
-   "rank": 14
+   "rank": 14,
+   "hook_structure": "Shock question ('She Was CHEATING on Her Boyfriend?!') + Roblox story",
+   "emotional_triggers": "betrayal",
+   "retention_techniques": "short 38 s, Roblox-animated cast",
+   "why_it_works": "Hypothesis: cheating reveal + animated cast; 26x median.",
+   "adaptation_idea": "Confirms relationship drama + animated cast; keep it in the 17:00 slot."
   },
   {
    "platform": "youtube",
@@ -538,7 +578,12 @@
     ],
     "duration": "PT1M1S"
    },
-   "rank": 18
+   "rank": 18,
+   "hook_structure": "World rule ('Every Lie Makes You HEAVIER')",
+   "emotional_triggers": "curiosity, guilt humor",
+   "retention_techniques": "Roblox animated storytime; rule shown escalating",
+   "why_it_works": "Hypothesis: physical consequence of lying = visible escalation; 19x median.",
+   "adaptation_idea": "Our 'every lie raises your chair' (Dec 18) used a similar rule type; keep world rules physical and visible."
   },
   {
    "platform": "youtube",
@@ -684,7 +729,12 @@
     "tags": [],
     "duration": "PT1M9S"
    },
-   "rank": 24
+   "rank": 24,
+   "hook_structure": "Villain label in caps ('THE PARKING SPOT THIEF') neighbor conflict",
+   "emotional_triggers": "petty outrage, justice",
+   "retention_techniques": "animated neighbor feud",
+   "why_it_works": "Hypothesis: petty everyday villain everyone has met; 16x median.",
+   "adaptation_idea": "Everyday petty-villain story (roommate bill / parking) for a who's-right slot."
   },
   {
    "platform": "youtube",
@@ -4211,6 +4261,51 @@
     "duration": "PT46S"
    },
    "rank": 145
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/blog/storytime-ideas-for-tiktok",
+   "creator": "Virlo (vendor study, secondhand)",
+   "title": "Storytime Ideas for TikTok: What Works in 2026 (16,266 storytime TikToks, Oct 1-Nov 19 2026)",
+   "views": null,
+   "evidence_level": "metadata only",
+   "category": "storytime study",
+   "secondhand": true,
+   "hook_structure": "Reported hit rates: mystery setup 31.9% (median 28,693 views), cliffhanger 33.5%, relatable scenario 31.2%, bold claim 22.0%",
+   "emotional_triggers": "mystery, relatability",
+   "retention_techniques": "Reported: <15 s gets 1.40x, 30-60 s 0.82x; avatar/animation 2.08x vs talking head 0.53x; long stories split into parts",
+   "why_it_works": "Vendor numbers, keyword sample, not verified by us. Supports our animated format; suggests mystery openers beat bold claims.",
+   "adaptation_idea": "Lean on mystery-setup openers; consider a test of shorter (25-35 s) cuts later in the length experiment."
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": "Virlo trend list (secondhand)",
+   "title": "December 2026 trends incl. 'In this town everybody goes out partying except me' (1,828 videos, example 9.1M views), 'Best IKEA Plushie Debate', 'First to React Loses Challenge'",
+   "views": null,
+   "evidence_level": "metadata only",
+   "category": "trend list",
+   "secondhand": true,
+   "hook_structure": "'In this town...' world-rule POV",
+   "emotional_triggers": "relatable FOMO, humor",
+   "retention_techniques": "POV format",
+   "why_it_works": "Vendor list; counts all-time; rising as of Dec 21 per page.",
+   "adaptation_idea": "World-rule hooks still rising; keep one in rotation (our own premises)."
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.hooked.so/trends/tiktok/storytelling",
+   "creator": "Hooked trend page (secondhand)",
+   "title": "Roblox story 'Everything I Draw Comes Alive, Then I Drew A Stranger!' #storytime #inthistown, listed 5.2M",
+   "views": null,
+   "evidence_level": "metadata only",
+   "category": "animated story",
+   "secondhand": true,
+   "hook_structure": "Power premise + escalation ('then I drew a stranger')",
+   "emotional_triggers": "wonder, unease",
+   "retention_techniques": "Roblox-style animation, superpower rule escalates",
+   "why_it_works": "Vendor page, unlabeled number. Power-rule premises appear in top animated story channels.",
+   "adaptation_idea": "Superpower-with-a-cost premise in our own words for a fiction slot."
   }
  ]
 }
