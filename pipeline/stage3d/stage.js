@@ -135,6 +135,58 @@ defSet('restaurant', { bg: '#2a1a14', fog: ['#2a1a14', 30, 70], hemi: ['#ffd9a8'
   for (const x of [-7, 0, 7]) { box(.05, 4, .05, '#111', x, 15, -2, g, { cast: false }); box(1.4, .8, 1.4, '#ffcc66', x, 12.8, -2, g, { glow: 2.5, cast: false }); }
 });
 
+// Family dining room on a winter evening: long table with dinner, fireplace with stockings, a decorated
+// tree and string lights that twinkle (bulbs registered in TWINKLE, animated in renderAt). For family
+// dinners, holidays, meeting-the-parents and confession stories (our best category, Dec 21 review).
+const TWINKLE = [];
+function bulb(c, x, y, z, g, s = .32) {
+  const m = new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: 2.2, roughness: .5 });
+  const b = box(s, s, s, m, x, y, z, g, { cast: false }); TWINKLE.push({ m, ph: R() * 6.28, sp: 2 + R() * 3 }); return b;
+}
+defSet('dining', { bg: '#2b1a14', fog: ['#2b1a14', 34, 75], hemi: ['#ffe2bf', '#3a2016', .75], sun: ['#ffd6a0', 1.5, [-8, 22, 16]], exp: 1.15, points: [['#ff9a4a', 38, [-9, 4, -5]], ['#ffd27a', 30, [0, 9, -3]], ['#9fd0ff', 14, [9, 6, -6]]] }, g => {
+  // floor boards, wallpaper with stripes, wainscot
+  box(44, 1, 30, '#7a4a2a', 0, -.5, 0, g);
+  for (let x = -22; x <= 22; x += 1.6) box(.06, 1.01, 30, '#653b20', x, -.49, 0, g, { cast: false });
+  box(44, 20, 1, '#7d2f35', 0, 10, -9, g);
+  for (let x = -21; x <= 21; x += 2.4) box(.5, 20, .1, '#8f3a40', x, 10, -8.45, g, { cast: false });
+  box(44, 3.2, .3, '#4a2a1a', 0, 1.6, -8.35, g); box(44, .3, .5, '#c9a36a', 0, 3.3, -8.3, g);
+  box(1, 20, 30, '#6e2a30', -15, 10, 0, g); box(1, 20, 30, '#6e2a30', 15, 10, 0, g);
+  // night window with falling-snow dots
+  box(7, 6, .3, '#f1e4cc', 3.5, 9.4, -8.3, g); box(6.2, 5.2, .3, '#1c2c55', 3.5, 9.4, -8.2, g, { glow: .45 });
+  box(.25, 5.2, .4, '#f1e4cc', 3.5, 9.4, -8.05, g); box(6.2, .25, .4, '#f1e4cc', 3.5, 9.4, -8.05, g);
+  for (let i = 0; i < 14; i++) box(.18, .18, .05, '#ffffff', 0.7 + R() * 5.6, 7.1 + R() * 4.6, -8, g, { glow: 1.2, cast: false });
+  box(7.6, .4, 1, '#f1e4cc', 3.5, 6.2, -7.9, g);
+  // fireplace with fire, mantel, stockings
+  const fx = 9.5;
+  box(7, 6, 1.6, '#b9a48a', fx, 3, -7.9, g); box(4, 3.4, .4, '#1a0f0a', fx, 1.9, -7.05, g, { cast: false });
+  box(7.8, .5, 2, '#5a3a22', fx, 6.2, -7.8, g);
+  for (let k = 0; k < 4; k++) box(.6 + R() * .5, .9 + R() * .9, .3, k % 2 ? '#ff8a2a' : '#ffd04a', fx - 1.2 + k * .8, 1.1, -6.9, g, { glow: 3, cast: false });
+  ['#d62828', '#2a9d4f', '#f1faee'].forEach((c, k) => { box(.9, 1.6, .4, c, fx - 2 + k * 2, 5.2, -6.8, g); box(1.3, .5, .4, '#f1faee', fx - 2 + k * 2, 6, -6.8, g); });
+  box(3, 2.2, .2, '#d9b36a', fx, 9, -8.3, g); box(2.6, 1.8, .1, '#3d5a80', fx, 9, -8.2, g, { cast: false });
+  // dinner table (behind the actors, shifted right so the tree fits on the left of a portrait frame)
+  const T = 3;
+  box(10, .5, 3.6, '#5a3520', T, 3, -4.6, g); box(10.2, .9, 3.8, '#f3ead8', T, 2.95, -4.6, g, { cast: false });
+  for (const x of [T - 4.4, T + 4.4]) for (const z of [-6, -3.2]) box(.4, 2.8, .4, '#4a2a18', x, 1.4, z, g);
+  box(2.2, 1.1, 1.6, '#c8752e', T, 3.85, -4.6, g); box(1.6, .5, 1.2, '#d98a3d', T, 4.55, -4.6, g);
+  box(3, .1, 2.2, '#e9e3d6', T, 3.3, -4.6, g, { cast: false });
+  for (const x of [T - 3.8, T - 2.3, T + 2.3, T + 3.8]) { const p = new THREE.Mesh(new THREE.CylinderGeometry(.6, .55, .08, 20), M('#ffffff')); p.position.set(x, 3.42, -4.6); g.add(p); box(.5, .3, .5, x < T ? '#7fb069' : '#e07a5f', x, 3.6, -4.6, g, { cast: false }); }
+  for (const x of [T - 1.6, T + 1.6]) { box(.3, 1.1, .3, '#fff5d6', x, 4, -4.6, g); box(.12, .22, .12, '#ffb347', x, 4.7, -4.6, g, { glow: 4, cast: false }); }
+  for (const x of [T - 3.3, T, T + 3.3]) { box(1.6, .3, 1.4, '#6b3d22', x, 2.1, -7.1, g); box(1.6, 3.4, .3, '#6b3d22', x, 3.6, -7.8, g); }
+  // tree with star and twinkling bulbs (left of centre so it shows in portrait shots)
+  const tx = -5.2, tz = -6.6, ts = .68;
+  box(.8, 1.2, .8, '#5a3a22', tx, .6, tz, g);
+  const tiers = [[5.2, 2.2], [4.2, 4], [3.1, 5.8], [2, 7.4], [1, 8.7]].map(([w, y]) => [w * ts, y * .95]);
+  tiers.forEach(([w, y]) => box(w, 1.8, w, '#1f7a3a', tx, y, tz, g));
+  box(.8, .8, .3, '#ffd84a', tx, 9.3, tz, g, { glow: 3.5, cast: false });
+  const BC = ['#ff4d4d', '#ffd84a', '#4dc3ff', '#7dff7a', '#ff9af0'];
+  tiers.slice(0, 4).forEach(([w, y], r) => { for (let k = 0; k < 4 + (3 - r); k++) bulb(BC[(k + r) % 5], tx - w / 2 + .2 + R() * (w - .4), y - .6 + R() * 1.2, tz + w / 2 + .05, g, .26); });
+  [['#e63946', 1.2], ['#457b9d', .9], ['#2a9d4f', 1.1]].forEach(([c, s], k) => { box(s, s, s, c, tx - 1.4 + k * 1.4, s / 2, tz + 2.2, g); box(s + .05, s * .2, .2, '#ffd84a', tx - 1.4 + k * 1.4, s / 2, tz + 2.2 + s / 2, g, { cast: false }); });
+  // string lights along the top of the back wall
+  for (let x = -14; x <= 14; x += 1.1) bulb(BC[Math.abs(Math.round(x / 1.1)) % 5], x, 14 - Math.abs(Math.sin(x * .7)) * .9, -8.2, g, .34);
+  // rug
+  box(14, .06, 7, '#8d1f2a', 0, .03, 1, g, { cast: false }); box(13, .07, 6, '#b8862f', 0, .04, 1, g, { cast: false }); box(12, .08, 5, '#8d1f2a', 0, .05, 1, g, { cast: false });
+});
+
 function street(g, night) {
   box(240, 1, 240, night ? '#24452a' : '#6fbf5a', 0, -.5, 0, g);
   box(9, 1.02, 240, '#3c3f46', 0, -.49, -10, g);
@@ -424,7 +476,7 @@ function resetLegs(p) { p.lL.rotation.x = p.lR.rotation.x = 0; }
 
 
 // ------------------------------------------------------------ crowds (background extras)
-const CROWD = { street: 9, street_night: 4, school_ext: 12, school: 6, restaurant: 5, office: 4, sky: 0, room: 0, studio: 0, space: 0, desert: 0 };
+const CROWD = { dining: 0, street: 9, street_night: 4, school_ext: 12, school: 6, restaurant: 5, office: 4, sky: 0, room: 0, studio: 0, space: 0, desert: 0 };
 const crowds = {};
 function crowdFor(set) {
   if (crowds[set]) return crowds[set];
@@ -492,6 +544,7 @@ window.renderAt = function (t) {
   while (i + 1 < scs.length && scs[i + 1].t0 <= t) i++;
   const s = scs[i]; const lt = t - s.t0; const dur = Math.max(.3, s.t1 - s.t0);
   useSet(s.bg || 'studio');
+  if (activeSet === 'dining') for (const b of TWINKLE) b.m.emissiveIntensity = .6 + 2.2 * (.5 + .5 * Math.sin(t * b.sp + b.ph)) ** 2;
   for (const k in people) people[k].g.visible = false;
   animateCrowd(s.bg || 'studio', t);
 

@@ -185,6 +185,8 @@ def location(kind, seed):
     """Simple flat-colour sets so scenes happen somewhere. kind=None -> brand gradient."""
     if not kind:
         return background(seed)
+    if kind == "dining":  # 3D-only set; the 2D fallback uses the room
+        kind = "room"
     im = background(seed).copy()
     d = ImageDraw.Draw(im)
     floor_y = 1335
