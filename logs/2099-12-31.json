@@ -1,0 +1,19 @@
+{
+  "date": "2099-12-31",
+  "started": "2026-12-21T06:22:30.718341-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "TEST dining set (not for posting)",
+      "voice": "cast: af_heart, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2099-12-31/2099-12-31_v1_morning.mp4",
+      "seconds": 16.6,
+      "preview": "logs/previews/2099-12-31_v1_morning.jpg",
+      "status": "rendered"
+    }
+  ],
+  "errors": [],
+  "finished": "2026-12-21T06:26:27.548651-05:00"
+}
