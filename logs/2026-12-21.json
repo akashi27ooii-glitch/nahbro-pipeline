@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-21",
+  "started": "2026-12-21T05:46:20.900935-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "A whole village won the Christmas lottery. Except one guy.",
+      "voice": "cast: am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-21/2026-12-21_v1_morning.mp4",
+      "seconds": 51.8,
+      "preview": "logs/previews/2026-12-21_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-21/2026-12-21_v1_morning.mp4",
+      "scheduled_for": "2026-12-21T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "skipped": "rolling 24h limit",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "error": "not scheduled: youtube allows 2 posts per rolling 24h and moving it would be more than 4h late"
+        },
+        {
+          "ok": true,
+          "post_id": "6b290b8f7730a6ffb0e0d95c",
+          "status": "scheduled",
+          "dueAt": "2026-12-21T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "My girlfriend gave me the watch I gave HER last Christmas",
+      "voice": "cast: af_bella, af_heart, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-21/2026-12-21_v2_afternoon.mp4",
+      "seconds": 49.0,
+      "preview": "logs/previews/2026-12-21_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-21/2026-12-21_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-21T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b29065fe68c80fa912f5ec2",
+          "status": "scheduled",
+          "dueAt": "2026-12-21T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b2906602d2c746c58d10fb5",
+          "status": "scheduled",
+          "dueAt": "2026-12-21T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "Her music recap says she played our song 1,400 times. We met in October.",
+      "voice": "cast: af_heart, am_fenrir, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-21/2026-12-21_v3_evening.mp4",
+      "seconds": 45.9,
+      "preview": "logs/previews/2026-12-21_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-21/2026-12-21_v3_evening.mp4",
+      "scheduled_for": "2026-12-21T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "error": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "skipped": "daily limit"
+        },
+        {
+          "ok": true,
+          "post_id": "6b2908d3757db72e6df32a0b",
+          "status": "scheduled",
+          "dueAt": "2026-12-22T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "v3_evening.json -> StoryTime Vault: daily post limit, not posted there",
+    "v1_morning.json -> StoryTime Vault: rolling 24h limit, not posted there"
+  ],
+  "finished": "2026-12-21T06:20:47.741250-05:00"
+}
