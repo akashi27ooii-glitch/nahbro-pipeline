@@ -1,15 +1,15 @@
 {
  "weights": {
-  "hook": 1.186,
-  "emotion": 1.131,
-  "curiosity": 1.198,
-  "relatability": 1.282,
-  "originality": 0.732,
-  "retention": 0.829,
-  "shareability": 1.018,
-  "comments": 1.163,
-  "visual": 0.649,
-  "audience": 0.805
+  "hook": 1.216,
+  "emotion": 1.123,
+  "curiosity": 1.201,
+  "relatability": 1.222,
+  "originality": 0.788,
+  "retention": 1.099,
+  "shareability": 1.022,
+  "comments": 1.184,
+  "visual": 0.618,
+  "audience": 0.748
  },
  "history": [
   {
@@ -27,6 +27,22 @@
     "audience": 0.682
    },
    "n": 21
+  },
+  {
+   "date": "2026-12-21",
+   "correlations": {
+    "hook": -0.263,
+    "emotion": 0.042,
+    "curiosity": 0.002,
+    "relatability": 0.443,
+    "originality": -0.029,
+    "retention": -0.168,
+    "shareability": 0.043,
+    "comments": 0.369,
+    "visual": -0.235,
+    "audience": 0.494
+   },
+   "n": 42
   }
  ],
  "note": "Weights derived from measured performance vs predicted dimension scores."

@@ -66,7 +66,7 @@ Retention curves: Buffer doesn't provide them. YouTube Analytics needs the chann
 
 ## Experiments
 
-One variable at a time; videos carry `{"name", "arm"}`. Current experiment: **voice-3way** (Michael vs Puck vs Fenrir, rotating). A winner is declared only when every arm has 6+ videos and the best beats the runner-up by ≥0.3 SD. Then the next test starts (planned: hook style statement vs question → length → speech-bubble density → ending style).
+One variable at a time; videos carry `{"name", "arm"}`. Current experiment: **length-short-vs-standard** (since Dec 21; `length_arm` in each script). Done: hook style statement vs question (Dec 7-21, no meaningful difference). Paused: voice-3way (replaced by per-character voice acting). A winner is declared only when every arm has 6+ videos and the best beats the runner-up by ≥0.3 SD. Then the next test starts (planned after length: dialogue share → ending style).
 Start one: `python pipeline/db.py start-experiment <name> <variable> <control> <variant>` and set `active_experiment` in `config.json`.
 
 ## Database (`data/nahbro.db`)

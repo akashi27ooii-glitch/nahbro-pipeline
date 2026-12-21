@@ -28,12 +28,12 @@
   "speed": 1.2,
   "sentence_pause": 0.16,
   "active_experiment": {
-    "name": "hook-question-vs-statement",
-    "variable": "hook_style",
-    "control": "statement",
-    "variant": "question",
-    "started": "2026-12-07",
-    "note": "Alternate hook_style statement/question across the 3 daily videos (flip the order each day). Keep length, labels, dialogue share and ending style as usual. Winner when both arms have 6+ videos and gap >= 0.3 SD."
+    "name": "length-short-vs-standard",
+    "variable": "length_arm",
+    "control": "standard",
+    "variant": "short",
+    "started": "2026-12-21",
+    "note": "Every script sets \"length_arm\": \"standard\" (110-140 words, ~40-50 s) or \"short\" (70-90 words, ~25-35 s). Alternate across the 3 daily videos and flip the order each day (Dec 22: short, standard, short). Keep everything else as usual (same structure rules, bubbles, double payoff). Winner when both arms have 6+ videos and gap >= 0.3 SD."
   },
   "renderer": "3d",
   "voice_acting": true,
@@ -170,5 +170,17 @@
   ],
   "max_per_24h": {
     "youtube": 2
-  }
+  },
+  "finished_experiments": [
+    {
+      "name": "hook-question-vs-statement",
+      "variable": "hook_style",
+      "control": "statement",
+      "variant": "question",
+      "started": "2026-12-07",
+      "note": "Alternate hook_style statement/question across the 3 daily videos (flip the order each day). Keep length, labels, dialogue share and ending style as usual. Winner when both arms have 6+ videos and gap >= 0.3 SD.",
+      "ended": "2026-12-21",
+      "result": "no meaningful difference (statement +0.25 over 21 vs question +0.12 over 20, 0.19 SD)"
+    }
+  ]
 }

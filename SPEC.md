@@ -34,6 +34,7 @@ Scores are **predictions** (0-10 per dimension, rubric in `pipeline/score.py`). 
   "category": "relationship drama | crazy relationship story | funny confession | unbelievable true story | internet drama | funny situation | crazy facts | unexpected twist | controversial everyday situation | who's right",
   "structure": "e.g. cold open -> rewind -> escalation -> twist | countdown, worst last | confession that gets worse | argument that escalates | choose-a-side debate",
   "hook_style": "statement | question | mid-action | confession | number",
+  "length_arm": "standard | short (length experiment, see config.json active_experiment)",
   "slot": "morning", "post_time": "12:00",
   "title": "YouTube title, under 70 characters, no lies",
   "caption": "One or two lines. Say (Fictional story) when it is.",
@@ -145,5 +146,10 @@ From the weekly review (`logs/weekly/`). Small samples: groups of 3-8 videos, on
 - 2026-12-14: Relationship drama is the best category with enough data (+0.52 over 9). Keep it in the 17:00 slot daily; 20:30 goes to another FICTION category (twist, funny situation, who's right).
 - 2026-12-14: 35-50 s beat 50 s+ for the second week (+0.42 over 15 vs -0.11 over 16). Hard cap 140 words; cut a sentence before adding one.
 - 2026-12-14: The Viral Score barely predicted results (Spearman 0.32 over 29). Relatability, comments and audience fit tracked real performance; our retention and hook guesses did not, so weights were rebalanced automatically. Score relatability and comment-pull honestly; don't inflate retention for true stories.
-- Hook experiment after 2 weeks: statement +0.56 vs question +0.37 (10 videos each), gap 0.26 SD, under the 0.3 threshold. Keep alternating one more week.
+- Hook experiment concluded 2026-12-21: statement +0.25 (21 videos) vs question +0.12 (20), gap 0.19 SD. No meaningful difference: pick whichever hook fits the story.
 - Since Dec 14 (3D renderer): a number in `big` ticks up from the previous scene's number (or from 0) in half a second, then lands with a small hit. Write escalating counters as numbers ("40 HRS" -> "900 HRS" -> "2,000 HRS", "$700,000"); years (1800-2100) stay put.
+- 2026-12-21: FICTION beat TRUE STORY for the third week (+0.31 over 34 vs -0.41 over 16; still all true stories at 12:00, so slot is confounded). Keep exactly one true story a day; it stays the experimental slot.
+- 2026-12-21: Funny confession is our best category (+0.72 over 3, including our #1 video, the fake-French confession at +1.68), then unexpected twist (+0.36 over 6) and relationship drama (+0.30 over 16). Next week: 17:00 relationship drama; 20:30 alternates funny confession and unexpected twist (lying to her family / a secret that snowballs works best).
+- 2026-12-21: Speech bubbles again (+0.13 over 48 vs -0.59 over 5). Every story with characters keeps 3+ bubble lines.
+- 2026-12-21: Viral Score vs reality dropped to Spearman 0.22 over 50 videos. Treat it as a tie-breaker between concepts, not a forecast; the weekly review keeps re-weighting it.
+- Length experiment from 2026-12-21: each script sets `length_arm` "standard" (110-140 words) or "short" (70-90 words, ~25-35 s); alternate across the day's videos and flip the order daily. A short version keeps the hook, one escalation, the twist and the comment question; it cuts setup and the middle beats, not the payoff.
