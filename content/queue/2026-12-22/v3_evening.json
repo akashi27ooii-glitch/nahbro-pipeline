@@ -1,0 +1,279 @@
+{
+ "concept": "fake-turkey-carver",
+ "viral_score": 80.7,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "funny confession",
+ "structure": "confession hook -> grandpa hands over the knife -> one video at double speed -> disaster: turkey slides off -> quiet beat -> grandpa: it was pre-sliced and taped (a test) -> second twist: girlfriend bet against me -> who's worse?",
+ "hook_style": "confession",
+ "length_arm": "short",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "I told her family I can carve a turkey. I've never touched one.",
+ "caption": "(Fictional story) One video at double speed. That was my whole training. Who's worse here?",
+ "hashtags": "#storytime #confession #christmas #girlfriend #family #plottwist #shorts",
+ "sources": [],
+ "highlight": [
+  "AMAZING",
+  "NEVER",
+  "ONE",
+  "DOUBLE",
+  "WHOLE",
+  "TAPED",
+  "TEST",
+  "PAY",
+  "AGAINST",
+  "TWENTY",
+  "WORSE"
+ ],
+ "roles": {
+  "jay": "main",
+  "kayla": "female",
+  "gramps": "best_friend"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "I told my girlfriend's family I'm amazing at carving turkey. I have never touched a turkey.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.7
+    },
+    "big": "NEVER",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Go ahead, chef.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Go ahead, chef."
+    },
+    "motion": "slide_in",
+    "dez": null
+   }
+  },
+  {
+   "text": "I watched one video. At double speed...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🔪",
+      0.8,
+      0.4,
+      200
+     ]
+    ],
+    "camera": "push",
+    "dez": "smug"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "First cut, the whole turkey slides off the table.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "kayla_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.5
+    },
+    "emoji": [
+     [
+      "🦃",
+      0.5,
+      0.75,
+      260
+     ]
+    ],
+    "motion": "jump",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then Grandpa leans in...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "jay_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "shocked"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Relax. It's pre-sliced. I taped it.",
+   "speaker": "gramps",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "jay_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I taped it."
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "It's a test. Every boyfriend gets it.",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "big": "TEST",
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, told you he'd crack. Pay up, Grandpa!",
+   "speaker": "kayla",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kayla_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Pay up, Grandpa!"
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "She bet AGAINST me. Twenty bucks.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "jay_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "$20",
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "So who's worse: me, Grandpa, or my girlfriend?",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO'S WORSE?",
+    "dez": null
+   }
+  }
+ ]
+}

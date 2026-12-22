@@ -1,0 +1,275 @@
+{
+ "concept": "sued-date-texting-movie",
+ "viral_score": 75.8,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "who's right",
+ "structure": "outrageous-claim cold open -> the date -> texting count -> his lobby suggestion -> she walks out -> refuses to repay -> quiet beat -> lawsuit for $17.31 -> petition quote -> Dez reacts -> who's wrong?",
+ "hook_style": "statement",
+ "length_arm": "short",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "He sued his first date for texting during a movie. For $17.31.",
+ "caption": "True story, Austin, 2017. Cast are stand-ins. He sued for the ticket money. Who's wrong here?",
+ "hashtags": "#truestory #dating #firstdate #movies #whosright #storytime #shorts",
+ "sources": [
+  "https://time.com/4782479/man-sues-date-for-texting-movie",
+  "https://dallasnews.com/news/texas/2017/05/17/austin-man-sues-his-date-for-17-because-she-was-texting-during-a-movie",
+  "https://www.cbsnews.com/news/brandon-clarke-vezmar-sues-woman-for-texting-during-movie-date",
+  "https://abc7news.com/news/man-suing-woman-for-$1731-after-bad-date/2004325"
+ ],
+ "highlight": [
+  "SUED",
+  "SEVENTEEN",
+  "TWENTY",
+  "LOBBY",
+  "LEFT",
+  "NO",
+  "LAWSUIT",
+  "THIRTY-ONE",
+  "CIVILIZED",
+  "SOCIETY",
+  "WRONG"
+ ],
+ "roles": {
+  "jay": "best_friend",
+  "mia": "female"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "A guy sued his first date for texting during a movie. For seventeen dollars.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_smug",
+     "at": 0.7
+    },
+    "big": "SUED",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Texas, twenty seventeen. A first date at the movies.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "slide_in",
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Fifteen minutes in, she's texted ten to twenty times...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "mia_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "📱",
+      0.8,
+      0.4,
+      220
+     ]
+    ],
+    "big": "20 TEXTS",
+    "camera": "push",
+    "dez": "shocked"
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "Maybe take it out to the lobby?",
+   "speaker": "jay",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Take it to the lobby?"
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "So she left. And never came back.",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "jay_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "jay_shocked",
+     "at": 0.6
+    },
+    "camera": "push",
+    "dez": null
+   },
+   "pause_after": 0.4
+  },
+  {
+   "text": "He asked for his ticket money back. She said no.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "So he sued her. For seventeen dollars and thirty-one cents.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "$17.31",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "His court papers called her texting...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "smug"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "A threat to civilized society.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "jay_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "CIVILIZED SOCIETY",
+    "camera": "shake",
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "Bro. Seventeen dollars.",
+   "speaker": "dez",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_shocked",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "So who's wrong: the texter, or the guy who sued?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO'S WRONG?",
+    "dez": null
+   }
+  }
+ ]
+}

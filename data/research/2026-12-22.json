@@ -54,7 +54,12 @@
     "tags": [],
     "duration": "PT3M1S"
    },
-   "rank": 2
+   "rank": 2,
+   "hook_structure": "Outcome-first confession ('I kicked my husband out') + the neighbor as mystery",
+   "emotional_triggers": "betrayal, anger, justice",
+   "retention_techniques": "ending revealed, the 'why' withheld",
+   "why_it_works": "Hypothesis: cheating-revenge storytime remains a reliable large-audience lane (150k views, 66x median)",
+   "adaptation_idea": "Start with the consequence, withhold the cause"
   },
   {
    "platform": "youtube",
@@ -83,7 +88,12 @@
     ],
     "duration": "PT1M18S"
    },
-   "rank": 3
+   "rank": 3,
+   "hook_structure": "First-person absurd request ('asked the hospital not to super-glue my baby') stated as fact",
+   "emotional_triggers": "confusion, humor, parental relatability",
+   "retention_techniques": "literal misunderstanding escalates to an authority figure entering",
+   "why_it_works": "Hypothesis: a quotable absurd line in the title creates curiosity; 72x creator median",
+   "adaptation_idea": "Open on the strangest quoted line in the story, explain after"
   },
   {
    "platform": "youtube",
@@ -122,7 +132,12 @@
     ],
     "duration": "PT1M6S"
    },
-   "rank": 4
+   "rank": 4,
+   "hook_structure": "Rule inversion in title: plague doctor 'only marked HEALTHY houses'",
+   "emotional_triggers": "dread, curiosity",
+   "retention_techniques": "a rule that should mean safety means danger",
+   "why_it_works": "Hypothesis: inverted-rule premises create an instant question (81k, 56x)",
+   "adaptation_idea": "World-rule with an inversion, like our 'In this town' stories"
   },
   {
    "platform": "youtube",
@@ -145,7 +160,12 @@
     "tags": [],
     "duration": "PT30S"
    },
-   "rank": 5
+   "rank": 5,
+   "hook_structure": "Misunderstanding question in title: 'Four legs in the bed?!' implies cheating",
+   "emotional_triggers": "jealousy, suspicion then relief/laughter",
+   "retention_techniques": "misread evidence -> innocent reveal",
+   "why_it_works": "Hypothesis: cheating-suspicion with a harmless twist gets relationship viewers without a sour ending",
+   "adaptation_idea": "Evidence-that-looks-bad, innocent explanation, then a second turn that makes someone guilty after all"
   },
   {
    "platform": "youtube",
@@ -207,7 +227,12 @@
     ],
     "duration": "PT1M58S"
    },
-   "rank": 7
+   "rank": 7,
+   "hook_structure": "Roblox-style animated story, taboo-adjacent awkward situation",
+   "emotional_triggers": "awkwardness, humor",
+   "retention_techniques": "situation escalates within one family setting",
+   "why_it_works": "Hypothesis: animated blocky storytime + family awkwardness is a strong Shorts lane (50k, 41x)",
+   "adaptation_idea": "Awkward family-relationship collisions (used in 'You must be Jake': girlfriend's dad is my boss)"
   },
   {
    "platform": "youtube",
@@ -235,7 +260,12 @@
     ],
     "duration": "PT2M36S"
    },
-   "rank": 8
+   "rank": 8,
+   "hook_structure": "Dramatic irony hook: 'He doesn't know he's dead yet'",
+   "emotional_triggers": "dread, curiosity",
+   "retention_techniques": "viewer knows more than the character",
+   "why_it_works": "Hypothesis: dramatic irony makes viewers watch for the moment the character finds out (359k, 14x)",
+   "adaptation_idea": "Tell viewers the secret up front; the tension is waiting for the character to find out"
   },
   {
    "platform": "youtube",
@@ -469,7 +499,12 @@
     ],
     "duration": "PT1M1S"
    },
-   "rank": 15
+   "rank": 15,
+   "hook_structure": "'Every lie makes you HEAVIER' world-rule hook, Roblox animation",
+   "emotional_triggers": "curiosity, humor",
+   "retention_techniques": "visible physical consequence escalates with each lie",
+   "why_it_works": "Hypothesis: visible-consequence world rules continue to outperform (29k, 19x); similar to our liar-chair concept",
+   "adaptation_idea": "Lie with a visible escalating counter; reuse the mechanic idea, not the premise"
   },
   {
    "platform": "youtube",
@@ -595,7 +630,12 @@
     "tags": [],
     "duration": "PT1M44S"
    },
-   "rank": 20
+   "rank": 20,
+   "hook_structure": "Absurd statement about a family member ('Grandpa is a pigeon now')",
+   "emotional_triggers": "absurd humor, curiosity",
+   "retention_techniques": "bizarre transformation, explain-backwards",
+   "why_it_works": "Hypothesis: grandpa characters + absurd premise travel well in animated Shorts (23k, 18x)",
+   "adaptation_idea": "Use gramps as a scene-stealer with an unexpected angle (used: grandpa's taped turkey test)"
   },
   {
    "platform": "youtube",
@@ -2955,7 +2995,12 @@
     "tags": [],
     "duration": "PT1M20S"
    },
-   "rank": 101
+   "rank": 101,
+   "hook_structure": "Brag-claim hook from a friend ('could fix ANY phone problem') sets up an obvious fall",
+   "emotional_triggers": "schadenfreude, anticipation",
+   "retention_techniques": "promise of a comeuppance keeps viewers waiting for the fail",
+   "why_it_works": "Hypothesis: overconfidence setups promise a payoff; tiny channel, so ratio may be noise (1,322 views)",
+   "adaptation_idea": "A character brags a skill, the story is the fall (used in tonight's turkey-carver)"
   },
   {
    "platform": "youtube",
@@ -4141,6 +4186,40 @@
     "duration": "PT59S"
    },
    "rank": 140
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": null,
+   "title": "Trend: 'In this town...' storytime premise (incl. Roblox storytellers)",
+   "views": null,
+   "evidence_level": "metadata only",
+   "secondhand": true,
+   "raw": {
+    "note": "Virlo trend page Dec 22 2026: 'In this town everybody goes out partying except me' Peaking, 1,829 videos; SocialPilot lists #inthistown Rising"
+   },
+   "hook_structure": "'In this town, <rule>' deadpan world rule",
+   "emotional_triggers": "curiosity, absurd humor",
+   "retention_techniques": "rule established in line 1, then the narrator is the exception",
+   "why_it_works": "Hypothesis: instant premise, easy to remix",
+   "adaptation_idea": "Keep using our own world-rule premises; candidate 'public naughty list' (not selected today)"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.socialpilot.co/blog/tiktok-trends",
+   "creator": null,
+   "title": "Trend: holiday family formats (brr baskets, Elf on the Shelf, advent countdowns)",
+   "views": null,
+   "evidence_level": "metadata only",
+   "secondhand": true,
+   "raw": {
+    "note": "SocialPilot Dec 1-10 2026: #burrbasket 39.5K videos; #elfontheshelf Rising"
+   },
+   "hook_structure": "seasonal ritual shown item by item",
+   "emotional_triggers": "nostalgia, family warmth",
+   "retention_techniques": "countdown/series",
+   "why_it_works": "Hypothesis: holiday-week relevance",
+   "adaptation_idea": "Set stories at family Christmas dinners (dining set) this week"
   }
  ]
 }

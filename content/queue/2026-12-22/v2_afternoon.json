@@ -1,0 +1,384 @@
+{
+ "concept": "you-must-be-jake",
+ "viral_score": 83.1,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "structure": "mid-action door hook (wrong name) -> family calls him Jake -> place card reveal -> she confesses the fake name -> why: dad hates a Kai -> quiet beat -> dad walks in: it's my boss -> I called in sick -> second twist: I AM the Kai he hates -> who's worse?",
+ "hook_style": "mid-action",
+ "length_arm": "standard",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "I flew 6 hours to meet her family. They thought I was Jake.",
+ "caption": "(Fictional story) My name is Kai. Her whole family calls me Jake. Then her dad walked in. Who's worse, me or her?",
+ "hashtags": "#storytime #relationships #girlfriend #christmas #meetingtheparents #plottwist #shorts",
+ "sources": [],
+ "highlight": [
+  "SIX",
+  "JAKE",
+  "KAI",
+  "PLACE",
+  "CARD",
+  "YEAR",
+  "HATES",
+  "BOSS",
+  "FLU",
+  "WORSE"
+ ],
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "tash": "female_2",
+  "gramps": "bully"
+ },
+ "voice": "",
+ "sentences": [
+  {
+   "text": "I flew six hours to meet my girlfriend's family, and her sister opened the door with: Hi, Jake!",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.75
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Jake! We've heard SO much about you!",
+   "speaker": "tash",
+   "emotion": "excited",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "tash_bestie",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "We've heard SO much!"
+    },
+    "motion": "slide_in",
+    "dez": null
+   }
+  },
+  {
+   "text": "My name is Kai. I have never been a Jake in my life.",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "KAI",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Then I find my seat at the table. The place card says...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🪧",
+      0.8,
+      0.45,
+      220
+     ]
+    ],
+    "camera": "push",
+    "dez": "smug"
+   },
+   "pause_after": 0.5
+  },
+  {
+   "text": "JAKE.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_angry",
+     "at": 0.3
+    },
+    "big": "JAKE",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Mia. Who is Jake?",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Who is Jake?"
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "You are! You've been Jake for a whole year!",
+   "speaker": "mia",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_shocked",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "YOU are Jake!"
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Turns out her dad hates exactly one name. Mine.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "There's a guy at his work named Kai. He can't stand him.",
+   "speaker": "mia",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "mia_main",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "He can't stand him."
+    },
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "Then the front door opens, and her dad walks in...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "slide_in",
+    "camera": "push",
+    "dez": "shocked"
+   },
+   "pause_after": 0.6
+  },
+  {
+   "text": "It's my boss.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.4
+    },
+    "big": "MY BOSS",
+    "motion": "jump",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Kai?! You told me you had the flu!",
+   "speaker": "gramps",
+   "emotion": "angry",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_angry",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "You had the FLU?"
+    },
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "I called in sick today. To fly here.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🤒",
+      0.8,
+      0.4,
+      220
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "Oh. So YOU'RE the Kai.",
+   "speaker": "gramps",
+   "emotion": "smug",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "mia_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "YOU'RE the Kai."
+    },
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "So who's worse: her for renaming me, or me for faking the flu?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO'S WORSE?",
+    "dez": null
+   }
+  }
+ ]
+}
