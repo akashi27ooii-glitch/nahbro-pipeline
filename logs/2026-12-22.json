@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-22",
+  "started": "2026-12-22T05:40:43.616615-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "He sued his first date for texting during a movie. For $17.31.",
+      "voice": "cast: am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-22/2026-12-22_v1_morning.mp4",
+      "seconds": 35.1,
+      "preview": "logs/previews/2026-12-22_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-22/2026-12-22_v1_morning.mp4",
+      "scheduled_for": "2026-12-22T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "skipped": "rolling 24h limit",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "error": "not scheduled: youtube allows 2 posts per rolling 24h and moving it would be more than 4h late"
+        },
+        {
+          "ok": true,
+          "post_id": "6b2a5a49c25139f5a6eadbca",
+          "status": "scheduled",
+          "dueAt": "2026-12-22T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "I flew 6 hours to meet her family. They thought I was Jake.",
+      "voice": "cast: af_bella, af_heart, am_fenrir, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-22/2026-12-22_v2_afternoon.mp4",
+      "seconds": 44.5,
+      "preview": "logs/previews/2026-12-22_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-22/2026-12-22_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-22T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b2a56670ae31c9840a164cc",
+          "status": "scheduled",
+          "dueAt": "2026-12-22T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b2a5668706b0a7980857df0",
+          "status": "scheduled",
+          "dueAt": "2026-12-22T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "I told her family I can carve a turkey. I've never touched one.",
+      "voice": "cast: af_heart, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-22/2026-12-22_v3_evening.mp4",
+      "seconds": 30.7,
+      "preview": "logs/previews/2026-12-22_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-22/2026-12-22_v3_evening.mp4",
+      "scheduled_for": "2026-12-22T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "error": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "skipped": "daily limit"
+        },
+        {
+          "ok": true,
+          "post_id": "6b2a5868c25139f5a6e9c419",
+          "status": "scheduled",
+          "dueAt": "2026-12-23T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "v3_evening.json -> StoryTime Vault: daily post limit, not posted there",
+    "v1_morning.json -> StoryTime Vault: rolling 24h limit, not posted there"
+  ],
+  "finished": "2026-12-22T06:08:57.557695-05:00"
+}
