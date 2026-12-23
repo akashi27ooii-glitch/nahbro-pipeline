@@ -1,0 +1,422 @@
+{
+ "concept": "hid-gift-too-well",
+ "viral_score": 79.3,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "unexpected twist",
+ "structure": "confession cold open with a deadline -> search montage with a counter -> planted: smiling brother + new sneakers -> he found it in October, charges admission -> paid, it's in the dog bed -> quiet beat -> second twist: she paid him more last week -> loop line flips the opening -> who's worse + worst hiding spot?",
+ "hook_style": "confession",
+ "length_arm": "standard",
+ "slot": "evening",
+ "post_time": "20:30",
+ "title": "I hid her Christmas gift so well I can't find it. It's Dec 23.",
+ "caption": "(Fictional story) I hid the necklace in October. My little brother found it first. Who's worse here? And what's your worst hiding spot?",
+ "hashtags": "#storytime #christmas #christmasgifts #plottwist #siblings #funny #shorts",
+ "sources": [],
+ "highlight": [
+  "CAN'T",
+  "FIND",
+  "TWENTY-THIRD",
+  "NOTHING",
+  "SMILING",
+  "SNEAKERS",
+  "OCTOBER",
+  "ADMISSION",
+  "DOG",
+  "THIRTY",
+  "ME",
+  "WORSE"
+ ],
+ "voice": "",
+ "roles": {
+  "kai": "main",
+  "jay": "bully",
+  "mia": "female"
+ },
+ "sentences": [
+  {
+   "text": "I hid my girlfriend's Christmas present so well, I can't find it. And it's the twenty-third.",
+   "speaker": "narrator",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "jump",
+    "camera": "shake",
+    "big": "DEC 23",
+    "dez": null
+   }
+  },
+  {
+   "text": "It's a necklace. I hid it at my parents' house back in October.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "📿",
+      0.8,
+      0.35,
+      220
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "Closet, nothing. Freezer, nothing. Dad's old boots... nothing.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "👢",
+      0.2,
+      0.45,
+      220
+     ]
+    ],
+    "big": "0 FOUND",
+    "camera": "whip",
+    "dez": null
+   }
+  },
+  {
+   "text": "Meanwhile, my little brother is just sitting there. Smiling.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "Lose something?",
+   "speaker": "jay",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Lose something?"
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "Also, since when does he have brand new sneakers?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "👟",
+      0.8,
+      0.55,
+      200
+     ]
+    ],
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Where is it?",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Where. Is. It?"
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Twenty bucks and I'll show you.",
+   "speaker": "jay",
+   "emotion": "smug",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Twenty bucks."
+    },
+    "big": "$20",
+    "dez": null
+   }
+  },
+  {
+   "text": "He found it in October. He's been charging admission!",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "I pay. He walks me straight to the dog's bed.",
+   "speaker": "narrator",
+   "emotion": "sad",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🐶",
+      0.2,
+      0.6,
+      240
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "Then, on the way out, he says...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "pause_after": 0.6,
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "camera": "push",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Mia paid thirty last week.",
+   "speaker": "jay",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "street_night",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.4
+    },
+    "bubble": {
+     "who": 1,
+     "text": "Mia paid THIRTY."
+    },
+    "big": "$30",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "My girlfriend paid more to see her gift than I paid to find it.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "motion": "jump",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Act surprised, babe.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I'll act surprised."
+    },
+    "dez": null
+   }
+  },
+  {
+   "text": "So I didn't hide it from her. I hid it from me.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "Who's worse here? And what's the worst hiding spot you've ever used?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_neutral",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO'S WORSE?",
+    "dez": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "concept": "gift-from-us-my-card",
+ "viral_score": 80.5,
+ "label": "FICTION",
+ "label_color": [
+  155,
+  138,
+  196
+ ],
+ "category": "relationship drama",
+ "structure": "thank-you cold open with the price -> I never bought him anything -> quiet beat: saved card -> counter jumps -> 'from US' -> I'm the only one paying -> her gift to me: socks -> second twist: the only thing she paid for herself -> who's wrong?",
+ "hook_style": "statement",
+ "length_arm": "short",
+ "slot": "afternoon",
+ "post_time": "17:00",
+ "title": "My girlfriend bought her dad a $400 drone. With my card.",
+ "caption": "(Fictional story) Every gift said 'from us'. Only one of us paid. Who's wrong here?",
+ "hashtags": "#storytime #relationships #girlfriend #christmas #christmasgifts #whosright #shorts",
+ "sources": [],
+ "highlight": [
+  "FOUR",
+  "HUNDRED",
+  "DRONE",
+  "CARD",
+  "LAPTOP",
+  "SEVEN",
+  "US",
+  "SOCKS",
+  "HERSELF",
+  "WRONG"
+ ],
+ "voice": "",
+ "roles": {
+  "kai": "main",
+  "mia": "female",
+  "gramps": "best_friend"
+ },
+ "sentences": [
+  {
+   "text": "My girlfriend bought her dad a four hundred dollar drone. With my card.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.65
+    },
+    "emoji": [
+     [
+      "🚁",
+      0.5,
+      0.15,
+      240
+     ]
+    ],
+    "big": "$400",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Thank you, son! Best gift ever!",
+   "speaker": "gramps",
+   "emotion": "excited",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "gramps_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Best gift EVER!"
+    },
+    "motion": "jump",
+    "dez": null
+   }
+  },
+  {
+   "text": "I've never bought this man anything. Then I remember...",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "pause_after": 0.5,
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "My card is saved on her laptop.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "room",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "💻",
+      0.8,
+      0.4,
+      240
+     ]
+    ],
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Seven gifts. All on my card.",
+   "speaker": "narrator",
+   "emotion": "panicking",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "$1,100",
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "Babe, relax. They're from US.",
+   "speaker": "mia",
+   "emotion": "smug",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "They're from US."
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "Us? I'm the only one paying!",
+   "speaker": "kai",
+   "emotion": "angry",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_angry",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I'm the ONLY one paying!"
+    },
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "Then she hands me my gift. Socks.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "pause_after": 0.4,
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_main",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🧦",
+      0.5,
+      0.2,
+      220
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "The only thing she paid for herself.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "dining",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "mia_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.5
+    },
+    "big": "$6",
+    "camera": "punch",
+    "dez": null
+   }
+  },
+  {
+   "text": "So who's wrong: her, or me for saving my card?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "stamp": "WHO'S WRONG?",
+    "dez": null
+   }
+  }
+ ]
+}

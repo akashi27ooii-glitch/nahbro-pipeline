@@ -54,7 +54,12 @@
     "tags": [],
     "duration": "PT30S"
    },
-   "rank": 2
+   "rank": 2,
+   "hook_structure": "misunderstanding stated in title as a question: 'Four legs in the bed?!' (suspicion) before the innocent reveal",
+   "emotional_triggers": "jealousy, suspicion, relief/laugh",
+   "retention_techniques": "hold the innocent explanation until the end; viewer assumes cheating",
+   "why_it_works": "Hypothesis: cheating suspicion + harmless reveal gives a safe twist; small channel at ~1,100x its median, likely algorithm pickup (metadata only)",
+   "adaptation_idea": "Relationship drama where the 'evidence' is misread; plant one detail that explains it at the end"
   },
   {
    "platform": "youtube",
@@ -77,7 +82,12 @@
     "tags": [],
     "duration": "PT1M9S"
    },
-   "rank": 3
+   "rank": 3,
+   "hook_structure": "absurd world rule as the title ('every time she says YES')",
+   "emotional_triggers": "absurdity, curiosity",
+   "retention_techniques": "rule repeats with escalating consequences",
+   "why_it_works": "Hypothesis: a simple repeatable rule lets each beat escalate; 58x the creator's median",
+   "adaptation_idea": "Our own rule-based premise with escalating counter (not this premise)"
   },
   {
    "platform": "youtube",
@@ -116,7 +126,12 @@
     ],
     "duration": "PT2M43S"
    },
-   "rank": 4
+   "rank": 4,
+   "hook_structure": "blocky 3D storytime, monster reveal implied by title",
+   "emotional_triggers": "surprise, humour",
+   "retention_techniques": "3D animation, character acting (title + tags only)",
+   "why_it_works": "Hypothesis: the blocky 3D storytime look keeps working in Shorts (49x median); supports our 3D renderer choice",
+   "adaptation_idea": "Keep big body acting and location changes in our 3D videos"
   },
   {
    "platform": "youtube",
@@ -185,7 +200,12 @@
     "tags": [],
     "duration": "PT1M7S"
    },
-   "rank": 7
+   "rank": 7,
+   "hook_structure": "weird job premise stated flat: 'His job was to die before the king'",
+   "emotional_triggers": "dark curiosity",
+   "retention_techniques": "one-sentence premise that demands an explanation",
+   "why_it_works": "Hypothesis: an odd job/role with stakes in the title creates a must-know question (25x median)",
+   "adaptation_idea": "Hook with a strange role or rule stated flatly, explain late"
   },
   {
    "platform": "youtube",
@@ -208,7 +228,12 @@
     "tags": [],
     "duration": "PT1M28S"
    },
-   "rank": 8
+   "rank": 8,
+   "hook_structure": "'In this town, every X...' world-rule hook",
+   "emotional_triggers": "wonder, absurdity",
+   "retention_techniques": "rule shown, then complication",
+   "why_it_works": "Hypothesis: the #inthistown format is still producing outliers (23x median) but we used it three times in Dec; rest it this week",
+   "adaptation_idea": "Use a different world-rule phrasing ('At my job...', 'In her family...') to avoid template fatigue"
   },
   {
    "platform": "youtube",
@@ -293,7 +318,12 @@
     ],
     "duration": "PT1M1S"
    },
-   "rank": 11
+   "rank": 11,
+   "hook_structure": "hidden motive in title: married him to steal a password",
+   "emotional_triggers": "betrayal, humour",
+   "retention_techniques": "viewer waits for the betrayal to land",
+   "why_it_works": "Hypothesis: a relationship with a secret transactional motive pulls clicks (20x median)",
+   "adaptation_idea": "Relationship story where a gift/money motive is revealed (used today: 'from us' gifts on his card)"
   },
   {
    "platform": "youtube",
@@ -378,7 +408,12 @@
     "tags": [],
     "duration": "PT59S"
    },
-   "rank": 14
+   "rank": 14,
+   "hook_structure": "mid-action intrusion: a stranger is in MY chair",
+   "emotional_triggers": "territorial outrage, humour",
+   "retention_techniques": "blocky animation, immediate conflict in frame 1",
+   "why_it_works": "Hypothesis: the first picture already shows the strange thing (16x median)",
+   "adaptation_idea": "First frame shows the problem mid-action (today: frantic search on Dec 23)"
   },
   {
    "platform": "youtube",
@@ -498,7 +533,12 @@
     "tags": [],
     "duration": "PT42S"
    },
-   "rank": 19
+   "rank": 19,
+   "hook_structure": "emotional true story, number in title ('71 years')",
+   "emotional_triggers": "sympathy, nostalgia",
+   "retention_techniques": "animated true story with a long time gap",
+   "why_it_works": "Hypothesis: animated true stories with a big number and emotion outperform dry facts (16x median)",
+   "adaptation_idea": "True story slot: lead with a number and a human reaction, cast stand-ins"
   },
   {
    "platform": "youtube",
@@ -4089,6 +4129,74 @@
     "duration": "PT34S"
    },
    "rank": 140
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trending-on-tiktok-this-week/2026-12-14",
+   "creator": null,
+   "title": "Hook types Dec 14-20 2026: curiosity/mystery 44.8% hit rate, controversy rose 29.2% -> 39.8%",
+   "views": null,
+   "evidence_level": "metadata only",
+   "secondhand": true,
+   "raw": {
+    "note": "Virlo vendor data (unverified): snapshot Dec 21 of 2,100,486 TikToks; curiosity/mystery median 59,885 views; question hooks 30.2% hit rate; bold claim most used at 23.5%"
+   },
+   "hook_structure": "curiosity/mystery opener",
+   "emotional_triggers": "curiosity",
+   "retention_techniques": "open question answered late",
+   "why_it_works": "Hypothesis: a mystery set up in line 1 holds viewers until the payoff (vendor stats, secondhand)",
+   "adaptation_idea": "Today's true story opens with a mystery radio report and pays it off with the joke"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://virlo.ai/trends/2026-12",
+   "creator": null,
+   "title": "December 2026 trends: 'In this town everybody...' 1,834 videos (Peaking); couple montage 4,423 videos",
+   "views": null,
+   "evidence_level": "metadata only",
+   "secondhand": true,
+   "raw": {
+    "note": "Virlo monthly page as of Dec 23 2026; 117 trends, 50,064 videos tracked; numbers are the vendor's"
+   },
+   "hook_structure": "world-rule 'In this town' opener",
+   "emotional_triggers": "absurdity, identification",
+   "retention_techniques": "rule + exception",
+   "why_it_works": "Hypothesis: format familiarity; now peaking, so fatigue risk",
+   "adaptation_idea": "Rest our 'In this town' template; vary the rule phrasing"
+  },
+  {
+   "platform": "reddit",
+   "url": "https://dailydot.com/woman-refuses-to-join-familys-secret-santa-after-sister-never-delivered-her-gift-from-2024",
+   "creator": null,
+   "title": "Woman skips family Secret Santa after sister never delivered her 2024 gift (r/AITAH)",
+   "views": null,
+   "evidence_level": "text read",
+   "secondhand": true,
+   "raw": {
+    "note": "Daily Dot Dec 18 2026: 2,100 upvotes, 264 comments at publication"
+   },
+   "hook_structure": "owed-gift grievance",
+   "emotional_triggers": "fairness, family obligation",
+   "retention_techniques": "escalating list of broken promises",
+   "why_it_works": "Hypothesis: gift fairness at Christmas makes readers take sides",
+   "adaptation_idea": "Money/gift fairness as the conflict (used structurally in 'from us' gift story)"
+  },
+  {
+   "platform": "reddit",
+   "url": "https://dailydot.com/woman-says-son-in-law-sent-christmas-rules-with-three-hour-visit-limit",
+   "creator": null,
+   "title": "Son-in-law sends 'Rules for Christmas' with a three-hour visit limit",
+   "views": null,
+   "evidence_level": "text read",
+   "secondhand": true,
+   "raw": {
+    "note": "Daily Dot Dec 14 2026: 1,400+ upvotes, 1,200+ comments at publication"
+   },
+   "hook_structure": "written rules reveal",
+   "emotional_triggers": "outrage, family loyalty",
+   "retention_techniques": "rule-by-rule reading",
+   "why_it_works": "Hypothesis: a rules list invites line-by-line judgement and very high comment ratio",
+   "adaptation_idea": "Skip this week: we did a rules-list story on Dec 16"
   }
  ]
 }

@@ -1,0 +1,383 @@
+{
+ "concept": "gemini6-jingle-bells",
+ "viral_score": 70.5,
+ "label": "TRUE STORY",
+ "label_color": [
+  46,
+  160,
+  90
+ ],
+ "category": "funny situation",
+ "structure": "mystery radio report cold open -> who they are -> first rendezvous -> second report: very low -> imagine Mission Control -> quiet beat -> Jingle Bells reveal -> 8-note harmonica detail -> told nobody -> verified CAPCOM reply -> first instruments in space -> Smithsonian -> loop line + prank or panic?",
+ "hook_style": "statement",
+ "length_arm": "standard",
+ "slot": "morning",
+ "post_time": "12:00",
+ "title": "Astronauts reported an object in orbit. Then they played Jingle Bells",
+ "caption": "True story, December 1965, Gemini 6. Cast are stand-ins; radio lines are from the mission recordings as quoted by the Smithsonian. Prank of the century, or would you have panicked?",
+ "hashtags": "#truestory #space #nasa #christmas #jinglebells #history #storytime #shorts",
+ "sources": [
+  "https://airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica",
+  "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/",
+  "https://www.smithsonianmag.com/history/christmas-cards-109444898/",
+  "https://www.mentalfloss.com/holidays/christmas/christmas-classic-first-song-played-space"
+ ],
+ "highlight": [
+  "OBJECT",
+  "NORTH",
+  "SOUTH",
+  "RENDEZVOUS",
+  "LOW",
+  "JINGLE",
+  "BELLS",
+  "EIGHT",
+  "NOBODY",
+  "TOO",
+  "MUCH",
+  "FIRST",
+  "PANICKED"
+ ],
+ "voice": "",
+ "roles": {
+  "kai": "main",
+  "jay": "best_friend",
+  "gramps": "bully"
+ },
+ "sentences": [
+  {
+   "text": "Two astronauts in orbit radioed Mission Control: we have an object up here.",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "scene": {
+    "bg": "space",
+    "chars": [
+     [
+      "kai_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "kai_shocked",
+     "at": 0.6
+    },
+    "motion": "jump",
+    "camera": "punch",
+    "big": "OBJECT?",
+    "dez": null
+   }
+  },
+  {
+   "text": "Looks like a satellite, going north to south.",
+   "speaker": "kai",
+   "emotion": "normal",
+   "scene": {
+    "bg": "space",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Going north to south."
+    },
+    "shot": "two",
+    "dez": null
+   }
+  },
+  {
+   "text": "December nineteen sixty-five. Wally Schirra and Tom Stafford, on Gemini Six.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "space",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "1965",
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "A day earlier, they'd done the first rendezvous in space.",
+   "speaker": "narrator",
+   "emotion": "normal",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "jay_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "emoji": [
+     [
+      "🛰️",
+      0.82,
+      0.2,
+      240
+     ]
+    ],
+    "big": "FIRST RENDEZVOUS",
+    "dez": null
+   }
+  },
+  {
+   "text": "Now they're about to head home, and this thing shows up.",
+   "speaker": "narrator",
+   "emotion": "scared",
+   "scene": {
+    "bg": "space",
+    "chars": [
+     [
+      "kai_shocked",
+      0.5,
+      1.15
+     ]
+    ],
+    "motion": "shiver",
+    "dez": "shocked"
+   }
+  },
+  {
+   "text": "Very low. Might re-enter soon.",
+   "speaker": "jay",
+   "emotion": "whispering",
+   "scene": {
+    "bg": "space",
+    "chars": [
+     [
+      "kai_shocked",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Very low..."
+    },
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "Imagine hearing that in Mission Control, the week before Christmas.",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "dez": "neutral"
+   }
+  },
+  {
+   "text": "And then, over the radio, comes...",
+   "speaker": "narrator",
+   "emotion": "dramatic",
+   "pause_after": 0.6,
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "camera": "push",
+    "dez": "smug"
+   }
+  },
+  {
+   "text": "Jingle Bells.",
+   "speaker": "narrator",
+   "emotion": "shocked",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_neutral",
+      0.5,
+      1.15
+     ]
+    ],
+    "swap": {
+     "index": 0,
+     "to": "gramps_shocked",
+     "at": 0.3
+    },
+    "camera": "punch",
+    "big": "JINGLE BELLS",
+    "emoji": [
+     [
+      "🔔",
+      0.82,
+      0.25,
+      260
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "HAHA, they played it live, on a tiny harmonica and sleigh bells.",
+   "speaker": "narrator",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "space",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "emoji": [
+     [
+      "🎶",
+      0.5,
+      0.14,
+      220
+     ]
+    ],
+    "camera": "shake",
+    "dez": null
+   }
+  },
+  {
+   "text": "The harmonica had eight notes. That's it.",
+   "speaker": "narrator",
+   "emotion": "sarcastic",
+   "scene": {
+    "bg": "space",
+    "chars": [
+     [
+      "kai_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "big": "8 NOTES",
+    "dez": null
+   }
+  },
+  {
+   "text": "They'd packed them with their personal stuff. Told nobody.",
+   "speaker": "narrator",
+   "emotion": "smug",
+   "scene": {
+    "bg": "studio",
+    "chars": [
+     [
+      "dez_smug",
+      0.5,
+      1.5
+     ]
+    ],
+    "dez": null
+   }
+  },
+  {
+   "text": "You're too much.",
+   "speaker": "gramps",
+   "emotion": "laughing",
+   "scene": {
+    "bg": "office",
+    "chars": [
+     [
+      "gramps_smug",
+      0.5,
+      1.15
+     ]
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "You're too much."
+    },
+    "shot": "close",
+    "dez": null
+   }
+  },
+  {
+   "text": "That was the real reply. First instruments ever played in space.",
+   "speaker": "narrator",
+   "emotion": "excited",
+   "scene": {
+    "bg": "sky",
+    "chars": [
+     [
+      "kai_neutral",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_neutral",
+      0.7,
+      1.0
+     ]
+    ],
+    "big": "FIRST EVER",
+    "camera": "push",
+    "dez": null
+   }
+  },
+  {
+   "text": "So that object up there? Prank of the century, or would you have panicked?",
+   "speaker": "narrator",
+   "emotion": "confused",
+   "scene": {
+    "bg": "space",
+    "chars": [
+     [
+      "kai_smug",
+      0.3,
+      1.0
+     ],
+     [
+      "jay_smug",
+      0.7,
+      1.0
+     ]
+    ],
+    "stamp": "PRANK OR PANIC?",
+    "dez": null
+   }
+  }
+ ]
+}
