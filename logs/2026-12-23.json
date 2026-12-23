@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-23",
+  "started": "2026-12-23T05:49:24.067599-05:00",
+  "videos": [
+    {
+      "file": "v1_morning.json",
+      "title": "Astronauts reported an object in orbit. Then they played Jingle Bells",
+      "voice": "cast: am_fenrir, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-23/2026-12-23_v1_morning.mp4",
+      "seconds": 50.6,
+      "preview": "logs/previews/2026-12-23_v1_morning.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-23/2026-12-23_v1_morning.mp4",
+      "scheduled_for": "2026-12-23T12:00:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "skipped": "rolling 24h limit",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "error": "not scheduled: youtube allows 2 posts per rolling 24h and moving it would be more than 4h late"
+        },
+        {
+          "ok": true,
+          "post_id": "6b2bab30b205fc5c2e3be7d1",
+          "status": "scheduled",
+          "dueAt": "2026-12-23T17:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    },
+    {
+      "file": "v2_afternoon.json",
+      "title": "My girlfriend bought her dad a $400 drone. With my card.",
+      "voice": "cast: af_heart, am_michael, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-23/2026-12-23_v2_afternoon.mp4",
+      "seconds": 28.6,
+      "preview": "logs/previews/2026-12-23_v2_afternoon.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-23/2026-12-23_v2_afternoon.mp4",
+      "scheduled_for": "2026-12-23T17:00:00-05:00",
+      "posts": [
+        {
+          "ok": true,
+          "post_id": "6b2ba84ff246ed45ed12af58",
+          "status": "scheduled",
+          "dueAt": "2026-12-23T22:00:00.000Z",
+          "channel": "StoryTime Vault",
+          "service": "youtube"
+        },
+        {
+          "ok": true,
+          "post_id": "6b2ba85097ccd0c07eed1ecf",
+          "status": "scheduled",
+          "dueAt": "2026-12-23T22:00:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "file": "v3_evening.json",
+      "title": "I hid her Christmas gift so well I can't find it. It's Dec 23.",
+      "voice": "cast: af_heart, am_fenrir, am_puck",
+      "word_timing": "kokoro",
+      "renderer": "3d",
+      "video": "build/2026-12-23/2026-12-23_v3_evening.mp4",
+      "seconds": 49.1,
+      "preview": "logs/previews/2026-12-23_v3_evening.jpg",
+      "url": "https://github.com/akashi27ooii-glitch/nahbro-pipeline/releases/download/day-2026-12-23/2026-12-23_v3_evening.mp4",
+      "scheduled_for": "2026-12-23T20:30:00-05:00",
+      "posts": [
+        {
+          "ok": false,
+          "error": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+          "channel": "StoryTime Vault",
+          "service": "youtube",
+          "skipped": "daily limit"
+        },
+        {
+          "ok": true,
+          "post_id": "6b2ba9f6b205fc5c2e3b151b",
+          "status": "scheduled",
+          "dueAt": "2026-12-24T01:30:00.000Z",
+          "channel": "nahbrofiles",
+          "service": "instagram"
+        }
+      ],
+      "status": "scheduled (some channels at daily limit)"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "v3_evening.json -> StoryTime Vault: daily post limit, not posted there",
+    "v1_morning.json -> StoryTime Vault: rolling 24h limit, not posted there"
+  ],
+  "finished": "2026-12-23T06:06:25.149651-05:00"
+}
